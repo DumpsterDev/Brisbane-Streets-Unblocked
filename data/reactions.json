@@ -1,0 +1,722 @@
+{
+  "_about": "Short spoken reactions, many per situation, so the same clip never plays twice in a row. The game (src/reactions.js) and the recording tool (python -m ai.tools.pregen_lines --only reactions) read this file. Each bank: emotion (how it is voiced: ai/models/tts_openrouter.py HOW), intensity, who says it (crowd = every voice a pedestrian can have, crackhead = the crackhead voices, m_young..f_old = an age band, young / old / tradie / delivery / council / backpacker = who says such things, moments = the voices the street moments pick their people by), per_voice (each voice gets that many of the lines, a stable pick per voice: src/reactions.js subset(); none = every line) and lines; optional kind (phone | mutter | moment: the voice library's folder), archetype (who says it), quiet (spoken, not shouted). All plain ASCII (the per-voice pick hashes the text). Australian speech only: no British or dated ocker slang.",
+  "voices": {
+    "crowd": ["aus_m_young", "aus_m_young_2", "aus_m_young_3", "aus_m_young_4", "aus_m_mid", "aus_m_mid_2", "aus_m_mid_3", "aus_m_mid_4", "aus_m_mid_5", "aus_m_mid_6", "aus_m_mid_7", "aus_m_mid_8", "aus_m_mid_9", "aus_m_old", "aus_m_old_2", "aus_m_old_3", "aus_m_old_4", "aus_f_young", "aus_f_young_2", "aus_f_young_3", "aus_f_young_4", "aus_f_mid", "aus_f_mid_2", "aus_f_mid_3", "aus_f_mid_4", "aus_f_mid_5", "aus_f_mid_6", "aus_f_mid_7", "aus_f_mid_8", "aus_f_mid_9", "aus_f_mid_10", "aus_f_mid_11", "aus_f_mid_12", "aus_f_mid_13", "aus_f_mid_14", "aus_f_old", "aus_f_old_2", "aus_f_old_3", "tradie_m", "tradie_m_2"],
+    "crackhead": ["ch_au_m1", "ch_au_m2", "ch_au_m3"],
+    "intl": ["v26_intl_co_m", "v26_intl_co_f", "v26_intl_ar_m", "v26_intl_ar_f", "v26_intl_kr_m", "v26_intl_kr_f", "v26_intl_vn_m", "v26_intl_vn_f", "v26_student_in", "v26_student_co", "v26_student_np", "v26_student_br", "v26_local_in", "v26_local_vn", "v26_local_cn", "v26_tourist_jp", "v26_tourist_kr"],
+    "m_young": ["aus_m_young", "aus_m_young_2", "aus_m_young_3", "aus_m_young_4"],
+    "m_mid": ["aus_m_mid", "aus_m_mid_2", "aus_m_mid_3", "aus_m_mid_4", "aus_m_mid_5", "aus_m_mid_6", "aus_m_mid_7", "aus_m_mid_8", "aus_m_mid_9", "tradie_m", "tradie_m_2"],
+    "m_old": ["aus_m_old", "aus_m_old_2", "aus_m_old_3", "aus_m_old_4"],
+    "f_young": ["aus_f_young", "aus_f_young_2", "aus_f_young_3", "aus_f_young_4"],
+    "f_mid": ["aus_f_mid", "aus_f_mid_2", "aus_f_mid_3", "aus_f_mid_4", "aus_f_mid_5", "aus_f_mid_6", "aus_f_mid_7", "aus_f_mid_8", "aus_f_mid_9", "aus_f_mid_10", "aus_f_mid_11", "aus_f_mid_12", "aus_f_mid_13", "aus_f_mid_14"],
+    "f_old": ["aus_f_old", "aus_f_old_2", "aus_f_old_3"],
+    "young": ["aus_m_young", "aus_m_young_2", "aus_m_young_3", "aus_m_young_4", "aus_f_young", "aus_f_young_2", "aus_f_young_3", "aus_f_young_4"],
+    "old": ["aus_m_old", "aus_m_old_2", "aus_m_old_3", "aus_m_old_4", "aus_f_old", "aus_f_old_2", "aus_f_old_3"],
+    "tradie": ["tradie_m", "tradie_m_2", "aus_m_young", "aus_m_young_2", "aus_m_young_3", "aus_m_young_4", "aus_m_old", "aus_m_old_2", "aus_m_old_3", "aus_m_old_4"],
+    "delivery": ["aus_m_young", "aus_m_young_2", "aus_m_young_3", "aus_m_young_4", "aus_m_mid", "aus_m_mid_2", "aus_m_mid_3", "aus_m_mid_4", "aus_m_mid_5", "aus_m_mid_6", "aus_m_mid_7", "aus_m_mid_8", "aus_m_mid_9", "aus_f_young", "aus_f_young_2", "aus_f_young_3", "aus_f_young_4"],
+    "council": ["aus_m_mid", "aus_m_mid_2", "aus_m_mid_3", "aus_m_mid_4", "aus_m_mid_5", "aus_m_mid_6", "aus_m_mid_7", "aus_m_mid_8", "aus_m_mid_9", "aus_m_old", "aus_m_old_2", "aus_m_old_3", "aus_m_old_4", "aus_f_mid", "aus_f_mid_2", "aus_f_mid_3", "aus_f_mid_4", "aus_f_mid_5", "aus_f_mid_6", "aus_f_mid_7", "aus_f_mid_8", "aus_f_mid_9", "aus_f_mid_10", "aus_f_mid_11", "aus_f_mid_12", "aus_f_mid_13", "aus_f_mid_14", "tradie_m", "tradie_m_2"],
+    "backpacker": ["tourist_uk_m", "tourist_us_m", "tourist_uk_f", "tourist_us_f"],
+    "calorie": ["calories_guy"],
+    "moments": ["aus_m_young", "aus_m_young_3", "aus_m_young_4", "aus_m_mid", "aus_m_mid_4", "aus_m_mid_7", "tradie_m", "aus_m_old", "aus_m_old_3", "aus_f_young", "aus_f_young_3", "aus_f_mid", "aus_f_mid_4", "aus_f_mid_8", "aus_f_mid_12", "aus_f_old_2"]
+  },
+  "banks": {
+    "hit_pain": {
+      "about": "a pedestrian the instant a car hits them",
+      "emotion": "pain", "intensity": 0.95, "who": "crowd", "per_voice": 5,
+      "lines": ["Aaaagh!", "Argh! Me leg!", "Ahh! Oh God!", "Ow! OW!", "Aagh, me hip!", "Nooo! Aaah!", "Oof! Ahh...", "Aah! Help!",
+        "Argh! Jesus!", "Ahh, me arm! Me arm!", "Ow, ow, owww!", "Aaah! Mum!", "Oh God, me back!", "Aagh! Somebody help!",
+        "Ahhh! Oh, it hurts!", "Owww, me knee!", "Argh! Bloody hell!", "Hnngh! Ahh!", "Aaah! Stop! Stop!", "Ugh! Ahh, me ribs!",
+        "Aah! Oh no, no, no!", "Owww! Me head!", "Argh! What the...!", "Aaagh! Me ankle!", "Ah! Ahh! Oh God, help me!",
+        "Uhh... ow... ow.", "Aagh! Christ!", "Ow! Ya hit me!"]
+    },
+    "hit_witness": {
+      "about": "someone nearby who just saw a car hit a person",
+      "emotion": "horror", "intensity": 0.95, "who": "crowd", "per_voice": 4,
+      "directions": {"Somebody call Triple Zero!":"a panicked scream, frantic, waving for help"},
+      "lines": ["Oh my God!", "Oh my God, he just hit someone!", "Somebody call Triple Zero!", "Call an ambulance! Quick!",
+        "Did you see that?!", "Stop! Stop the car!", "Get his rego! Get his rego!", "Jesus Christ!", "Oh no, no, no!",
+        "Are they alright?!", "He just drove straight into 'em!", "Somebody help! Quick!", "Holy shit!", "What is he doin'?!",
+        "He didn't even brake!", "Somebody stop him!", "Oh my God, they're not moving!", "Mate! MATE! You just hit someone!",
+        "Bloody hell! Call the cops!", "Oi! You just ran 'em over!", "Oh Jesus, oh Jesus!", "Don't move 'em, don't move 'em!",
+        "Someone ring an ambo!", "He's not stoppin'!", "No way... no way!", "Watch out! He's still goin'!",
+        "That's a hit-and-run, that is!", "Everyone get back!"]
+    },
+    "near_miss": {
+      "about": "a pedestrian the player's car or scooter just bumped or nearly ran over",
+      "emotion": "angry", "intensity": 0.8, "who": "crowd", "per_voice": 3,
+      "directions": {"Oi! Watch where you're goin'!":"furious, jumping back, shaking a fist","Learn to drive, ya dickhead!":"red-faced fury, screaming after the car","Watch it, ya dickhead!":"an outraged bark, leaping out of the way"},
+      "lines": ["Oi! Watch it!", "You nearly hit me, ya muppet!", "Slow down, mate!", "Footpath's for walkin', dickhead!",
+        "Are ya blind?!", "Oi! Watch where you're goin'!", "Jesus, watch where you're goin'!", "Learn to drive, ya dickhead!",
+        "Whoa! Easy, mate!", "You right?! Nearly flattened me!", "Oi! Get off the footpath!", "What's your problem, mate?!",
+        "Bloody idiot!", "Hey! You coulda killed me!", "Pull your head in!", "Mate, seriously?!", "Oi, eyes on the road!",
+        "Are ya off ya face or what?!", "Watch it, ya dickhead!", "Oi! That's my foot!"]
+    },
+    "near_shout": {
+      "about": "the instant shout of someone the player drives at (src/cityai.js near misses), before the AI answers",
+      "emotion": "angry", "intensity": 0.8, "who": "crowd", "per_voice": 5,
+      "lines": ["Oi!", "Whoa!", "Jesus!", "Hey!", "Oh my God!", "Whoa, whoa!", "Oi, watch it!", "Bloody hell!", "Christ!",
+        "Hey, hey!", "Oi, slow down!", "Geez!", "Mate!", "Watch out!"]
+    },
+    "ch_beg": {
+      "about": "a crackhead asking for money, a durry, a phone",
+      "emotion": "pleading", "intensity": 0.6, "who": "crackhead",
+      "lines": ["Oi, oi! Bro! Got a spare gold coin?", "Scuse me, mate, you got a durry on ya?", "Lend us your phone, bruz, I gotta ring me mum.",
+        "Just need two bucks for the bus, eh. Two bucks.", "Bro. Bro. Listen to me for one sec, yeah?", "You got a lighter? C'mon, I seen ya smokin'.",
+        "Help a brother out, eh? Just a few bucks.", "Mate, I'm not gonna lie to ya, I'm starvin'.", "Spare some change for a feed, bruz?",
+        "Oi, cuz! You got five bucks? I'll pay ya back, true god.", "I just need to get to Roma Street, mate. Swear.",
+        "Deadset, I lost me wallet. Can you help us out?", "Got any change? Anything, bro, anything.",
+        "Just one durry. One. I'll leave ya alone after.", "C'mon mate, it's for Maccas, I promise.",
+        "Oi, you look like a good bloke. Spare a dollar?", "Bruz, me phone's dead and me missus is waitin'.",
+        "Can you shout us a pie from the servo, eh?", "Bro, please, I'm not askin' for much.", "Hey, hey, hey. Wait. You got any coins?"]
+    },
+    "ch_aggro": {
+      "about": "a crackhead angry and coming after the player",
+      "emotion": "angry", "intensity": 0.95, "who": "crackhead",
+      "lines": ["What are you lookin' at, ya dog?!", "Don't you walk away from me!", "I'll smash ya, I swear to God!", "Come 'ere! COME 'ERE!",
+        "You think you're better than me, eh?!", "Oi! I'm talkin' to you!", "Get back 'ere, ya mongrel!", "I'll flog ya, ya little dog!",
+        "You want a go, do ya?! C'mon then!", "Run, ya coward! I'm comin'!", "I'm gonna rip your head off!", "Oi! Oi! Don't you ignore me!",
+        "You're dead, bruz! Dead!", "That's a dog act, that is!", "Stop runnin', ya gutless mongrel!", "I'll deck ya! I swear I'll deck ya!",
+        "Who do you think you are, eh?!", "Get 'ere, dickhead!", "You disrespectin' me?! Eh?!", "I'm gonna get ya, bruz! I'm gonna get ya!",
+        "C'mon, square up! Square up!", "Nobody talks to me like that!", "You're cooked, mate! You're cooked!", "Oi, piss off before I smash ya!",
+        "You wanna go?! Let's go!", "I'll bash ya, ya weak dog!", "Don't make me come over there!", "Think you're tough, eh?! Eh?!",
+        "I'll knock ya out, cuz!", "You'll cop it, ya mongrel!", "Get back here and fight me!", "Yeah, keep walkin'! I'll find ya!"]
+    },
+    "ch_scooter": {
+      "about": "a crackhead yelling at the player riding past on a scooter",
+      "emotion": "angry", "intensity": 0.9, "who": "crackhead",
+      "lines": ["Oi! That's my scooter, ya dog!", "Give us a ride on that, bruz!", "Get off the scooter, c'mon!", "Oi! Share the scooter, mate!",
+        "Nice scooter, eh. Hand it over!", "Get off that and fight me!", "Think ya fast on that, do ya?!", "I'll kick ya off that thing!",
+        "Oi! Stop! Gimme a go!", "That's stolen, that is! I seen ya!", "Get off the footpath with that, ya dog!", "Scootin' away, eh?! Coward!"]
+    },
+    "ch_hit": {
+      "about": "a crackhead the player just punched or knocked",
+      "emotion": "pain", "intensity": 0.95, "who": "crackhead",
+      "lines": ["Argh!", "Ya mongrel!", "Ow! Oi!", "Aaagh!", "Me nose! Me nose!", "Ah, ya dog!", "Argh, that hurt, ya bastard!", "Ooh! Me jaw!",
+        "Ow! Ow! Righto, righto!", "Ahh! You'll cop it now!", "Oof! Ya king-hittin' dog!", "Argh! Me eye!", "Ugh! Cheap shot, bruz!",
+        "Ahh! That's it, you're dead!", "Owww, me ribs!", "Ya hit me! Ya actually hit me!", "Aagh! Bloody hell!", "Hnngh! Dog act!"]
+    },
+    "ch_down": {
+      "about": "a crackhead beaten, on the ground, giving up",
+      "emotion": "afraid", "intensity": 0.8, "who": "crackhead",
+      "lines": ["Alright, alright! I'm done!", "Me ribs, bro... me ribs...", "Okay, okay, okay...", "Enough! Enough, bruz!", "I give up, I give up!",
+        "Leave it, mate, leave it!", "Don't hit me no more, eh?", "Ahh... I can't breathe...", "Nah, nah, I'm cooked. I'm cooked.",
+        "Just go, bruz. Just go.", "Ow... me head's spinnin'...", "I'm stayin' down, I'm stayin' down!"]
+    },
+    "ch_paid": {
+      "about": "a crackhead the player gave money",
+      "emotion": "happy", "intensity": 0.7, "who": "crackhead",
+      "directions": {"Too easy, bro. Too easy.":"overjoyed and giggling, raspy, jittery, broad ocker Aussie"},
+      "lines": ["Legend! Legend, brother!", "Too easy, bro. Too easy.", "You're a good man. Good man.", "Ah, thank you, thank you, bruz!",
+        "Deadset legend, you are!", "Cheers, mate. God bless ya.", "Ah, you beauty!", "Mad. Absolutely mad. Cheers, cuz!",
+        "I'll remember this, bro. True god.", "Ah, you're a lifesaver, mate!", "Yes! Maccas, here I come!", "Onya, bruz! Onya!"]
+    },
+    "ch_greedy": {
+      "about": "a crackhead given too little, wanting more",
+      "emotion": "angry", "intensity": 0.85, "who": "crackhead",
+      "lines": ["That's it?! Two bucks?! Give us the wallet!", "Nah, nah. I want the lot.", "Two bucks? What am I, a charity?!",
+        "C'mon, you got more than that!", "Is that it? Tight-arse!", "Nah, nah, nah. Empty ya pockets.", "I seen your wallet, bruz. Hand it over!",
+        "Don't insult me, eh! Gimme a twenty!", "Gold coin? You serious?!", "That won't even buy a durry!"]
+    },
+    "ch_lost": {
+      "about": "a crackhead who lost the player in a chase, yelling after them",
+      "emotion": "taunt", "intensity": 0.9, "who": "crackhead",
+      "lines": ["Yeah, run, ya dog!", "I'll find ya!", "Yeah, you better run!", "Run home to ya mum!", "Gutless! Absolutely gutless!",
+        "Next time, bruz! Next time!", "I know your face now!", "Yeah, keep runnin', ya coward!", "Ha! Look at 'im go!",
+        "Don't come back 'round 'ere!", "This is my street, ya dog!", "Yeah, piss off!", "I'll get ya later, true god!",
+        "Weak! You're weak, bruz!", "Run, ya chicken! Run!", "Go on! Get outta here!"]
+    },
+    "ch_mutter": {
+      "about": "a crackhead talking to himself",
+      "emotion": "mutter", "intensity": 0.4, "who": "crackhead",
+      "lines": ["They're all watchin' me...", "Where's me thong?", "Nah nah nah nah nah...", "Gotta get to the Valley...", "Who took me bag?!",
+        "Someone owes me fifty bucks...", "Bloody pigeons... always lookin' at me...", "It was right 'ere, I swear...", "Nah, I didn't do nothin'...",
+        "Where's Dazza gone...?", "Can't trust no one in this city...", "Need a durry... need a durry...", "Stupid bus... never comes...",
+        "Yeah nah, yeah nah, yeah...", "They changed the locks on me...", "Mum's gonna kill me..."]
+    },
+    "ch_cops": {
+      "about": "a crackhead when the police turn up",
+      "emotion": "afraid", "intensity": 0.85, "who": "crackhead",
+      "lines": ["Cops! I'm out!", "Nah, not the coppers!", "It wasn't me! It wasn't me!", "Oh, here we go. The pigs.", "Sirens! I'm gone, bruz!",
+        "I didn't do nothin', officer!", "Nah, I'm not goin' back inside!", "Run! It's the jacks!", "Leave me alone, I'm just walkin'!",
+        "Oh, for... I'm out, I'm out!"]
+    },
+    "heard_phone_m_young": {
+      "about": "one side of a phone call someone is having as the player walks past (src/overheard.js): a young man",
+      "emotion": "phone", "intensity": 0.5, "who": "m_young", "per_voice": 4, "kind": "phone", "quiet": true,
+      "lines": [
+                "Nah, I'm on the 199, it's packed. Some bloke's got a surfboard on here.",
+                "Mate, I've been waiting so long for this bus I've grown a beard. No, an actual beard.",
+                "Yeah, nah, I'm not coming to the Valley tonight. I said that last week, I know.",
+                "Tell him I'll pay him back Friday. Which Friday? A Friday.",
+                "No, Mum, I'm wearing sunscreen. ...Mostly on my face.",
+                "A bin chicken just took half my sausage roll. Just walked up and took it.",
+                "Yeah, I'm at Maccas. No, the other Maccas. There's like four of them.",
+                "Nah, I can't do Straddie this weekend, I've got exactly eleven dollars.",
+                "My aircon's dead and it's thirty-four degrees. I'm basically soup.",
+                "Just tell her you like her. ...No, not like that. Normally.",
+                "I'm not saying the Broncos are cursed. I'm just saying it's been a while.",
+                "Yeah, I tapped my phone. Fifty cents, legend. Best thing they've ever done.",
+                "I'm not lost. I'm just taking the scenic route through the Valley.",
+                "I put the scooter back. It's in the river? No it's not. Is it?"
+      ]
+    },
+    "heard_phone_m_mid": {
+      "about": "one side of a phone call someone is having as the player walks past (src/overheard.js): a man in his thirties to fifties",
+      "emotion": "phone", "intensity": 0.5, "who": "m_mid", "per_voice": 3, "kind": "phone", "quiet": true,
+      "lines": [
+                "Yeah, I'm on my way. I'm on Adelaide Street. No, the other end.",
+                "Mate, the Gateway was a car park this morning. I've aged ten years.",
+                "Love, I'm at Bunnings. I came in for one hose fitting. I've got a trolley.",
+                "No, I didn't forget the snags. I forgot the barbie. Different problem.",
+                "Tell the boss I'm on smoko. I've been on smoko since nine, but tell him anyway.",
+                "Yeah, the possum's back. It's sitting on the roof like it pays rent.",
+                "Nah mate, I reckon it'll storm. It won't, but I reckon it will.",
+                "I'm not saying the ref was blind. I'm saying he should get his eyes checked.",
+                "Yeah, Shazza's having her fortieth on the Coast. On the Coast. In this traffic.",
+                "I'll be home by six. Six-ish. Seven at the latest. Don't wait up.",
+                "Darl, I'm looking at the bin chickens and they're looking right back at me.",
+                "No, I'm not buying a jet ski. I'm just looking at jet skis. Big difference.",
+                "It's thirty-eight degrees. I've sweated through a shirt I'm not even wearing.",
+                "Yep, parking fine on Ann Street. Four minutes over. Four.",
+                "Yeah, I know a bloke who can fix it. No, a different bloke. The good bloke.",
+                "Tell your brother the ute's not a taxi. And he owes me for fuel.",
+                "Footy tipping? Dead last. The dog's beating me, and he picks by sniffing.",
+                "Nah, she's from Sydney. She thinks this is hot. Bless her."
+      ]
+    },
+    "heard_phone_m_old": {
+      "about": "one side of a phone call someone is having as the player walks past (src/overheard.js): an older man",
+      "emotion": "phone", "intensity": 0.5, "who": "m_old", "per_voice": 4, "kind": "phone", "quiet": true,
+      "lines": [
+                "No, love, I'm in the city. I came in for the sales. There are no sales.",
+                "I remember when the trams ran down Queen Street. Yes, I'm telling you again.",
+                "The grandkids broke the phone again. No, this is the other phone.",
+                "I'm not wearing a jumper, it's twenty-two degrees. Your mother's wearing two.",
+                "Tell the doctor my knee's fine. It's the rest of me that's crook.",
+                "I didn't get lost. They've moved the buildings around since I was last in.",
+                "Yes, I had a pie. No, I didn't have a salad. Nobody has a salad.",
+                "The bloke at the bowls club reckons it'll rain. He's been wrong since nineteen ninety.",
+                "I'm at the bus stop. Since when do you tap a phone on a bus?",
+                "Your mother wants to know if you're eating. I want to know if you've paid me back.",
+                "Daylight saving? Over my dead body. It'd fade the curtains.",
+                "Origin? We'll win it next year. We always win it. Well, we used to always win it."
+      ]
+    },
+    "heard_phone_f_young": {
+      "about": "one side of a phone call someone is having as the player walks past (src/overheard.js): a young woman",
+      "emotion": "phone", "intensity": 0.5, "who": "f_young", "per_voice": 4, "kind": "phone", "quiet": true,
+      "lines": [
+                "Babe, I'm literally five minutes away. Okay, fifteen. The bus went past full.",
+                "No, I'm not coming out, I've got a nine a.m. lecture. ...Fine. One drink.",
+                "A bin chicken just stole my sushi. Like, looked me in the eye and stole it.",
+                "My thong broke on Queen Street. I'm walking like a penguin.",
+                "I'm not saying he's boring. I'm saying he talks about protein a lot.",
+                "Mum, I'm fine, it's just humid. I'm not sweating, I'm glowing. A lot.",
+                "No, I'm at South Bank. Streets Beach. The beach with no ocean, yeah.",
+                "I got an e-scooter and it died halfway up the hill. On the hill!",
+                "Tell her I said happy birthday. And that her ex is here. Don't tell her that.",
+                "The Valley's packed tonight. Everyone's out. Even Jess is out.",
+                "I'm living on two-minute noodles till payday. The fancy ones, but still.",
+                "He says he's moving to the Sunny Coast next year. He's said that for three years.",
+                "I've walked past this coffee place four times. It's on the map. It's not on the street.",
+                "Nah, my phone's on three percent, so if I die, I love you."
+      ]
+    },
+    "heard_phone_f_mid": {
+      "about": "one side of a phone call someone is having as the player walks past (src/overheard.js): a woman in her thirties to fifties",
+      "emotion": "phone", "intensity": 0.5, "who": "f_mid", "per_voice": 3, "kind": "phone", "quiet": true,
+      "lines": [
+                "Yes, I'm at the Mall. No, I haven't found anything for your mum. Again.",
+                "The kids won't get out of Streets Beach. I told them it's not even the ocean.",
+                "Love, take the snags out of the freezer. No, the other snags.",
+                "I've been on hold with the council for forty minutes. The music's lovely, at least.",
+                "I'm not saying Sharon's dramatic, but she's called a storm the big one eleven times.",
+                "The aircon at work's broken. We're all just sitting there, melting quietly.",
+                "Yes, I booked the Sunny Coast. Yes, I checked the forecast. Twice. Three times.",
+                "Tell your father the possum is not a pet. Stop feeding it.",
+                "I'm on the CityCat. It's lovely. Some bloke's eating prawns next to me, but lovely.",
+                "No, I didn't buy anything. I bought a few things. They were on sale.",
+                "The 199 went past full. Twice. I'm walking. I'm basically training for a marathon.",
+                "I saw your cousin at Bunnings. She said hi. She also said she owes you nothing.",
+                "I'm at the dentist. Well, outside the dentist. Working up to it.",
+                "No, I'm not angry. I'm humid. There's a difference.",
+                "Tell him I'm in a meeting. I'm not, I'm at the Botanic Gardens with a coffee.",
+                "She's from Melbourne. She's told me their coffee's better four times. Four.",
+                "Yes, I'm wearing a hat. It's a sun hat. It's not a statement, it's survival.",
+                "He said he'd be ten minutes. That was a Brisbane ten minutes, so, half an hour."
+      ]
+    },
+    "heard_phone_f_old": {
+      "about": "one side of a phone call someone is having as the player walks past (src/overheard.js): an older woman",
+      "emotion": "phone", "intensity": 0.5, "who": "f_old", "per_voice": 4, "kind": "phone", "quiet": true,
+      "lines": [
+                "I'm in the city, love. I took the bus. Fifty cents! Fifty!",
+                "No, I don't need a lift. I'm seventy-six, not dead.",
+                "Your father's watching the cricket again. He's been watching it since nineteen eighty.",
+                "The brush turkey's dug up my whole garden. I'm going to have words with it.",
+                "Yes, I'm wearing a hat. No, not that hat. The good hat.",
+                "I went to the Museum. Very nice. Too many dinosaurs.",
+                "Tell Margaret I saw her son at Bunnings. He looked tired. Tell her that.",
+                "The possums had a party in the roof again. I wasn't invited.",
+                "I'm not going to the Coast, love. Too many Gold Coast drivers. They're all mad.",
+                "Your sister's moving to Sydney. I said she'll be back. They always come back.",
+                "No, I don't know what an app is. I've got the bus timetable. On paper.",
+                "It's thirty degrees and the man on the radio says it's mild. Mild!"
+      ]
+    },
+    "heard_office": {
+      "about": "someone muttering to themselves as the player walks past (src/overheard.js): an office worker",
+      "emotion": "grumble", "intensity": 0.4, "who": "crowd", "per_voice": 1, "kind": "mutter", "quiet": true, "archetype": "office",
+      "lines": [
+                "Four hundred emails. Four hundred. Who sends four hundred emails?",
+                "That meeting could've been an email. That email could've been nothing.",
+                "Where did I park... level three? Level four. It's always level four.",
+                "Coffee. Coffee first. Then the spreadsheet. Then more coffee.",
+                "A fire drill. Of course there's a fire drill. It's thirty degrees.",
+                "Why does every lift in this city stop at every floor?",
+                "I'm going to quit. After lunch. After payday. Next year.",
+                "Lanyard, phone, keys... where's the lanyard. It's on me. Right.",
+                "If one more person says circle back...",
+                "Forty-five dollars for parking. I should have caught the bus.",
+                "Smile. Nod. Say great question. Works every time.",
+                "I'll answer that email when it cools down. March, maybe.",
+                "Someone's microwaved fish again. I can smell it from the street.",
+                "Big breath. It's only Tuesday. It feels like Thursday."
+      ]
+    },
+    "heard_tradie": {
+      "about": "someone muttering to themselves as the player walks past (src/overheard.js): a tradie",
+      "emotion": "grumble", "intensity": 0.4, "who": "tradie", "per_voice": 2, "kind": "mutter", "quiet": true, "archetype": "tradie",
+      "directions": {"Chuck it in the ute, mate.":"gruff and lazy, broad Brisbane tradie","Smoko in five.":"reverent, counting down, broad Brisbane tradie","Sparky reckons he'll be here by lunch. Sure.":"dripping sarcasm, broad Brisbane tradie","I'm on the tools tomorrow. I'm not staying out.":"firm but unconvincing, broad Brisbane tradie","Grab us a pie if you're at the servo.":"hopeful, starving, broad Brisbane tradie","Mate, I'm in hi-vis. How'd you miss me?":"outraged disbelief, broad Brisbane tradie","Knock off early Friday? Now you're talking.":"delighted and sly, broad Brisbane tradie"},
+      "lines": [
+                "Wrong part. Again. He said the blue one. This is the blue one.",
+                "Smoko's sacred. Don't talk to me about the job on smoko.",
+                "Who parks a Prado across a loading zone? Who does that?",
+                "Up since half four for this. Half four.",
+                "That's not a crack, that's a feature. Tell the client it's a feature.",
+                "If it rains on that slab, I'm moving to the Sunny Coast.",
+                "Pie, iced coffee, back on the tools. Living the dream.",
+                "My ute's got a ticket. My ute. While I was unloading it.",
+                "Hi-vis in this heat. It's like wearing a raincoat in a sauna.",
+                "Boss reckons we'll be done Friday. Which Friday, he didn't say.",
+                "Measure twice, cut once. Measure three times. Good.",
+                "Who designed this building? Did they want it to be hard to fix?",
+                "Chuck it in the ute, mate.",
+                "Smoko in five.",
+                "Sparky reckons he'll be here by lunch. Sure.",
+                "I'm on the tools tomorrow. I'm not staying out.",
+                "Grab us a pie if you're at the servo.",
+                "Mate, I'm in hi-vis. How'd you miss me?",
+                "Knock off early Friday? Now you're talking."
+              ]
+    },
+    "heard_student": {
+      "about": "someone muttering to themselves as the player walks past (src/overheard.js): a uni student",
+      "emotion": "grumble", "intensity": 0.4, "who": "young", "per_voice": 2, "kind": "mutter", "quiet": true, "archetype": "student",
+      "directions": {"Yeah nah, I'm not going back to the Valley tonight.":"groaning, still hungover, adamant","Nah yeah, I'm keen. Just give us ten.":"lazy but keen, yawning","Reckon it'll storm this arvo?":"squinting at the sky, wary","Mate, parking in the city is cooked.":"an exasperated rant","Someone nicked my sunnies.":"outraged and baffled","Duck into Woolies, grab us some Tim Tams.":"pleading, a sweet-tooth emergency","Who's smashed the whole box of Shapes?":"betrayed and outraged","Servo pie at this hour? Dangerous.":"half impressed, half horrified","He stacked the scooter right outside the pub.":"cracking up laughing","That bloke's a bit sus.":"a suspicious whisper","Old mate's blocking the driveway again.":"seething","I'm absolutely devo.":"melodramatic despair, comedic","Good on ya, legend.":"warm and chuffed","Yeah nah, give that a miss.":"dry and firm","Can't be bothered walking. Fifty-cent bus.":"lazy and smug"},
+      "lines": [
+                "Two-minute noodles again. Chicken flavour. Living large.",
+                "If I skip one more lecture, they'll forget I exist. Good.",
+                "Assignment's due at midnight. It's fine. It's fine. It's not fine.",
+                "One more coffee and I'll be able to see sounds.",
+                "Group assignment. Four of us. I'm doing all of it. Classic.",
+                "Party tonight or the library? It's the library. It's always the library.",
+                "Rent's due Friday. My bank account just laughed at me.",
+                "Read the readings. All of them. Or the first page. Or the title.",
+                "I'm not procrastinating. I'm walking to think.",
+                "Fifty cents for the bus. Finally, something I can afford.",
+                "Yeah nah, I'm not going back to the Valley tonight.",
+                "Nah yeah, I'm keen. Just give us ten.",
+                "Reckon it'll storm this arvo?",
+                "Mate, parking in the city is cooked.",
+                "Someone nicked my sunnies.",
+                "Duck into Woolies, grab us some Tim Tams.",
+                "Who's smashed the whole box of Shapes?",
+                "Servo pie at this hour? Dangerous.",
+                "He stacked the scooter right outside the pub.",
+                "That bloke's a bit sus.",
+                "Old mate's blocking the driveway again.",
+                "I'm absolutely devo.",
+                "Good on ya, legend.",
+                "Yeah nah, give that a miss.",
+                "Can't be bothered walking. Fifty-cent bus."
+              ]
+    },
+    "heard_retiree": {
+      "about": "someone muttering to themselves as the player walks past (src/overheard.js): a retiree",
+      "emotion": "grumble", "intensity": 0.4, "who": "old", "per_voice": 2, "kind": "mutter", "quiet": true, "archetype": "retiree",
+      "lines": [
+                "Too many scooters. They come out of nowhere, like possums.",
+                "Where did they put the post office? It used to be right here.",
+                "Twenty-five degrees and they're all in shorts. I've got my cardigan, thank you.",
+                "My knees say it'll rain. My knees are never wrong. Well, sometimes.",
+                "That bin chicken's been following me since the Mall. I've got nothing for you.",
+                "In my day you didn't need an app to catch a bus. You just waved.",
+                "Chemist, bank, then the pie shop. Pie shop first, actually.",
+                "They've changed the Mall again. Every time I come in, it's a different Mall.",
+                "Brisbane's got so big. Used to be you knew everyone on this street.",
+                "Right. Where did I leave the car. I didn't bring the car. Right."
+      ]
+    },
+    "heard_local": {
+      "about": "someone muttering to themselves as the player walks past (src/overheard.js): a Brisbane local",
+      "emotion": "grumble", "intensity": 0.4, "who": "crowd", "per_voice": 1, "kind": "mutter", "quiet": true, "archetype": "local",
+      "directions": {"Fifty cents on the CityCat. How good's that?":"gleeful and proud","Traffic's cooked around the Gabba.":"fed up, grumbling","Caxton's going off tonight.":"hyped","Heading up the Sunny Coast this weekend.":"smug and excited","Straddie if the weather holds.":"hopeful and dreamy","Grab your togs.":"cheerful and insistent","Two scallops, extra chicken salt.":"ordering with relish","Bloody scrub turkey's wrecked the garden again.":"seething, furious","Storm's coming. Get the washing in.":"urgent and bossy","Carn the Maroons!":"roaring, a fist pump","Ekka Wednesday off. Beautiful.":"blissful and smug","I'm only going to Bunnings for a snag.":"unconvincing, guilty","Do a Tim Tam Slam, coward.":"taunting, cackling","Three heaped spoons of Milo minimum.":"dead serious, outraged at anything less","Extra chicken salt, mate.":"enthusiastic","HSP after the Valley?":"conspiratorial and hungry","Who's bringing the pav?":"excited, suspicious","Bin chicken's nicked me sausage roll.":"outraged and betrayed","Maccas run? I'm keen.":"eager, rubbing their hands"},
+      "lines": [
+                "Storm's coming. It's not coming. It's never coming.",
+                "Who leaves a scooter in the middle of the footpath? Who raised you?",
+                "Humid as. I'm melting. I'm a puddle with a phone.",
+                "Bin chicken, I swear, if you come one step closer...",
+                "I'll just pop into Bunnings. For one thing. One thing.",
+                "Parking on Ann Street. I'd have more luck parking on the moon.",
+                "The river's brown again. It's always brown. It's a feature.",
+                "Where are my sunnies... they're on my head. Course they are.",
+                "Every arvo the clouds come over and do absolutely nothing.",
+                "Straddie next weekend. Definitely. For real this time.",
+                "The mozzies have had another go at me. I'm basically a buffet.",
+                "Who moved the bus stop? It was right here yesterday.",
+                "They've dug up this street four times this year. What are they looking for?",
+                "Thirty-two degrees and some bloke's in a puffer jacket. Respect.",
+                "Fifty cents on the CityCat. How good's that?",
+                "Traffic's cooked around the Gabba.",
+                "Caxton's going off tonight.",
+                "Heading up the Sunny Coast this weekend.",
+                "Straddie if the weather holds.",
+                "Grab your togs.",
+                "Two scallops, extra chicken salt.",
+                "Bloody scrub turkey's wrecked the garden again.",
+                "Storm's coming. Get the washing in.",
+                "Carn the Maroons!",
+                "Ekka Wednesday off. Beautiful.",
+                "I'm only going to Bunnings for a snag.",
+                "Do a Tim Tam Slam, coward.",
+                "Three heaped spoons of Milo minimum.",
+                "Extra chicken salt, mate.",
+                "HSP after the Valley?",
+                "Who's bringing the pav?",
+                "Bin chicken's nicked me sausage roll.",
+                "Maccas run? I'm keen."
+              ]
+    },
+    "heard_delivery": {
+      "about": "someone muttering to themselves as the player walks past (src/overheard.js): a food delivery rider",
+      "emotion": "grumble", "intensity": 0.4, "who": "delivery", "per_voice": 1, "kind": "mutter", "quiet": true, "archetype": "delivery",
+      "lines": [
+                "Level twenty-three and no lift card. Course there's no lift card.",
+                "Order's going cold and the customer's not answering. Classic.",
+                "Fifty cent tip. Fifty cents. I'll frame it.",
+                "Three orders behind and it's starting to spit. Lovely.",
+                "No buzzer, no name on the door, just vibes. Great.",
+                "Every building in this city has a secret entrance and none of them have a sign.",
+                "Leave it at the door, they said. Which door? There's six doors.",
+                "One more delivery and I'm getting a pie. Two more. Then a pie."
+      ]
+    },
+    "heard_backpacker": {
+      "about": "someone muttering to themselves as the player walks past (src/overheard.js): a backpacker (English, Canadian or American)",
+      "emotion": "grumble", "intensity": 0.4, "who": "backpacker", "per_voice": 3, "kind": "mutter", "quiet": true, "archetype": "backpacker",
+      "lines": [
+                "Eighty-eight days of farm work. Eighty-eight. I'll come back a mango.",
+                "It's snowing back home and I'm sweating through my shirt. Perfect.",
+                "Why is everything here trying to kill me? Even the birds.",
+                "They call it a bin chicken. It's not a chicken. It's a bin dinosaur.",
+                "The hostel has a party every night. I need a holiday from my holiday.",
+                "Fifty cents for the bus. Back home that doesn't even open the door.",
+                "Mate. I'm saying mate now. I've been here a week.",
+                "My van got a parking ticket. My van is my house. My house got a ticket."
+      ]
+    },
+    "heard_gym": {
+      "about": "someone muttering to themselves as the player walks past (src/overheard.js): a gym junkie",
+      "emotion": "grumble", "intensity": 0.4, "who": "young", "per_voice": 2, "kind": "mutter", "quiet": true, "archetype": "gym",
+      "lines": [
+                "Leg day. I'm walking like a newborn giraffe.",
+                "A hundred and sixty grams of protein. I'm at forty. I need to eat a chicken.",
+                "Don't skip leg day, they said. Now I can't do stairs.",
+                "Shaker bottle's leaking. My whole bag smells like vanilla.",
+                "Six a.m. session done. I'm basically a superhero. A tired one.",
+                "Rest day means walking past the gym to look at the gym.",
+                "If I see one more e-scooter, that's cardio, I'm hurdling it.",
+                "Abs are made in the kitchen. My kitchen is Maccas. Working on it."
+      ]
+    },
+    "heard_footy_fan": {
+      "about": "someone muttering to themselves as the player walks past (src/overheard.js): a footy fan in their team jersey",
+      "emotion": "grumble", "intensity": 0.45, "who": "crowd", "per_voice": 1, "kind": "mutter", "quiet": true, "archetype": "footy_fan",
+      "lines": [
+                "Forward pass. That was a forward pass. Everyone saw it.",
+                "Get the ref some glasses. Get him two pairs.",
+                "We'll win next week. We always say that. This time we mean it.",
+                "My footy tipping's dead last. My dog's ahead of me.",
+                "Queenslander. Queenslander. Queenslander.",
+                "Third jersey this season. I'm going to have some explaining to do.",
+                "If he kicks it out on the full again, I'm going onto the field myself.",
+                "I'm not superstitious. I've just worn these socks every game since two thousand and six.",
+                "Caxton Street after the game. Just one. Maybe two.",
+                "That's a penalty. That's a penalty in any sport. That's a penalty in tennis."
+      ]
+    },
+    "heard_council": {
+      "about": "someone muttering to themselves as the player walks past (src/overheard.js): a council worker in hi-vis",
+      "emotion": "grumble", "intensity": 0.4, "who": "council", "per_voice": 1, "kind": "mutter", "quiet": true, "archetype": "council",
+      "lines": [
+                "Same pothole. Third time this year. We're friends now, the pothole and me.",
+                "Look busy, the councillor's coming. Lean on the shovel with purpose.",
+                "Bin chickens got into the Mall bins again. Little feathered criminals.",
+                "Hi-vis and a clipboard. Nobody asks questions. Best uniform in the world.",
+                "Who planted a fig tree on top of a footpath? Who signed off on that?",
+                "Roadworks again. Different hole, same road.",
+                "If one more person asks me when it'll be finished... I don't know, mate.",
+                "Tea at ten, lunch at twelve, smoko at three. That's the job."
+      ]
+    },
+    "moment_ibis": {
+      "about": "a seated person whose sandwich a bin chicken just snatched (src/moments.js)",
+      "emotion": "angry", "intensity": 0.8, "who": "moments", "per_voice": 1, "kind": "moment",
+      "directions": {"You bloody bin chicken! Give it back!":"a furious shriek, chasing the bird, comedic"},
+      "lines": [
+                "Oi! That's my sanga, ya bin chicken!",
+                "Get back here! That was my lunch!",
+                "Are you serious? It looked me in the eye and took it!",
+                "You bloody bin chicken! Give it back!",
+                "Unbelievable. Eight bucks, that sandwich.",
+                "That's it, I'm eating inside from now on.",
+                "Hey! Hey! That's not for you!",
+                "Every time. Every single time, the bin chickens.",
+                "Go on then, enjoy it, ya feathered mongrel.",
+                "I didn't even get one bite!"
+      ]
+    },
+    "moment_ibis_laugh": {
+      "about": "a bystander who just saw a bin chicken steal someone's sandwich (src/moments.js)",
+      "emotion": "happy", "intensity": 0.7, "who": "moments", "per_voice": 1, "kind": "moment",
+      "lines": [
+                "Ha! The bin chicken got ya!",
+                "Mate, it's got your whole sandwich!",
+                "That's Brisbane, hey. Hold onto your lunch.",
+                "That was a clean steal, that.",
+                "Should've held on tighter, hey!",
+                "Oh, he's gone. Your sanga's gone, mate.",
+                "They're organised, those bin chickens.",
+                "Ten out of ten for the bird. Zero for you."
+      ]
+    },
+    "moment_magpie": {
+      "about": "someone a swooping magpie is going for (src/moments.js, spring only)",
+      "emotion": "afraid", "intensity": 0.85, "who": "moments", "per_voice": 1, "kind": "moment",
+      "lines": [
+                "Argh! Get off! Get off me!",
+                "Not again! Every bloody spring!",
+                "Oi! I didn't do anything to you!",
+                "Watch out, it's coming back!",
+                "My head! Mind the head!",
+                "That's it, I'm wearing a bucket on my head from now on.",
+                "Go away! Shoo! Shoo!",
+                "Why is it always me?",
+                "I'm on your side, mate! I'm on your side!",
+                "Run! It's got a mate!"
+      ]
+    },
+    "moment_hat": {
+      "about": "someone whose hat the wind just took (src/moments.js)",
+      "emotion": "annoyed", "intensity": 0.7, "who": "moments", "per_voice": 1, "kind": "moment",
+      "lines": [
+                "My hat! Come back here!",
+                "No, no, no, not the good hat!",
+                "Every time I wear a hat, the wind comes out.",
+                "Somebody grab that! Grab my hat!",
+                "That's a forty dollar hat, that!",
+                "Get back here, you stupid hat!",
+                "Oh, come on! There wasn't a breath of wind all day!",
+                "Of course. Of course it does that.",
+                "Stop! Hat! Stay!",
+                "Got it. Got it! Nope. Didn't get it."
+      ]
+    },
+    "moment_hat_got": {
+      "about": "someone who has just caught their runaway hat (src/moments.js)",
+      "emotion": "happy", "intensity": 0.6, "who": "moments", "per_voice": 1, "kind": "moment",
+      "lines": [
+                "Got ya!",
+                "Gotcha, ya little runaway.",
+                "Back on the head where you belong.",
+                "Phew. Right. Nobody saw that.",
+                "Ha! Too slow, wind!",
+                "And that's why I'm a hat person."
+      ]
+    },
+    "kebab_theft_mock": {
+      "about": "a passer-by who just saw the player run out of the kebab shop with a stolen kebab, the owner chasing (src/characters2026_world.js)",
+      "emotion": "teasing",
+      "intensity": 0.85,
+      "who": "crowd",
+      "per_voice": 3,
+      "lines": [
+        "Did you just nick a kebab? Grub!",
+        "Mate, pay for your kebab!",
+        "Ha! Kebab bandit!",
+        "Imagine stealing a kebab. Embarrassing.",
+        "Oi, shame! Pay the man!",
+        "Run, kebab boy, run!",
+        "He's gonna catch you, he's fast!",
+        "Stealing a kebab? That's a new low, mate.",
+        "Go on, give it back, ya grub!",
+        "Somebody call the kebab police!",
+        "Get him, boss!",
+        "Tight arse! It's seventeen bucks!",
+        "That's not how you order, champ.",
+        "Bloody hell, a kebab heist.",
+        "Chuck us a chip while you're running!",
+        "Shameful. Absolutely shameful.",
+        "Hope the garlic sauce was worth it!",
+        "Look at him leg it with a kebab!"
+      ]
+    },
+    "calorie_yap": {
+      "about": "Calories Guy (src/calorieguy.js), the fitness influencer at his table of fast food and donuts by the kebab shop on Albert St: yapping to the street and the phones filming him, sat at his table", "emotion": "excited", "intensity": 0.95, "who": "calorie", "kind": "calorie",
+      "lines": [
+        "G'day legends! This burger right here? Six hundred and forty calories. That's four and a half donuts, bro!",
+        "Large fries. Five hundred calories. That's three donuts for a side, bro! You'd never eat three donuts for a side!",
+        "This whole bucket of chicken? Fourteen donuts, bro. Fourteen! Calorie wise, same thing!",
+        "Big fizzy drink, three hundred calories. That's two donuts you're drinking through a straw, bro!",
+        "Twelve donuts, or one burger meal. Calorie wise? Identical. Mind blown, right?",
+        "Everyone thinks the salad's the healthy one. Bro, with that dressing? Three donuts!",
+        "Anyways bro, I didn't start making progress until I started tracking my calories. And my protein. Have a good day!",
+        "Thirty grams of protein in this burger, bro, but nine hundred calories. That's the trade! Track it!",
+        "You don't have to stop eating the food you love, bro. You just gotta know what's in it!",
+        "Hash brown! A hundred and fifty calories. One donut, every single morning. Adds up, bro!",
+        "Ten nuggets, four hundred and seventy calories. Three donuts in a little box, bro. Wild!",
+        "Protein, protein, protein! Hit your protein, bro, and the cravings sort themselves out!",
+        "I used to just hope for the best, bro. Hoping's not a plan. Tracking's a plan!",
+        "Calories in, calories out, bro. It's not magic, it's maths!",
+        "Who's filming? Get my good side, bro! Actually, both sides are my good side!",
+        "Brekkie wrap, five hundred calories. Coffee with three sugars, that's another donut. Bro!",
+        "If you wouldn't eat twelve donuts for lunch, have a think about that meal, bro. That's all I'm saying!",
+        "Anyways, track your calories and your protein, legends. Have a good day!",
+        "Hot chips. Love 'em, bro. But a family bag? That's eight donuts. Eight!",
+        "Brisbane! You're doing amazing. Now go track your protein!",
+        "This milkshake? Seven hundred calories. That's five donuts in a cup, bro. Five!",
+        "Like and follow, bro, and track your calories. Actually, calories first. Then follow!",
+        "A meat pie and a sausage roll for smoko? Bro, that's seven donuts before lunch!",
+        "And the dipping sauce! Nobody counts the dipping sauce, bro! Count the dipping sauce!",
+        "Why do they call me Calories Guy? 'Cause I count everything, bro! My calories and my protein!",
+        "Some days I eat the donuts too, bro! But I log 'em. Every single one!",
+        "Stay hydrated, hit your macros, and call your mum, bro. Have a good day!",
+        "Gravy on the chips? That's half a donut every dunk, bro. Every dunk!",
+        "I'm not saying never eat it, bro! I'm saying know the number!",
+        "Look at this stack. Twenty donuts, bro. That's one big night out. Calorie wise!",
+        "Bro, a cheeky late night burger is fine! Just put it in the app, bro!",
+        "Two scoops of protein, bro, and I'm a new man. Two scoops!",
+        "G'day legends, it's your boy Calories Guy! Let's talk calories!"
+      ]
+    },
+    "calorie_tip_parts": {
+      "about": "Calories Guy (src/calorieguy.js): his catchphrase, the two halves recorded on their own and joined round one of his tips (tools/calorie_guy/tip_combos.py -> calorie_tip); never said alone", "emotion": "excited", "intensity": 0.95, "who": "calorie", "kind": "calorie",
+      "directions": {"Anyways, what worked for me...": "a quick casual lead-in to camera, voice rising and trailing off into the tip that follows, not a full stop", "Hope that helps!": "a quick warm sign-off to camera, tacked straight onto the end of the tip, grinning"},
+      "lines": [
+        "Anyways, what worked for me...",
+        "Hope that helps!"
+      ]
+    },
+    "calorie_tip": {
+      "about": "Calories Guy (src/calorieguy.js): his catchphrase round one of his tips - one of these lines of calorie_yap / calorie_chase, about 1 time in 3 he says it (TIP_SHARE). Not recorded as a whole: tools/calorie_guy/tip_combos.py joins his recorded calorie_tip_parts round the tip's own take", "emotion": "excited", "intensity": 0.95, "who": "calorie", "kind": "calorie",
+      "lines": [
+        "Anyways, what worked for me... Calories in, calories out, bro. It's not magic, it's maths! Hope that helps!",
+        "Anyways, what worked for me... Protein, protein, protein! Hit your protein, bro, and the cravings sort themselves out! Hope that helps!",
+        "Anyways, what worked for me... You don't have to stop eating the food you love, bro. You just gotta know what's in it! Hope that helps!",
+        "Anyways, what worked for me... I used to just hope for the best, bro. Hoping's not a plan. Tracking's a plan! Hope that helps!",
+        "Anyways, what worked for me... Some days I eat the donuts too, bro! But I log 'em. Every single one! Hope that helps!",
+        "Anyways, what worked for me... I'm not saying never eat it, bro! I'm saying know the number! Hope that helps!",
+        "Anyways, what worked for me... Bro, a cheeky late night burger is fine! Just put it in the app, bro! Hope that helps!",
+        "Anyways, what worked for me... Two scoops of protein, bro, and I'm a new man. Two scoops! Hope that helps!",
+        "Anyways, what worked for me... Swap the bread for a bowl, bro! Saves you two donuts! Hope that helps!",
+        "Anyways, what worked for me... You can still have the kebab, bro! Just track it! Track it! Hope that helps!"
+      ]
+    },
+    "calorie_up": {
+      "about": "Calories Guy (src/calorieguy.js), the fitness influencer at his table of fast food and donuts by the kebab shop on Albert St: he has just seen the player walk into the kebab shop and jumps up from his table", "emotion": "excited", "intensity": 1.0, "who": "calorie", "kind": "calorie",
+      "lines": [
+        "Oh no. Oh no no no. Bro's going into the kebab shop!",
+        "Bro! Bro! Don't go in there without knowing the numbers!",
+        "Hold my donuts, guys. Bro's about to order a kebab!",
+        "Guys, keep filming. Watch this. Bro! Wait up!",
+        "Kebab shop? Bro, we need to have a chat!",
+        "Oh, this is content. Bro! Bro, hold on a sec!",
+        "Calories Guy's on the case! Bro, wait up!"
+      ]
+    },
+    "calorie_chase": {
+      "about": "Calories Guy (src/calorieguy.js), the fitness influencer at his table of fast food and donuts by the kebab shop on Albert St: he is following the player around, lecturing them about the calories in a kebab, annoying and relentless but friendly", "emotion": "excited", "intensity": 1.0, "who": "calorie", "kind": "calorie",
+      "lines": [
+        "Bro! That kebab is eleven hundred calories! That's eight donuts, bro!",
+        "The garlic sauce, bro! The garlic sauce alone is two donuts!",
+        "Mixed meat with cheese? That's nine donuts wrapped in bread, bro!",
+        "Get the chicken, no cheese, sauce on the side! I'm begging you, bro!",
+        "Bro, wait up! I just wanna talk about your protein!",
+        "Do you even know how many calories are in that? I do! Eleven hundred!",
+        "And chips on the side? Another four donuts! That's twelve donuts total, bro!",
+        "I'm not judging, bro! I'm just following you around telling you the numbers!",
+        "A snack pack at two in the morning? Fifteen hundred calories, bro! Eleven donuts!",
+        "The kebab's got protein, bro, I'll give you that! But the calories, bro!",
+        "Swap the bread for a bowl, bro! Saves you two donuts!",
+        "You'd never eat eight donuts for dinner, bro! So why the kebab?",
+        "Slow down, bro! Actually no, keep walking, that's cardio!",
+        "Barbecue and garlic and chilli? Bro, that's a donut a sauce!",
+        "I'm only doing this 'cause I care about your macros, bro!",
+        "Have you logged it yet, bro? Log it! Log it now!",
+        "A can of soft drink with that? Another donut and a half, bro!",
+        "I'm not the kebab police, bro! I'm the calorie police!",
+        "You can still have the kebab, bro! Just track it! Track it!",
+        "Bro! One more thing! Have you hit your protein today?",
+        "Anyways bro, I didn't start making progress until I started tracking! Just saying!"
+      ]
+    },
+    "calorie_hit": {
+      "about": "Calories Guy (src/calorieguy.js), the fitness influencer at his table of fast food and donuts by the kebab shop on Albert St: the player just punched him; he shoves them flying without meaning to, and is apologetic but still on message", "emotion": "excited", "intensity": 1.0, "who": "calorie", "kind": "calorie",
+      "lines": [
+        "Don't hit me bro, I just want you to get your calories right!",
+        "Whoa, whoa, whoa! Bro, I'm on your side!",
+        "Bro! Throwing punches burns calories, but not that many!",
+        "Don't hit me, bro! That's not how you hit your protein!",
+        "Easy, bro! I'm just trying to help you with your macros!",
+        "Bro, no! Hands are for tracking, not swinging!",
+        "Sorry bro! Reflexes! Anyway, track your calories!",
+        "That punch was maybe twenty calories, bro. You need about a thousand more!",
+        "Bro! Put that energy into a workout!",
+        "Don't hit me bro! I just want you to live your best life!"
+      ]
+    },
+    "calorie_giveup": {
+      "about": "Calories Guy (src/calorieguy.js), the fitness influencer at his table of fast food and donuts by the kebab shop on Albert St: the player got away from him; he gives up, still cheerful, and walks back to his table", "emotion": "excited", "intensity": 0.9, "who": "calorie", "kind": "calorie",
+      "lines": [
+        "Alright, alright, you do you, bro! Have a good day!",
+        "Okay bro, I tried! Remember, eight donuts!",
+        "Fine, bro! But you'll think of me halfway through it!",
+        "Anyways bro, track your calories and your protein. Have a good day!",
+        "Look at you go! Good, bro, that's cardio! Love that for you!",
+        "Okay, back to my donuts. For content, bro!",
+        "Can't save 'em all, bro. Back to the table!",
+        "No worries, bro! Catch you at the gym!"
+      ]
+    },
+    "calorie_fans": {
+      "about": "a passer-by filming Calories Guy, the fitness influencer, on their phone at his table of donuts on Albert St (src/calorieguy.js)", "emotion": "happy", "intensity": 0.8, "who": "crowd", "per_voice": 2, "kind": "calorie",
+      "lines": [
+        "Calories Guy! Do the donut thing!",
+        "He's actually right though.",
+        "Ha! He's chasing him!",
+        "Calories Guy! How many donuts is a kebab?",
+        "Oh my god, it's actually him!",
+        "Getting this for my story.",
+        "Twelve donuts, bro! Ha!",
+        "Mate, I'm never eating a burger again.",
+        "Leave him alone, Calories Guy! Ha!",
+        "He does this every day, I swear.",
+        "It's Calories Guy! Quick, get a selfie!",
+        "Calories Guy! Love your videos, bro!",
+        "Oi, Calories Guy! How many donuts is a meat pie?",
+        "Calories Guy's chasing someone again! Ha!"
+      ]
+    }
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "_about": "What people say when something happens to them or in front of them, by SITUATION x PERSONA (src/streetlines.js picks one: persona-appropriate, not one this person or anyone said just now, the ones already recorded in the speaker's own voice first). Recorded with python -m ai.tools.pregen_lines --only street (each situation's record: {persona: n} = its first n lines, each in ONE voice of that persona, round-robin), which also writes data/street_lines_audio.json (what is recorded, in which voice). A line not recorded in the speaker's voice is rendered in their voice the first time it is said and cached after. emotion / intensity: how it is voiced (ai/models/tts_openrouter.py HOW); persona_emotion overrides it per persona; only: the personas who ever say it (anyone else: silence); instant: the first thing said the moment it happens (a recorded line in their own voice first, then the legacy bank in data/reactions.json, then a live render); vehicle words: a line naming a scooter / Lemo, a bike, a car (drive, rego) or running is only used for that vehicle. Plain ASCII, Australian speech: no British or dated ocker slang for Aussies (no fair dinkum, strewth, crikey, cobber), 'lad' only from eshays.",
+  "voices": {
+    "m_young": ["aus_m_young", "aus_m_young_2", "aus_m_young_3", "aus_m_young_4"],
+    "f_young": ["aus_f_young", "aus_f_young_2", "aus_f_young_3", "aus_f_young_4"],
+    "m_mid": ["aus_m_mid", "aus_m_mid_2", "aus_m_mid_3", "aus_m_mid_4", "aus_m_mid_5", "aus_m_mid_6", "aus_m_mid_7", "aus_m_mid_8", "aus_m_mid_9"],
+    "f_mid": ["aus_f_mid", "aus_f_mid_2", "aus_f_mid_3", "aus_f_mid_4", "aus_f_mid_5", "aus_f_mid_6", "aus_f_mid_7", "aus_f_mid_8", "aus_f_mid_9", "aus_f_mid_10", "aus_f_mid_11", "aus_f_mid_12", "aus_f_mid_13", "aus_f_mid_14"],
+    "m_old": ["aus_m_old", "aus_m_old_2", "aus_m_old_3", "aus_m_old_4"],
+    "f_old": ["aus_f_old", "aus_f_old_2", "aus_f_old_3"],
+    "tradie": ["tradie_m", "tradie_m_2"],
+    "tourist_m": ["tourist_uk_m", "tourist_us_m"],
+    "tourist_f": ["tourist_uk_f", "tourist_us_f"],
+    "eshay": ["eshay_m", "eshay_m_2", "eshay_m_3"],
+    "crackhead_m": ["ch_au_m1", "ch_au_m2", "ch_au_m3"],
+    "crackhead_f": ["ch_au_f1", "ch_au_f2"]
+  },
+  "personas": {
+    "bloke":       { "about": "an Aussie man, 30-57", "m": "m_mid", "fallback": ["any"] },
+    "sheila":      { "about": "an Aussie woman, 30-57", "f": "f_mid", "fallback": ["any"] },
+    "older_man":   { "about": "a man 58 and over", "m": "m_old", "fallback": ["bloke", "any"] },
+    "older_woman": { "about": "a woman 58 and over", "f": "f_old", "fallback": ["sheila", "any"] },
+    "young":       { "about": "a man or woman under 30 (students, gym junkies, young locals)", "m": "m_young", "f": "f_young", "fallback": ["any"] },
+    "tradie":      { "about": "a tradie or council worker in hi-vis", "m": "tradie", "fallback": ["bloke", "any"] },
+    "office":      { "about": "an office worker (lanyard, laptop bag)", "m": "m_mid", "f": "f_mid", "fallback": ["$gender", "any"] },
+    "tourist":     { "about": "a tourist or backpacker (English or American)", "m": "tourist_m", "f": "tourist_f", "fallback": ["any"] },
+    "eshay":       { "about": "an eshay lad (src/eshays.js)", "m": "eshay", "fallback": [] },
+    "crackhead":   { "about": "a crackhead (main.js)", "m": "crackhead_m", "f": "crackhead_f", "fallback": [] },
+    "kid":         { "about": "a kid or young teen (no child voices: the young voices)", "m": "m_young", "f": "f_young", "fallback": ["young", "any"] },
+    "busker":      { "about": "a busker (people.js addLocals, look.guitar)", "m": "m_mid", "f": "f_mid", "fallback": ["$gender", "any"] },
+    "newcomer":    { "about": "a 2026 roster character who isn't an Australian-English speaker (an Indian student, a Lebanese shop owner, a Colombian driver): only the plain 'any' lines, said in their own accented voice (src/streetlines.js personaOf; ai/data/archetypes.json foreign)", "fallback": ["any"] }
+  },
+  "situations": {
+    "hit_by_scooter": {
+      "about": "a pedestrian a Lemo / e-scooter just ran into: hurt and furious, said the instant it happens",
+      "emotion": "angry", "intensity": 0.85, "instant": true, "legacy": "hit_pain",
+      "record": { "bloke": 5, "sheila": 5, "older_man": 2, "older_woman": 2, "young": 4, "tradie": 2, "office": 2, "tourist": 2, "crackhead": 2, "kid": 2 },
+      "lines": {
+        "bloke": ["Argh! Me knee! It's a footpath, not a racetrack!", "Ow! Are you serious?! On a bloody scooter?!", "Oof! Mate, I'm walkin' here! Get off the footpath!",
+          "Argh! You've cleaned me up! Look where you're goin'!", "Ah, me shin! Those scooters should be banned, I swear!", "Jesus! Twenty-five k's on a footpath, ya muppet?!",
+          "Ow! That's me good leg, too!"],
+        "sheila": ["Ow! Oh my God, you just ran into me!", "Argh! On the footpath?! Are you kidding me?!", "Ow, my ankle! Watch where you're going!",
+          "Seriously?! I had my shopping and everything!", "Ah! You absolute muppet! Slow down!", "Ow! I had a coffee in my hand! Had.",
+          "Oh, for... you just knocked me flying!"],
+        "older_man": ["Argh! Me hip! You hooligan!", "Ow! In my day we walked, son! Walked!", "Aagh! Those flamin' scooters! Every time!",
+          "Ow, me knee! I've only just had it done!", "Hey! I've been walkin' this street sixty years!"],
+        "older_woman": ["Oh! Oh, my hip! You silly boy!", "Ow! Young man, this is a footpath!", "Oh, good heavens! My shopping's everywhere!",
+          "Argh! I'll be writing to the council about this!", "Oh my word! You could've killed me!"],
+        "young": ["Ow! Bro, what the hell?!", "Argh! Dude, I'm literally walking here!", "Ow, my phone! You've smashed my phone!",
+          "Oi! Are you blind or just cooked?!", "Ahh! That's gonna bruise! Thanks a lot!", "What the?! Ring a bell or something!"],
+        "tradie": ["Oi! Argh! Ya nearly took me steelcaps off!", "Ow! Mate, I'm in hi-vis! I'm not hard to see!", "Argh! You've just ruined me smoko!",
+          "Bloody hell! I'm on the tools tomorrow, ya galah!"],
+        "office": ["Ow! I have a meeting in five minutes!", "Argh! My laptop's in this bag! Do you know what that costs?", "Ow! That's a dry-clean-only suit, ya muppet!",
+          "Ow! I'm putting this in an email! A strongly worded email!", "Ah, my coffee! It's all down my shirt!"],
+        "tourist": ["Ow! Is that even legal here?!", "Argh! Bloody hell, mate! Sorry, is that how you say it?", "Ow! I came for the koalas, not this!",
+          "Ow! Okay, everything here really is trying to kill me.", "Hey! I'm on holiday! Watch it!"],
+        "crackhead": ["Argh! Me leg! I'm suin' ya, bruz! I'm suin'!", "Oi! Ya hit me! That's a dog act, that is!", "Ow! That's whiplash, that is! Gimme fifty bucks!",
+          "Argh! Ya wrecked me thongs!", "Oi! I'm injured! I want compensation!"],
+        "eshay": ["Oi! Ya hit me TNs, ya dog!", "Argh! You're cooked, mate! Proper cooked!", "Oi! Get off the scooter and square up, ya dog!",
+          "Oi! You just ran over the wrong bloke, brah!"],
+        "kid": ["Ow! Hey! I'm telling my mum!", "Ow! That's not fair! I didn't even do anything!", "Argh! You nearly squashed me! I'm just a kid!",
+          "Ow! My knee's bleeding! Look! It's bleeding!"],
+        "any": ["Argh! Watch where you're going!", "Ow! Off the footpath with that thing!", "Ow! You just ran into me!", "Argh! Slow down, would ya?!"]
+      }
+    },
+    "hit_by_bike": {
+      "about": "a pedestrian a bicycle or e-bike just ran into: hurt and furious, said the instant it happens",
+      "emotion": "angry", "intensity": 0.85, "instant": true, "legacy": "hit_pain",
+      "record": { "bloke": 2, "sheila": 2, "older_man": 1, "older_woman": 1, "young": 2 },
+      "lines": {
+        "bloke": ["Argh! Ring your bell, mate! That's what it's for!", "Ow! It's a footpath! Bikeway's over there!", "Oof! Get off and push it, ya muppet!",
+          "Argh! You and your bloody lycra!", "Jesus! You came outta nowhere on that bike!"],
+        "sheila": ["Ow! Use your bell! Use the bikeway!", "Argh! Oh my God, my wrist!", "Seriously?! Do you think you're in the Tour de France?!",
+          "Ow! Off the footpath with that bike!"],
+        "older_man": ["Argh! Ring ya bell, ya clown!", "Ow! Get off and walk it, son!", "Agh! Cyclists! Every one of 'em thinks he owns the road!"],
+        "older_woman": ["Oh! Oh, my wrist! Young man, honestly!", "Ow! You're meant to ring the bell, dear!", "Oh my word, I nearly went into the bin!"],
+        "young": ["Ow! Bro! The bike lane's right there!", "Argh! You're not even wearing a helmet!", "Dude! Ring your bell like a normal person!"],
+        "tradie": ["Oi! Argh! Ride on the road with the rest of us, mate!", "Ow! I'll chuck that bike in me skip, I swear!"],
+        "office": ["Ow! There is a bikeway. Twenty metres that way.", "Argh! That's my good shoe! Ruined!"],
+        "tourist": ["Ow! Do people just ride wherever they want here?", "Argh! Is it normal to get hit by a bike in Brisbane?"],
+        "crackhead": ["Oi! That's my bike! ...Is that my bike?", "Argh! Ya rammed me, bruz! Give us the bike for that!"],
+        "eshay": ["Oi! Hand over the bike, mate. You owe me now!", "Argh! Ya ran into me, ya dog! Get off it!"],
+        "kid": ["Ow! Hey, that's not how you ride!", "Ow! You're meant to ring your bell! Mum said!"],
+        "any": ["Ow! Ring your bell!", "Argh! Get off and walk it!", "Ow! The bikeway's over there!"]
+      }
+    },
+    "hit_by_car_minor": {
+      "about": "clipped by a car at low speed (they're hurt but on their feet, or soon up): outraged, said the instant it happens",
+      "emotion": "angry", "intensity": 0.85, "instant": true, "legacy": "hit_pain",
+      "record": { "bloke": 2, "sheila": 2, "older_man": 1, "older_woman": 1, "young": 2, "tradie": 1 },
+      "lines": {
+        "bloke": ["Argh! You hit me! You actually hit me!", "Oi! Mate! I'm on the crossing!", "Ow! Did you even look?! I was right there!",
+          "Jesus! Get off your phone and drive!", "Argh, me hip! Who gave you a licence?!"],
+        "sheila": ["Ow! You just drove into me!", "Argh! I had the green man! I had the green man!", "Oh my God! Are you blind?!",
+          "Ow! Put your phone down and look at the road!"],
+        "older_man": ["Argh! I had right of way, you clown!", "Ow! I've got your rego, sunshine! I've got it!", "Agh! Me hip! You'll be hearing from my lawyer!"],
+        "older_woman": ["Oh! You hit me! You actually hit me with your car!", "Ow! I was on the crossing, young man!", "Oh, my hip! I'm calling my son! He's a lawyer!"],
+        "young": ["Ow! Bro! I'm on the crossing!", "Argh! Are you serious?! I'm filming this!", "Ow! You literally just hit me!"],
+        "tradie": ["Oi! Argh! Ya just hit a bloke in hi-vis! I'm glowing, mate!", "Ow! I'll have your rego, mate!"],
+        "office": ["Ow! I'm on the crossing! The green man! The green man!", "Argh! I'm getting your number plate! Don't you move!"],
+        "tourist": ["Ow! Wrong side of the road! Wait. Which side is right?", "Argh! Do the crossings here mean anything?!"],
+        "crackhead": ["Argh! Ya hit me! That's a payout, that is! Payout!", "Oi! I'm gettin' your rego, bruz! I'm suin'!"],
+        "eshay": ["Oi! Get out the car and square up, ya dog!", "Argh! You hit the wrong bloke, brah!"],
+        "kid": ["Ow! The car hit me! The car hit me!", "Ow! I'm telling a policeman!"],
+        "any": ["Ow! Watch the road!", "Argh! You hit me!", "Did you even look?!"]
+      }
+    },
+    "knocked_over": {
+      "about": "knocked to the ground by someone running into them on foot",
+      "emotion": "angry", "intensity": 0.75, "instant": true, "legacy": "near_miss",
+      "record": { "bloke": 3, "sheila": 3, "older_man": 2, "older_woman": 2, "young": 3, "office": 2, "tourist": 1 },
+      "lines": {
+        "bloke": ["Oof! Whoa! Watch where you're runnin'!", "Oi! What's the rush, mate? Train to catch?!", "Argh! You've bowled me clean over!",
+          "Ow! Who d'ya think you are, a Bronco?!", "Hey! Ever heard of sayin' excuse me?!"],
+        "sheila": ["Oof! Hey! Watch where you're going!", "Ow! You just flattened me!", "Seriously?! Say sorry at least!", "Argh! My phone! You've cracked my screen!"],
+        "older_man": ["Oof! Steady on! I'm not a tackling bag!", "Argh! Me back! Slow down, ya great lump!"],
+        "older_woman": ["Oh! Oh dear! You've knocked me right over!", "Ow! Where's the fire, young man?!"],
+        "young": ["Oof! Bro! Ya just tackled me!", "Ow! What is this, State of Origin?!", "Ow! Watch it! Are you running from someone?"],
+        "tradie": ["Oof! Mate, I'm built like a ute and you still knocked me over!"],
+        "office": ["Oof! My coffee! My whole coffee!", "Ow! That's my lanyard, my laptop and my dignity, thanks!"],
+        "tourist": ["Oof! Sorry! Wait, why am I saying sorry?", "Ow! Is this a sport here?!"],
+        "crackhead": ["Oi! Ya king hit me! I seen it! Everyone seen it!", "Argh! Oi! That's assault, that is! Gimme ten bucks!"],
+        "eshay": ["Oi! Ya just ran through me, ya dog! You're dead, mate!"],
+        "kid": ["Ow! Hey! You pushed me over!"],
+        "any": ["Oof! Watch where you're going!", "Hey! What's the rush?!", "Ow! You knocked me over!"]
+      }
+    },
+    "fell_hurt": {
+      "about": "on the ground after a fall, hurt: talking about the injury (a beat after the hit)",
+      "emotion": "pain", "intensity": 0.7,
+      "record": { "bloke": 2, "sheila": 2, "older_man": 2, "older_woman": 2, "young": 2 },
+      "lines": {
+        "bloke": ["Ohh... me hip. I've done me hip.", "Argh... that's not good. That is not good.", "Ugh... give us a sec... give us a sec.", "Ahh... I think I've rolled me ankle."],
+        "sheila": ["Ow... ow... I think I've hurt my wrist.", "Ugh... my knee... it's all grazed.", "Oh... oh, that really hurts.", "Ahh... my back... don't touch me, don't touch me."],
+        "older_man": ["Ohh... me hip. Me bloody hip.", "Argh... I'm too old for this caper.", "Ugh... somebody get me walking stick."],
+        "older_woman": ["Oh... oh dear... I can't get up.", "Ooh... my hip... my poor hip.", "Oh, my glasses... where are my glasses?"],
+        "young": ["Ow... ow... I think it's broken. Is it broken?", "Ugh... my head's spinning.", "Ahh... that's gonna be a massive bruise."],
+        "tradie": ["Argh... I'm gonna be off work for weeks.", "Ugh... me back. That's me done for the week."],
+        "office": ["Ugh... I'm going to need to work from home for a while."],
+        "tourist": ["Ow... is the ambulance free here? Please tell me it's free.", "Ugh... my travel insurance had better cover this."],
+        "crackhead": ["Ahh... me ribs, bruz... me ribs...", "Ugh... I need a durry... for the pain..."],
+        "eshay": ["Ahh... me TNs are fucked, mate... look at 'em."],
+        "kid": ["Ow... I want my mum...", "Ow, ow... it's bleeding... it's really bleeding."],
+        "any": ["Ow... ow...", "Ugh... that hurts.", "Ahh... give me a minute."]
+      }
+    },
+    "asks_for_help": {
+      "about": "on the ground after a fall, asking whoever is about for help",
+      "emotion": "afraid", "intensity": 0.7,
+      "record": { "bloke": 2, "sheila": 3, "older_man": 2, "older_woman": 2, "young": 2 },
+      "lines": {
+        "bloke": ["Can someone give us a hand? I can't get up.", "Help! Somebody help me up!", "Mate! Mate, can you call an ambo?", "Don't just stand there filming! Help us up!"],
+        "sheila": ["Can someone help me? Please?", "Help! I think I've broken something!", "Somebody call an ambulance, please!", "Don't just film it! Help me!"],
+        "older_man": ["Somebody give an old bloke a hand, would ya?", "Help! I can't get up on me own!", "Can someone ring my daughter? Please?"],
+        "older_woman": ["Help! Can somebody help me, please?", "Could someone call my son? Please, dear?", "I've gone down and I can't get back up! Help!"],
+        "young": ["Can someone help? Please? Anyone?", "Bro, call an ambulance! Seriously!", "Help! Can someone get me up?"],
+        "tradie": ["Oi! Someone give us a hand! I think me ankle's gone!"],
+        "office": ["Can someone call an ambulance? And my manager?"],
+        "tourist": ["Help! Somebody! What's the number for emergencies here?"],
+        "crackhead": ["Help! Someone help us! I've been hit! Witnesses!", "Bruz! Bruz! Help us up, I'm dyin' here!"],
+        "eshay": ["Boys! Help us up!"],
+        "kid": ["Help! Can someone get my mum? Please?"],
+        "any": ["Help! Somebody help!", "Can someone help me up?", "Somebody call an ambulance!"]
+      }
+    },
+    "calls_cops": {
+      "about": "on the phone to Triple Zero about what just happened (phone to the ear: src/streetlines.js callCops)",
+      "emotion": "afraid", "intensity": 0.6, "no_report": ["eshay"], "no_phone": ["eshay"],
+      "record": { "bloke": 3, "sheila": 3, "older_man": 2, "older_woman": 2, "young": 2, "tradie": 1, "office": 2, "tourist": 1, "crackhead": 1 },
+      "lines": {
+        "bloke": ["Yeah, police please. Some lunatic's just run someone over.", "Triple Zero? Yeah, I need the cops. He's still here!",
+          "Police? Yeah, someone's been hit. In the city. Hurry up, mate.", "Yeah, I want to report a hit and run. I got a look at him.",
+          "Yeah, cops and an ambo, please. Someone's hurt bad."],
+        "sheila": ["Hello? Police please. Someone's just been hit!", "Yes, Triple Zero? There's a man here who's hurt. Please hurry!",
+          "Police? Yes, he went that way! He went that way!", "Hi, yes, I'd like to report a maniac. In the city. Yes, right now.",
+          "Yes, ambulance and police, please. She's not getting up."],
+        "older_man": ["Hello? Police? I'd like to report a hooligan.", "Yes, Triple Zero. Someone's been knocked down. Send someone, quick smart.",
+          "Police? I've got his description. Write this down."],
+        "older_woman": ["Hello, is that the police? Yes, I'll hold, dear.", "Yes, police please. A young man's just knocked someone down!",
+          "Hello? Is this Triple Zero? I've never rung it before."],
+        "young": ["Yeah, hi, police? Someone just got cleaned up. I've got it on video.", "Triple Zero? Yeah, it's bad. Please send someone.", "Hello? Yeah, I need the cops. Like, now."],
+        "tradie": ["Yeah, cops please. Some idiot's just cleaned a bloke up. I'm in hi-vis, you can't miss me.", "Triple Zero? Yeah. Send the cops. I'll be the one in orange."],
+        "office": ["Hi, police? I'd like to report an incident. Yes, a serious one.", "Yes, Triple Zero? I'm in the city. Near a building. They're all buildings."],
+        "tourist": ["Hello? Nine one one? Oh. Triple Zero. Sorry. Hello?", "Hi, um, police? Somebody got hurt. I don't know the street. There's a lot of ibis."],
+        "crackhead": ["Hello, cops? Yeah, I seen everything. Do I get a reward?", "Yeah, police? ...Nah, nah, forget it. I'll call back."],
+        "eshay": ["Nah, I'm not ringin' the jacks, mate. I'm not a dog.", "Call the cops? Me? Nah brah, I'm out."],
+        "kid": ["Mum? Mum! Somebody got hurt! Can you call the police?"],
+        "any": ["Police, please. Someone's been hurt.", "Yes, Triple Zero? We need police and an ambulance.", "Hello? Police? Please hurry."]
+      }
+    },
+    "angry_at_rider": {
+      "about": "yelling after whoever hit them (or someone): the rider, runner or driver getting away",
+      "emotion": "angry", "intensity": 0.9,
+      "record": { "bloke": 3, "sheila": 3, "older_man": 2, "older_woman": 1, "young": 2, "tradie": 2 },
+      "lines": {
+        "bloke": ["Oi! Get back here, ya mongrel!", "Yeah, keep goin', ya coward!", "I've got your face, mate! I'll remember it!",
+          "Footpath's for walkin'! Get on the road with that scooter!", "You're gonna kill someone on that bike!", "Learn to drive, ya dickhead!"],
+        "sheila": ["Hey! You can't just take off! Come back!", "Unbelievable! Not even a sorry!", "I hope your scooter battery dies halfway up the hill!",
+          "You're an absolute menace! A menace!"],
+        "older_man": ["Come back here! I'll give you what for!", "Hooligan! Absolute hooligan!", "If I was thirty years younger, I'd catch ya!"],
+        "older_woman": ["You come back here this instant!", "I've got your description, young man!", "Your mother would be ashamed of you!"],
+        "young": ["Oi! Bro! Come back! You owe me a phone!", "I'm putting you on the local Facebook group!", "Yeah, run away! Classic!"],
+        "tradie": ["Oi! I'll chuck that scooter in the river with you on it!", "Come back here and say that, ya galah!"],
+        "office": ["I'm reporting you to the council! And the scooter company! And everyone!", "Come back! I've got your scooter number!"],
+        "tourist": ["Hey! In my country we stop after we hit people!", "Wow! Okay! Thanks for the welcome!"],
+        "crackhead": ["Get back 'ere! Ya owe me compensation!", "I seen your face, bruz! I'm comin' for ya!"],
+        "eshay": ["Oi! Come 'ere, ya dog! We'll find ya, mate!", "Run, ya dog! Eshay, we know your face!"],
+        "kid": ["Hey! I'm telling! I'm telling everyone!"],
+        "any": ["Oi! Come back here!", "Slow down, you maniac!", "Yeah, keep going! Coward!"]
+      }
+    },
+    "helping_someone_up": {
+      "about": "a bystander going to the person who fell: checking they're alright, helping them up",
+      "emotion": "neutral", "intensity": 0.6,
+      "record": { "bloke": 2, "sheila": 3, "older_man": 1, "older_woman": 1, "young": 2, "tradie": 1 },
+      "lines": {
+        "bloke": ["You right, mate? Here, grab my hand.", "Easy, easy. Don't try and get up too quick.", "Righto, up you come. Steady.", "You alright? That looked nasty."],
+        "sheila": ["Oh my God, are you okay? Don't move, don't move.", "Here, love, take my hand. Slowly.", "Are you alright? Does anything hurt?", "Stay there, I'll get you some water."],
+        "older_man": ["Steady on, son. Let's get you up.", "Up you get. Easy does it."],
+        "older_woman": ["Oh, you poor thing! Are you alright, dear?", "Come on, love, sit up slowly. There we go."],
+        "young": ["Bro, you good? Here, I've got you.", "Oh my God, are you okay? That was so bad."],
+        "tradie": ["You right, mate? I've done me first aid. Mostly.", "Up ya come, champ. Nothing broken, eh?"],
+        "office": ["Are you okay? I did a first aid course. Online. Mostly."],
+        "tourist": ["Oh my gosh, are you okay? Do you guys say you right?"],
+        "crackhead": ["You right, bruz? ...You got any change, while you're down there?", "Up ya get, brother. I got ya. I got ya."],
+        "eshay": ["Up ya get, ya sook. It was a scooter, not a bus."],
+        "kid": ["Are you okay? Do you want a bandaid? I've got one."],
+        "any": ["Are you okay?", "You right? Take it slow.", "Here, let me help you up."]
+      }
+    },
+    "crash_witness": {
+      "about": "someone who just saw a scooter, a bike or a runner bowl a person over (a car hit: data/reactions.json hit_witness)",
+      "emotion": "horror", "intensity": 0.8, "instant": true, "legacy": "hit_witness",
+      "record": { "bloke": 2, "sheila": 2, "older_man": 1, "older_woman": 1, "young": 2 },
+      "lines": {
+        "bloke": ["Whoa! Did you see that?! Cleaned 'em right up!", "Those bloody scooters, I swear!", "Oh! That's gotta hurt!", "Mate! You just ran 'em over!"],
+        "sheila": ["Oh my God! Are they okay?!", "Oh no! He just ploughed straight into them!", "That's why I hate those scooters!"],
+        "older_man": ["Told ya! I told ya those scooters'd kill someone!", "Good Lord! Somebody help 'em!"],
+        "older_woman": ["Oh my word! That poor person!", "Oh, goodness! Somebody do something!"],
+        "young": ["Oh! Bro! Did you see that?!", "Yikes! That looked so bad!", "No way! He just sent 'em!"],
+        "tradie": ["Ooh! That's a write-off, that is!"],
+        "office": ["Oh my God! Should I call someone? Who do I call?"],
+        "tourist": ["Oh my god! Is that normal here?!"],
+        "crackhead": ["Ha! Did ya see that?! Bowled 'em like a ten-pin!"],
+        "eshay": ["Bro! He fuckin' launched 'em!"],
+        "kid": ["Whoa! That was so bad! Did you see?!"],
+        "any": ["Oh my God!", "Did you see that?!", "Someone help them!"]
+      }
+    },
+    "bumped_on_footpath": {
+      "about": "shouldered in passing on the footpath (still on their feet)",
+      "emotion": "annoyed", "intensity": 0.55,
+      "record": { "bloke": 2, "sheila": 2, "office": 3, "young": 2, "older_man": 1, "older_woman": 1 },
+      "lines": {
+        "bloke": ["Oi, watch it, mate.", "Easy, champ. Plenty of footpath.", "Sorry, mate. ...Wait, you bumped me.", "Whoa! Excuse you."],
+        "sheila": ["Excuse me! Watch where you're going.", "Um, hello? There's room, you know.", "Wow. Okay. No sorry, then.", "Ow! Manners cost nothing."],
+        "older_man": ["Steady on, young fella.", "Watch it. Nobody walks properly any more."],
+        "older_woman": ["Oh! Excuse you, young man!", "Well! No manners at all."],
+        "young": ["Bro. Watch it.", "Whoa, okay. Rude.", "Uh, sorry? Not sorry?"],
+        "tradie": ["Oi. Eyes up, mate."],
+        "office": ["Sorry. Sorry. ...Why am I sorry?", "Excuse me. Some of us have a meeting.", "Wow. Bumped me right out of my podcast."],
+        "tourist": ["Oh, sorry! Sorry! Is it keep left here?", "Sorry! I mean, mate. Sorry, mate."],
+        "crackhead": ["Oi! Ya bumped me! That's ten bucks!", "Oi, watch it, bruz!"],
+        "eshay": ["Oi! Ya shoulder-barged me, mate? Ya want a go?", "Watch it, ya dog."],
+        "kid": ["Hey! Watch it!"],
+        "any": ["Watch it.", "Excuse me!", "Hey, careful."]
+      }
+    },
+    "shoved": {
+      "about": "the player shoved them (src/combat.js, R)",
+      "emotion": "angry", "intensity": 0.8, "instant": true,
+      "record": { "bloke": 2, "sheila": 2, "young": 1 },
+      "lines": {
+        "bloke": ["Oi! Don't you push me!", "What was that for?! Back off!", "You wanna go, do ya? Shove me again!"],
+        "sheila": ["Don't you touch me!", "Hey! What is your problem?!", "Get your hands off me!"],
+        "older_man": ["Push an old man, would ya?! Coward!"],
+        "older_woman": ["How dare you! I'm seventy-six!"],
+        "young": ["Bro! Don't push me!", "What the hell?! Hands off!"],
+        "tradie": ["Oi! Push me again and see what happens."],
+        "office": ["Do not touch me! I will call security!"],
+        "tourist": ["Hey! What did I do?!"],
+        "crackhead": ["Oi! You pushin' me?! You pushin' ME?!"],
+        "eshay": ["Ya shoved me, mate? Big mistake."],
+        "kid": ["Hey! You can't push kids!"],
+        "any": ["Hey! Don't push me!", "What was that for?!"]
+      }
+    },
+    "punched": {
+      "about": "a passer-by the player just punched (src/combat.js): the instant it lands",
+      "emotion": "angry", "intensity": 0.85, "instant": true, "legacy": "hit_pain",
+      "record": { "bloke": 2, "sheila": 2, "young": 1 },
+      "lines": {
+        "bloke": ["Argh! What the hell, mate?!", "Ow! Ya king-hit me! Ya actually king-hit me!", "Ah! Me nose! What was that for?!"],
+        "sheila": ["Ow! Oh my God! You hit me!", "Argh! Somebody! He just hit me!"],
+        "older_man": ["Argh! Hit an old man, would ya?!"],
+        "older_woman": ["Oh! He hit me! Somebody, he hit me!"],
+        "young": ["Ow! Bro! What did I do?!", "Argh! Are you insane?!"],
+        "tradie": ["Argh! Big mistake, mate. Big mistake."],
+        "office": ["Ow! I'm... I'm going to report this to... someone!"],
+        "tourist": ["Ow! I've been here two days!"],
+        "crackhead": ["Argh! Ya dog! Cheap shot!"],
+        "eshay": ["Ahh! Ya hit me, mate? Ya hit ME?"],
+        "kid": ["Ow! You hit a kid! I'm telling!"],
+        "any": ["Ow! What was that for?!", "Argh! He hit me!"]
+      }
+    },
+    "punched_witness": {
+      "about": "someone who just saw the player punch a person",
+      "emotion": "horror", "intensity": 0.85,
+      "lines": {
+        "bloke": ["Whoa! He just king-hit that bloke!", "Oi! Leave him alone!", "Someone call the cops! He's punchin' people!"],
+        "sheila": ["Oh my God! He just hit him!", "Stop it! Leave them alone!"],
+        "older_man": ["Hey! Pick on someone your own size!"],
+        "older_woman": ["Oh, good heavens! Somebody stop him!"],
+        "young": ["Bro! That's a coward punch!", "I'm filming this! I'm filming!"],
+        "tradie": ["Oi! Back off, mate, or you'll cop one!"],
+        "office": ["Should we... should we do something?"],
+        "tourist": ["Oh my god! Is anyone going to do something?!"],
+        "crackhead": ["Ooh! Fight! Fight!"],
+        "eshay": ["Fuckin' send it, mate!"],
+        "kid": ["Whoa! He punched him! He punched him!"],
+        "any": ["Hey! Stop that!", "Leave them alone!"]
+      }
+    },
+    "robbery_witness": {
+      "about": "someone who just saw a person get robbed (eshays running someone's pockets, a bag snatch)",
+      "emotion": "horror", "intensity": 0.8,
+      "lines": {
+        "bloke": ["Oi! They just robbed that bloke!", "Hey! Give that back!"],
+        "sheila": ["Oh my God! They took his wallet!", "Somebody stop them! They've robbed someone!"],
+        "older_man": ["Thieves! Somebody grab 'em!"],
+        "older_woman": ["Oh! They've taken his things! Police! Police!"],
+        "young": ["Bro! They just ran his pockets!"],
+        "tradie": ["Oi! Drop it, ya thieving mongrels!"],
+        "office": ["Was that... a robbery? In broad daylight?"],
+        "tourist": ["Wait, did they just rob him? Is that a thing here?"],
+        "crackhead": ["Oi! That's my patch, ya dogs!"],
+        "eshay": ["Ha! Nicked his wallet, mate!"],
+        "kid": ["They stole his stuff! I saw! I saw!"],
+        "any": ["Hey! Stop! Thief!", "They robbed him!"]
+      }
+    },
+    "near_miss": {
+      "about": "nearly hit by a scooter, a bike or a car going past too close and too fast",
+      "emotion": "angry", "intensity": 0.8, "instant": true, "legacy": "near_miss",
+      "lines": {
+        "bloke": ["Whoa! Watch it! Nearly had me!", "Oi! Slow down on that thing!", "Jesus, that was close! Bell, mate!"],
+        "sheila": ["Whoa! You nearly hit me!", "Slow down! There are people here!"],
+        "older_man": ["Whoa! Watch it, ya lunatic!"],
+        "older_woman": ["Oh! Goodness! Slow down, dear!"],
+        "young": ["Whoa! Bro! Too close!"],
+        "tradie": ["Oi! Nearly took me out, ya dickhead!"],
+        "office": ["Whoa! Not today. Not today."],
+        "tourist": ["Whoa! Okay! Close one!"],
+        "crackhead": ["Oi! Nearly got me, bruz!"],
+        "eshay": ["Oi! Watch it, ya dog!"],
+        "kid": ["Whoa! Watch out!"],
+        "any": ["Whoa! Watch it!", "Hey! Slow down!"]
+      }
+    },
+    "player_talks_to_them": {
+      "about": "their first answer when the player talks to them (T) and no AI answer is coming",
+      "emotion": "neutral", "intensity": 0.5,
+      "lines": {
+        "bloke": ["G'day. What can I do for ya?", "Yeah, mate? What's up?", "How ya goin'? You right?"],
+        "sheila": ["Hi! Can I help you?", "Oh, hey. What's up?"],
+        "older_man": ["Afternoon. What can I do for you, son?"],
+        "older_woman": ["Hello, dear. Are you lost?"],
+        "young": ["Hey. What's up?", "Yeah? Sup?"],
+        "tradie": ["How ya goin', mate? Make it quick, I'm on smoko."],
+        "office": ["Hi. Sorry, I've got about thirty seconds."],
+        "tourist": ["Oh, hi! Are you local? Where are the koalas?"],
+        "crackhead": ["Bro. Bro. You got a spare gold coin first?"],
+        "eshay": ["Yeah, what, mate?"],
+        "kid": ["Um, I'm not allowed to talk to strangers."],
+        "busker": ["G'day! Got a request?"],
+        "any": ["Yeah? What's up?", "Hi. Can I help?"]
+      }
+    },
+    "brush_off": {
+      "about": "not interested in talking to the player",
+      "emotion": "annoyed", "intensity": 0.5,
+      "lines": {
+        "bloke": ["Not now, mate. Sorry.", "Yeah nah, I'm right, thanks.", "Can't stop, mate. Running late."],
+        "sheila": ["Sorry, I'm in a rush.", "No thanks. Have a good one."],
+        "older_man": ["Not today, thank you."],
+        "older_woman": ["No thank you, dear. I'm fine."],
+        "young": ["Yeah nah, I'm good.", "Sorry, I've got a thing."],
+        "tradie": ["Can't stop, mate, the concrete's goin' off."],
+        "office": ["Sorry, back-to-back meetings.", "Can you email me? Actually, don't."],
+        "tourist": ["Sorry, I'm not from here!"],
+        "crackhead": ["Nah, I'm busy, bruz. Very busy. Important stuff."],
+        "eshay": ["Yeah nah, piss off, mate."],
+        "kid": ["I'm not allowed. Bye!"],
+        "busker": ["Sorry, mate, I'm mid-song."],
+        "any": ["Sorry, not now.", "No thanks."]
+      }
+    },
+    "friendly_chat_close": {
+      "about": "a friendly goodbye at the end of a chat with the player",
+      "emotion": "happy", "intensity": 0.5,
+      "lines": {
+        "bloke": ["Good yarn, mate. Catch ya later.", "Take it easy, mate.", "Righto, have a good one."],
+        "sheila": ["Lovely chatting! Have a good one!", "Okay, see ya! Stay cool, it's a hot one."],
+        "older_man": ["Right you are. Hooroo."],
+        "older_woman": ["Lovely to meet you, dear. Wear a hat."],
+        "young": ["Sweet, catch ya!", "Alright, see ya round!"],
+        "tradie": ["Good on ya, mate. Back to it."],
+        "office": ["Great chat. Let's circle back. Kidding. Bye!"],
+        "tourist": ["Cheers, mate! Did I say that right?"],
+        "crackhead": ["You're alright, bruz. You're alright."],
+        "eshay": ["Sweet, mate. Catch ya."],
+        "kid": ["Bye! You're nice!"],
+        "busker": ["Cheers! Come back for the next song!"],
+        "any": ["Have a good one!", "See ya!"]
+      }
+    },
+    "kids_mucking_around": {
+      "about": "a group of kids on bikes / e-bikes mucking around and blocking the street: the kids themselves, and the grown-ups telling them off",
+      "emotion": "annoyed", "intensity": 0.65, "persona_emotion": { "kid": "excited" },
+      "record": { "kid": 8, "bloke": 2, "sheila": 2, "older_man": 1, "older_woman": 1 },
+      "lines": {
+        "kid": ["Watch this! Watch this! Wheelie!", "Bro, film me! Film me!", "Race ya to the Mall!", "Sendin' it! Sendin' it!", "Bro, your bike's so slow.",
+          "Last one to the lights is a bin chicken!", "Mum thinks I'm at the library.", "Bro, the cops! Nah, joking.", "Deadset, I just did a sick skid!",
+          "Move, bro! You're in the way!", "Oi, wait up! My battery's flat!", "Bro, I'm gonna jump the gutter. Watch."],
+        "young": ["Bro, get off the road, you're gonna get cleaned up.", "Ugh, these kids. Were we like that?"],
+        "bloke": ["Oi! Off the road, you lot! You'll get cleaned up!", "Where are your parents?!", "Move it! Some of us have got places to be!"],
+        "sheila": ["Get off the road! You'll get yourselves killed!", "Shouldn't you lot be at school?", "Helmets! Where are your helmets?!"],
+        "older_man": ["Get off the road, ya little ratbags!", "In my day we had billycarts, and we were grateful!"],
+        "older_woman": ["Shouldn't you children be at school?", "Off the road, the lot of you!"],
+        "tradie": ["Oi! Move it, grommets! I've got a ute to park!"],
+        "office": ["Can you not? I'm trying to cross."],
+        "tourist": ["Wow. The kids here are fearless."],
+        "crackhead": ["Oi! Gimme a go on the bike! One go!"],
+        "eshay": ["Ha! Look at these little eshays in trainin'!"],
+        "any": ["Off the road, you lot!", "Kids these days."]
+      }
+    },
+    "busker_patter": {
+      "about": "a busker talking to the crowd between songs",
+      "emotion": "happy", "intensity": 0.6, "only": ["busker"],
+      "record": { "busker": 4 },
+      "lines": {
+        "busker": ["Thanks, everyone! This next one's an oldie but a goodie.", "Any requests? Except that one. I don't know that one.",
+          "Gold coins, silver coins, tap and go. I'm not fussy.", "This one goes out to the bin chicken eating my sandwich.",
+          "Give it up for Brisbane! Thirty-two degrees and still out here!", "If you liked that, tell your mates. If you didn't, tell your enemies.",
+          "This next song's about an e-scooter. It's a short song.", "Thanks for stopping! Don't mind the case, it bites.",
+          "Alright, a bit of Queensland music. Carn the Maroons!", "One more and then I'm getting a pie."]
+      }
+    },
+    "thanks_for_coin": {
+      "about": "a busker thanking the player for the coin they just dropped in the case",
+      "emotion": "happy", "intensity": 0.7, "only": ["busker"],
+      "record": { "busker": 4 },
+      "lines": {
+        "busker": ["Cheers, legend! You're a gem!", "Thank you! That's tonight's pie sorted!", "Legend! Have a good one!", "Ah, cheers! Requests are free now. For you.",
+          "Thanks, mate! You've got great taste in music.", "You beauty! Thank you!"]
+      }
+    },
+    "eshay_chase_5star": {
+      "about": "eshays chasing the player at five stars, shouting after them while the police close in",
+      "emotion": "taunt", "intensity": 0.95, "only": ["eshay"],
+      "record": { "eshay": 24 },
+      "lines": {
+        "eshay": ["Why you runnin' from the coppers, ya dog?!", "Oi mate! Five stars! You're cooked, brah!", "Brah! The jacks are everywhere, mate!",
+          "Come 'ere, ya dog! We'll get ya before the coppers do!", "Run, mate! The chopper's got ya!", "Oi! You're on the news, ya dog!",
+          "You can't outrun the jacks and us, mate!", "Oi mate! Give it up, you're cooked!", "Look at 'im run! Ya dog!",
+          "Every copper in Brisbane's after ya, mate!", "Oi! Hand over ya phone and we'll hide ya, mate!", "Ya snitched, didn't ya?! Dog act!",
+          "Boys! He's cuttin' through! Get 'im!", "Ya dog! The whole city's after ya, mate!", "Even the bin chickens are after ya, mate!",
+          "Oi! Ya wanted, mate? We're after ya too!", "Brah, POLAIR's right above ya! Ha!", "Keep runnin', mate! Ya legs'll give out before the jacks do!",
+          "Oi! We seen ya on the cameras, mate! Ya famous!", "Come 'ere, mate! We just wanna chat! Promise!", "Empty ya pockets before the coppers do, mate!",
+          "Where ya gonna go, mate? The river?!", "Mate, you're cooked! Fully cooked!", "Oi! Cops and us, mate! Shit day for ya!"]
+      }
+    },
+    "eshay_ambient": {
+      "about": "eshays mucking about among themselves (heard as the player walks past a pack)",
+      "emotion": "happy", "intensity": 0.55, "only": ["eshay"],
+      "record": { "eshay": 12 },
+      "lines": {
+        "eshay": ["Brah, check out me new TNs.", "Oi, who's got a durry?", "Mate, me mum reckons I need a job. A bloody job!",
+          "Oi, keen for Maccas after?", "Brah, me mullet's lookin' mint today.", "Boys, check out this cooked unit.",
+          "Yeah nah. Fuck that.", "Mate, I'm not gettin' on that bus. Jacks ride the bus.", "Oi, who took me bum bag? ...Oh, it's on me.",
+          "Thirty degrees and I'm still in the puffer, brah.", "Oi boys! Move!", "Brah, look at this place. Whole city's ours."]
+      }
+    }
+  }
+}

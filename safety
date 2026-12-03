@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Brisbane Streets · Safety</title>
+<style>body{margin:0;background:#0d120f;color:#d7e2d8;font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 18px 60px}h1{color:#cefa57;font-size:24px;letter-spacing:.5px;margin:18px 0 4px}h2{color:#cefa57;font-size:18px;margin:30px 0 6px}
+a{color:#cefa57}nav{display:flex;flex-wrap:wrap;gap:4px 16px}nav a{white-space:nowrap}.meta{opacity:.75;font-size:13px}
+.help{background:#3a1414;border:1px solid #c0392b;border-radius:8px;padding:12px 16px;margin:16px 0}.help b{color:#fff}.unset{color:#ffb4a8}li{margin:4px 0}
+a:focus-visible{outline:2px solid #cefa57;outline-offset:3px}</style></head>
+<body><main>
+<nav><a href="./">← Back to the game</a><a href="safety.html" aria-current="page">Safety</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></nav>
+<h1>Safety and help</h1>
+<p class="meta">Last updated <span data-legal-n="updated">30 October 2026</span>.</p>
+
+<div class="help"><b>If someone is in danger right now, call 000.</b><br>
+Need to talk? <b>Kids Helpline 1800 55 1800</b> (5 to 25, any time) · <b>Lifeline 13 11 14</b> · <a href="https://kidshelpline.com.au" target="_blank" rel="noopener">kidshelpline.com.au</a> · <a href="https://www.lifeline.org.au" target="_blank" rel="noopener">lifeline.org.au</a></div>
+
+<h2>Not allowed online</h2>
+<ul>
+<li>Hate, slurs, bullying, harassment or threats.</li>
+<li>Anything sexual, ever.</li>
+<li>Asking for or sharing personal details (real name, age, school, address, photos, phone number, other apps). Nobody from the game will ever ask for your password or a code: anyone who does, report them.</li>
+<li>Pretending to be the police, staff or another player; encouraging anyone to hurt themselves or others.</li>
+<li>Cheating, hacking, bots, spam, or a rude name.</li>
+</ul>
+
+<h2>Mute, block or report</h2>
+<p>There are no private messages, friend lists, photos or files, and chat hides links, email addresses and phone numbers. Tap a player's name tag, a chat line or the online badge (on a computer: Enter, then <b>Players</b>). <b>Mute</b> hides their chat, captions and voice on this device. <b>Block</b> goes further: their tag, chat and voice go. <b>Chat: off</b> hides everyone's messages. Voice chat is off until you turn it on.</p>
+<p><b>Report</b>, then pick what happened (bullying or threats, sexual messages, asking for personal info or to move apps, self-harm or danger, an under-age player, hate, offensive chat or name, cheating, spam, something else). The game sends the recent chat with it, so you don't need screenshots.</p>
+
+<h2>Not a player?</h2>
+<p>Anyone can complain: a parent, a teacher, someone talked about. Email <span data-legal="contact">the safety address</span> with what happened, when, and the player's name if you know it. Never send pictures of anything sexual involving a child: tell us in words and report it to the police (below).</p>
+
+<h2>How reports are handled</h2>
+<p>A person reads every report. We aim to look at urgent reports (threats, sexual messages, grooming, self-harm) within 24 hours, and the rest as soon as we can. We may warn, mute, kick or ban the player (see the <a href="terms.html">Terms of use</a>). When we act on your report, the game tells you next time you sign in to online play.</p>
+<p>Child sexual abuse material, grooming and terrorist material: the player is banned and we report it to the ACCCE or the National Security Hotline. You can report it yourself too: <a href="https://www.accce.gov.au/report" target="_blank" rel="noopener">accce.gov.au/report</a>, or the National Security Hotline 1800 123 400.</p>
+<p>If something serious isn't fixed, you can report it to eSafety, Australia's online safety regulator: <a data-legal-href="esafety" href="https://www.esafety.gov.au/report" target="_blank" rel="noopener">esafety.gov.au/report</a>. Banned and think it's wrong? Email <span data-legal="contact">the safety address</span> within 30 days with the ban code from the ban message.</p>
+
+<h2>For parents and carers</h2>
+<p>Solo play has no chat with other people. Online play is opt-in and meant for players 13 and over. Talk with your child about never sharing personal details and telling you if anyone makes them uncomfortable. eSafety's guide: <a href="https://www.esafety.gov.au/parents" target="_blank" rel="noopener">esafety.gov.au/parents</a>.</p>
+<p class="meta"><a href="terms.html">Terms of use</a> · <a href="privacy.html">Privacy policy</a> · <a href="credits.html">Credits</a></p>
+</main><script type="module" src="src/legal_page.js"></script></body></html>

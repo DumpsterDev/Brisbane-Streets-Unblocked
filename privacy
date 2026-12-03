@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Brisbane Streets · Privacy policy</title>
+<style>body{margin:0;background:#0d120f;color:#d7e2d8;font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 18px 60px}h1{color:#cefa57;font-size:24px;letter-spacing:.5px;margin:18px 0 4px}h2{color:#cefa57;font-size:18px;margin:30px 0 6px}
+a{color:#cefa57}nav{display:flex;flex-wrap:wrap;gap:4px 16px}nav a{white-space:nowrap}.meta{opacity:.75;font-size:13px}.unset{color:#ffb4a8}li{margin:4px 0}
+.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;min-width:480px}td,th{border-top:1px solid #304236;padding:7px 6px;text-align:left;vertical-align:top}th{color:#e9f2d9}
+code{font-size:14px;background:#162019;padding:1px 5px;border-radius:4px;word-break:break-all}button{font:inherit;padding:8px 14px;border-radius:6px;border:0;background:#d6f26a;color:#142c24;font-weight:700;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid #cefa57;outline-offset:3px}</style></head>
+<body><main>
+<nav><a href="./">← Back to the game</a><a href="safety.html">Safety</a><a href="privacy.html" aria-current="page">Privacy policy</a><a href="terms.html">Terms of use</a></nav>
+<h1>Privacy policy</h1>
+<p class="meta">Last updated <span data-legal-n="updated">30 October 2026</span>.</p>
+<p><b>No accounts, no ads, no third-party trackers, nothing sold.</b> We keep our own anonymous play stats (see below). We don't ask your age.</p>
+
+<h2>What we collect and how long we keep it</h2>
+<div class="table"><table>
+<tr><th>What</th><th>Who handles it</th><th>How long</th></tr>
+<tr><td><b>Your saved game</b>, settings and AI choices (AI on or off, the AI notice seen)</td><td>Only this device</td><td>Until you delete it</td></tr>
+<tr><td><b>Play stats</b> (a random id, play time, device, missions) and <b>crash reports</b> (device, frame rate, memory, where you were on the game's map)</td><td>Our AI server (Hetzner, Singapore)</td><td>Stats <span data-legal-n="statsDays">180</span> days, crashes <span data-legal-n="crashDays">30</span> days. (the title screen's Privacy box stops both)</td></tr>
+<tr><td><b>What you type or say to the AI characters</b>, their replies, and what they remember about you, under a random AI session id and a scrambled address code. <b>Solo play too.</b></td><td>Our AI server, then OpenRouter, which passes it to Groq and Google (Gemini) to write the reply and its voice</td><td>Up to <span data-legal-n="aiDays">30</span> days; memories 30 days after you last play</td></tr>
+<tr><td><b>Your internet (IP) address</b></td><td>Cloudflare (the website and online server); our AI server's web logs</td><td>Web logs up to <span data-legal-n="addressDays">7</span> days; the online server keeps only a scrambled code</td></tr>
+<tr><td><b>Robot check</b> (Turnstile)</td><td>Cloudflare (<a href="https://www.cloudflare.com/turnstile-privacy-policy/" target="_blank" rel="noopener">its privacy addendum</a>)</td><td>Cloudflare's terms</td></tr>
+<tr><td><b>Online</b>: your random player id, name, what you do in the room, your chat</td><td>Our online server (Cloudflare); the other players</td><td>Forgotten when you leave. Chat is not stored: the last 15 minutes stay in memory in case of a report.</td></tr>
+<tr><td><b>Voice chat</b> (off until you turn it on)</td><td>Cloudflare relays it live to players anywhere on the map</td><td><b>Never recorded or stored.</b></td></tr>
+<tr><td><b>Reports</b>: the chat around the reported player (names, messages, times), who reported whom and why</td><td>Our online server; only the owner sees it</td><td><span data-legal-n="reportsDays">90</span> days, or longer if held for the police</td></tr>
+<tr><td><b>A scrambled address code</b> (one-way, never the address)</td><td>Our online server; our AI server</td><td>With a ban up to 7 days, a mute up to 24 hours; with a report or an AI chat, as long as that is kept</td></tr>
+<tr><td><b>Bans, mutes and the moderator's action log</b></td><td>Our online server</td><td>Bans and mutes until they end; the action log <span data-legal-n="reportsDays">90</span> days</td></tr>
+<tr><td><b>The safety record</b>: each report's date, reason and what was done (no chat, names, ids or codes)</td><td>Our online server</td><td><span data-legal-n="recordYears">5</span> years</td></tr>
+<tr><td><b>On this device</b>: your online name, the test code, sign-in, mutes, blocks, chat on/off, voice choices</td><td>Nowhere: never sent</td><td>Until you remove it (the button below)</td></tr>
+<tr><td><b>Emails you send us</b></td><td>Our email provider</td><td>As long as needed to deal with them</td></tr>
+</table></div>
+<p>A clean-up deletes things on time, every day.</p>
+
+<h2>Where it goes</h2>
+<p>When you type or speak to an AI character, your message or a transcription of your voice may be sent to third-party AI providers to generate the character's response. These providers may process it on servers outside Australia. AI conversations are stored on our AI server for a limited time (up to <span data-legal-n="aiDays">30</span> days) to run the characters' memory of you. Live player-to-player voice chat is not recorded or sent to any AI service.</p>
+<p>Your browser's own speech recognition makes the transcription (in Chrome and Edge that audio goes to Google or Microsoft); the game sends only the text. Cloudflare, OpenRouter, Groq and Google may handle it overseas, and our AI server is in Singapore: the law there may protect your information differently. This happens in solo play too.</p>
+
+<h2>Your choices</h2>
+<ul>
+<li><b>See or delete</b> what our online server holds: email us with your player id (below). Reports about you and live bans or mutes stay until they run out. AI chats are under a separate AI session id, so we can't find them from your player id; they go after 30 days.</li>
+<li><b>Stop play stats and crash reports</b>: the title screen's Privacy box.</li>
+</ul>
+<p>Your online player id on this device: <code id="your-id">(open this page in the browser you play in)</code></p>
+<p><button id="forget-device" type="button">Remove online data from this device</button> <span id="forget-said" role="status"></span></p>
+
+<h2>Complaints</h2>
+<p>Email <span data-legal="contact">the safety address</span>. If you're not happy with our answer, you can complain to the Australian Information Commissioner (<a data-legal-href="oaic" href="https://www.oaic.gov.au/privacy/privacy-complaints" target="_blank" rel="noopener">oaic.gov.au</a>).</p>
+<p class="meta"><a href="safety.html">Safety: how to report</a> · <a href="terms.html">Terms of use</a> · <a href="credits.html">Credits</a></p>
+</main><script type="module" src="src/legal_page.js"></script></body></html>

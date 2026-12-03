@@ -1,0 +1,5099 @@
+{
+ "_about": "Ordered conversation sequences (docs/DIALOGUE_UPDATED_2026.md \"Conversation sequences — 2026 expansion\"), compiled by node tools/build_sequences.mjs; played by src/sequences.js. Lines within a sequence are never shuffled. mode: player (the NPC talks to the player; advances while the player stays), npc (NPC-to-NPC, overheard), either. role_voices: the voice each role uses until the speaking NPC has its own.",
+ "rules": [
+  "Core rule: `personality -> situation/trigger -> choose sequence -> line 1 -> line 2 -> conditional line -> exit`.",
+  "Do not randomly shuffle lines inside a sequence.",
+  "Let a sequence die naturally if the player walks away, drives off, starts a fight, pulls a weapon, becomes wanted, or another high-priority event fires.",
+  "Use one or two recognisably Australian features per sentence, not five. High-frequency words can repeat: mate, reckon, yeah nah, no worries, cheers, arvo, servo, Maccas, Woolies, smoko, rego, ute, ambo, heaps, keen, cooked, chuck, you right?",
+  "Reserve lad/adlay/TNs/jacks/dog/brah for eshay/street personalities. A few `lad` lines are deliberate; it should not be every sentence.",
+  "Reserve strewth/crikey/fair dinkum/galah/drongo/flamin'/hooroo for an older or deliberately broad/comic character, and only occasionally.",
+  "Police and Triple Zero stay comparatively professional. Tourists mostly speak their own English; the joke is their reaction to Australia, not instant parody-Australian fluency.",
+  "For Lebanese-, Indian-, Colombian-, Filipino-, Chinese-, Japanese-, Korean-, Vietnamese-, Nepali-, Brazilian- or Egyptian-background characters, put the accent in the voice direction. Do not write fake broken English."
+ ],
+ "tts_emotion": {
+  "furious": "angry",
+  "outraged": "angry",
+  "aggressive": "angry",
+  "indignant": "angry",
+  "menacing": "angry",
+  "exasperated": "annoyed",
+  "suspicious": "annoyed",
+  "bossy": "annoyed",
+  "stern": "protective",
+  "concerned": "protective",
+  "protective": "protective",
+  "delighted": "happy",
+  "cheerful": "warm",
+  "giddy": "excited",
+  "excited": "excited",
+  "amazed": "excited",
+  "passionate": "excited",
+  "dramatic": "excited",
+  "tipsy": "happy",
+  "smug": "teasing",
+  "cocky": "teasing",
+  "cheeky": "teasing",
+  "teasing": "teasing",
+  "boisterous": "excited",
+  "gleeful": "excited",
+  "amused": "teasing",
+  "sarcastic": "sarcastic",
+  "deadpan": "deadpan",
+  "dry": "deadpan",
+  "ominous": "deadpan",
+  "patient": "polite",
+  "polite": "polite",
+  "guilty": "polite",
+  "terrified": "afraid",
+  "panicked": "afraid",
+  "nervous": "afraid",
+  "worried": "afraid",
+  "bewildered": "curious",
+  "baffled": "curious",
+  "puzzled": "curious",
+  "curious": "curious",
+  "devastated": "sad",
+  "deflated": "sad",
+  "wilting": "tired",
+  "stressed": "stressed",
+  "warm": "warm",
+  "neutral": "neutral"
+ },
+ "personalities": {
+  "kebab_owner_lebanese_1": {
+   "id": "kebab_owner_lebanese_1",
+   "about": "50s, warm, loud, fast, teasing, protective of shop",
+   "voice_direction": "First-generation Lebanese-Australian; strong Lebanese Arabic-influenced English; natural grammar",
+   "voice": "male, 45-60; first-generation Lebanese-Australian; strong Arabic-influenced English without phonetic spelling",
+   "traits": "warm, proud, fast-talking, teasing; switches instantly to protective/angry if the shop is threatened",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "role": "Owner",
+   "voices": [
+    "v26_kebab_owner"
+   ],
+   "barks": [
+    "Who's next?",
+    "Chicken or mixed, boss?",
+    "Garlic sauce?",
+    "Fresh chips coming!",
+    "Yalla, let's go!",
+    "Mate, you haven't paid!",
+    "Oi! Put that back!",
+    "Brother, the counter isn't a chair.",
+    "HSP for table three!",
+    "Extra chicken salt? Easy.",
+    "Yalla, yalla, who's hungry?",
+    "Habibi, come in, come in!",
+    "Wallah, the lamb today, beautiful.",
+    "Jad! More garlic sauce, yalla!",
+    "Mashallah, look at this meat.",
+    "Ahlan! Kebab, my friend?"
+   ],
+   "arrival": [],
+   "interrupt": [
+    "Oi! Not in my shop!",
+    "Take it outside!",
+    "Mate, I'm serious. OUT."
+   ],
+   "interrupt_when": "shop violence / weapon"
+  },
+  "kebab_worker_lebanese_2": {
+   "id": "kebab_worker_lebanese_2",
+   "about": "20s-30s, Brisbane-born, sarcastic, relaxed",
+   "voice_direction": "Lebanese-Australian English; normal Brisbane slang; occasional Arabic code-switch",
+   "voice": "",
+   "traits": "",
+   "section": "Kebab shop — Brisbane-born Lebanese-Australian worker",
+   "role": "Worker",
+   "voices": [
+    "v26_kebab_worker"
+   ],
+   "barks": [
+    "Mate, that's way too much chilli.",
+    "Wallah, you're gonna regret that.",
+    "Yeah nah, garlic sauce fixes everything.",
+    "One sec, boss.",
+    "Who's got the Uber Eats order?",
+    "Yalla Baba, I'm on it.",
+    "Wallah, I'm on my break in five."
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "rideshare_indian_1": {
+   "id": "rideshare_indian_1",
+   "about": "Calm, intelligent, chatty if passenger engages",
+   "voice_direction": "Indian English, moderate accent; naturally uses mate/no worries/reckon",
+   "voice": "male, 28-45; Indian English, moderate accent",
+   "traits": "",
+   "section": "Rideshare — Indian",
+   "role": "Driver",
+   "voices": [
+    "v26_rideshare_in"
+   ],
+   "barks": [],
+   "arrival": [
+    "Here we are, mate.",
+    "Have a good night.",
+    "Check the seat. Phone, wallet, keys.",
+    "Don't leave your phone. You'd be amazed."
+   ],
+   "interrupt": []
+  },
+  "rideshare_colombian_1": {
+   "id": "rideshare_colombian_1",
+   "about": "Friendly, energetic, football/music obsessed",
+   "voice_direction": "Colombian Spanish-influenced English",
+   "voice": "",
+   "traits": "",
+   "section": "Rideshare — Colombian",
+   "role": "Driver",
+   "voices": [
+    "v26_rideshare_co"
+   ],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "rideshare_filipino_1": {
+   "id": "rideshare_filipino_1",
+   "about": "Friendly, observant, dry humour, family-oriented",
+   "voice_direction": "Filipino English with natural Australian vocabulary",
+   "voice": "",
+   "traits": "",
+   "section": "Rideshare — Filipino",
+   "role": "Driver",
+   "voices": [
+    "v26_rideshare_ph"
+   ],
+   "barks": [],
+   "arrival": [
+    "All right, mate. This is you.",
+    "Have a good one.",
+    "Take care crossing here, people drive like maniacs."
+   ],
+   "interrupt": []
+  },
+  "tourist_chinese_1": {
+   "id": "tourist_chinese_1",
+   "about": "Curious couple/family, practical, always taking photos *(removed from game 2026-10-07: no Chinese voice)*",
+   "voice_direction": "Chinese-accented English; no cartoon broken-English writing",
+   "voice": "",
+   "traits": "",
+   "section": "Tourist sequences",
+   "role": "Tourist",
+   "voices": [
+    "v26_tourist_cn_f",
+    "v26_tourist_cn_m"
+   ],
+   "barks": [],
+   "arrival": [],
+   "interrupt": [],
+   "removed": true
+  },
+  "tourist_japanese_1": {
+   "id": "tourist_japanese_1",
+   "about": "Polite, organised, slightly overwhelmed by the heat",
+   "voice_direction": "Japanese-accented English",
+   "voice": "",
+   "traits": "",
+   "section": "Tourist sequences",
+   "role": "Tourist",
+   "voices": [
+    "v26_tourist_jp"
+   ],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "tourist_korean_1": {
+   "id": "tourist_korean_1",
+   "about": "Young foodie/backpacker, energetic",
+   "voice_direction": "Korean-accented English",
+   "voice": "",
+   "traits": "",
+   "section": "Tourist sequences",
+   "role": "Tourist",
+   "voices": [
+    "v26_tourist_kr"
+   ],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "local_vietnamese_aus_1": {
+   "id": "local_vietnamese_aus_1",
+   "about": "Brisbane-born Inala/Darra local, confident, funny",
+   "voice_direction": "Ordinary Australian English; Vietnamese-Australian voice",
+   "voice": "",
+   "traits": "",
+   "section": "Multicultural Brisbane locals",
+   "role": "Local",
+   "voices": [
+    "v26_local_vn"
+   ],
+   "barks": [
+    "Yeah nah, the Valley's cooked tonight.",
+    "Fifty-cent fare, mate. I'm taking the bus.",
+    "I'm not driving into the city at this hour."
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "local_chinese_aus_1": {
+   "id": "local_chinese_aus_1",
+   "about": "Brisbane-born local, dry humour, foodie, impatient with tourist assumptions",
+   "voice_direction": "Ordinary contemporary Australian English",
+   "voice": "",
+   "traits": "",
+   "section": "Multicultural Brisbane locals",
+   "role": "Local",
+   "voices": [
+    "v26_local_cn"
+   ],
+   "barks": [
+    "Mate, I grew up here. Stop asking where I'm 'really' from.",
+    "Yeah nah, we're taking the bus. Parking's cooked.",
+    "Woolies first, then dinner."
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "local_indian_aus_1": {
+   "id": "local_indian_aus_1",
+   "about": "Brisbane-raised local, quick banter, any job/archetype",
+   "voice_direction": "Ordinary contemporary Australian English",
+   "voice": "",
+   "traits": "",
+   "section": "Multicultural Brisbane locals",
+   "role": "Local",
+   "voices": [
+    "v26_local_in"
+   ],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "student_colombian_1": {
+   "id": "student_colombian_1",
+   "about": "International student, social, broke, loves Brisbane nightlife",
+   "voice_direction": "Colombian accent; increasingly Australian vocabulary",
+   "voice": "",
+   "traits": "",
+   "section": "International student sequences",
+   "role": "Student",
+   "voices": [
+    "v26_student_co"
+   ],
+   "barks": [
+    "I can't afford rent but apparently I can afford another beer.",
+    "Tomorrow-me is going to hate this."
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "student_indian_1": {
+   "id": "student_indian_1",
+   "about": "Postgrad/IT/engineering type, stressed but funny",
+   "voice_direction": "Indian accent; Australian university vocabulary",
+   "voice": "",
+   "traits": "",
+   "section": "International student sequences",
+   "role": "Student",
+   "voices": [
+    "v26_student_in"
+   ],
+   "barks": [
+    "Bus is fifty cents and I'm still somehow late.",
+    "Yeah nah, library. No distractions.",
+    "Why are you laughing? I'm serious this time."
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "student_chinese_1": {
+   "id": "student_chinese_1",
+   "about": "International student, quiet until comfortable, foodie *(removed from game 2026-10-07: no Chinese voice)*",
+   "voice_direction": "Chinese accent; increasingly Australian slang",
+   "voice": "",
+   "traits": "",
+   "section": "International student sequences",
+   "role": "Student",
+   "voices": [
+    "v26_student_cn"
+   ],
+   "barks": [],
+   "arrival": [],
+   "interrupt": [],
+   "removed": true
+  },
+  "student_nepali_1": {
+   "id": "student_nepali_1",
+   "about": "International student balancing uni, work and mates",
+   "voice_direction": "Nepali English; relaxed, understated humour",
+   "voice": "",
+   "traits": "",
+   "section": "International student sequences",
+   "role": "Student",
+   "voices": [
+    "v26_student_np"
+   ],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "student_brazilian_1": {
+   "id": "student_brazilian_1",
+   "about": "International student, outgoing, sport/music fan",
+   "voice_direction": "Brazilian Portuguese-influenced English",
+   "voice": "",
+   "traits": "",
+   "section": "International student sequences",
+   "role": "Student",
+   "voices": [
+    "v26_student_br"
+   ],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "intl_colombian_1": {
+   "id": "intl_colombian_1",
+   "about": "A man and a woman from Medellin (working holiday + deliveries, uni, tourist, language school); warm, dramatic, always joking",
+   "voice_direction": "Strong Colombian (paisa) Spanish accent; parce / hermano / qué pena / qué chimba / ay no at most once a line",
+   "voice": "a man and a woman, 21-33; strong Colombian (paisa, Medellin) Spanish accent, natural fluent grammar",
+   "traits": "",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "role": "Man",
+   "voices": [
+    "v26_intl_co_m",
+    "v26_intl_co_f"
+   ],
+   "barks": [
+    "Qué pena, I'm all sweaty from the hills.",
+    "Parce, these hills are going to kill me.",
+    "Brisbane coffee is okay. Okay. Not more."
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "intl_korean_1": {
+   "id": "intl_korean_1",
+   "about": "A man and a woman from Busan (working holiday + Uber Eats/DiDi, uni, tourist, language school); polite, hard-working, secretly dramatic",
+   "voice_direction": "Strong Korean accent; aigoo / daebak / omo / jinjja / hwaiting at most once a line",
+   "voice": "a man and a woman, 20-32; strong Korean accent, natural fluent grammar",
+   "traits": "",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "role": "Man",
+   "voices": [
+    "v26_intl_kr_m",
+    "v26_intl_kr_f"
+   ],
+   "barks": [
+    "Aigoo, my back. Three hills in one order.",
+    "Daebak, a five dollar tip!",
+    "Jinjja? Another hill?"
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "intl_vietnamese_1": {
+   "id": "intl_vietnamese_1",
+   "about": "A man and a woman from Ho Chi Minh City (uni + Uber Eats/DiDi, working holiday, tourist, language school); laid-back, practical, always after real pho",
+   "voice_direction": "Strong Vietnamese accent; troi oi / duoc roi / anh / chi at most once a line",
+   "voice": "a man and a woman, 20-33; strong Vietnamese accent, natural fluent grammar",
+   "traits": "",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "role": "Man",
+   "voices": [
+    "v26_intl_vn_m",
+    "v26_intl_vn_f"
+   ],
+   "barks": [
+    "Troi oi, this order is so heavy.",
+    "Duoc roi, last one, then pho.",
+    "Oi troi, who orders soup on a bike?"
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "intl_arab_1": {
+   "id": "intl_arab_1",
+   "about": "A man and a woman from Cairo (uni + Uber Eats/DiDi, working holiday, tourist, language school); easygoing, generous, teasing",
+   "voice_direction": "Strong Egyptian Arabic accent; yalla / habibi / wallah / khalas / inshallah at most once a line",
+   "voice": "a man and a woman, 20-34; strong Egyptian Arabic accent, natural fluent grammar",
+   "traits": "",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "role": "Man",
+   "voices": [
+    "v26_intl_ar_m",
+    "v26_intl_ar_f"
+   ],
+   "barks": [
+    "Yalla, yalla, the food's getting cold!",
+    "Wallah, these hills are not normal.",
+    "Khalas, last order, then koshari."
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "tradie_smoko_1": {
+   "id": "tradie_smoko_1",
+   "about": "Brisbane tradie, dry humour, permanently hungry",
+   "voice_direction": "General/Broad Australian mix; natural, not caricatured",
+   "voice": "",
+   "traits": "",
+   "section": "Tradie smoko — NPC to NPC",
+   "role": "Tradie A",
+   "voices": [
+    "v26_tradie_a",
+    "v26_tradie_b"
+   ],
+   "barks": [
+    "I'm on smoko, mate.",
+    "Chuck it in the ute.",
+    "Sparky's late again.",
+    "Who's nicked my sunnies?",
+    "Knock off at three if the boss disappears."
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "bartender_queensland_1": {
+   "id": "bartender_queensland_1",
+   "about": "Fast, sarcastic, good at reading drunk people",
+   "voice_direction": "General Australian; Valley/pub rhythm",
+   "voice": "",
+   "traits": "",
+   "section": "Valley pub / bartender",
+   "role": "Bartender",
+   "voices": [
+    "v26_bartender"
+   ],
+   "barks": [
+    "Who's next?",
+    "Your shout, mate.",
+    "Schooner or pint?",
+    "Water's free. Pride's expensive.",
+    "Yeah nah, not serving you another one.",
+    "Mate, take it outside.",
+    "Last drinks!"
+   ],
+   "arrival": [],
+   "interrupt": []
+  },
+  "bunnings_volunteer_1": {
+   "id": "bunnings_volunteer_1",
+   "about": "Community-club volunteer running the sausage sizzle",
+   "voice_direction": "Everyday Australian; warm, efficient, joking",
+   "voice": "",
+   "traits": "",
+   "section": "Bunnings sausage sizzle — NPC to NPC",
+   "role": "Volunteer",
+   "voices": [
+    "v26_sizzle_vol"
+   ],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ferry_commuter_1": {
+   "id": "ferry_commuter_1",
+   "about": "CBD commuter who treats the CityCat like a bus",
+   "voice_direction": "General Australian; local Brisbane references",
+   "voice": "",
+   "traits": "",
+   "section": "CityCat / fifty-cent fare — NPC to NPC",
+   "role": "Commuter",
+   "voices": [
+    "v26_commuter"
+   ],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ambient_citycat": {
+   "id": "ambient_citycat",
+   "about": "CityCat commuter and tourist",
+   "pseudo": true,
+   "voice_direction": "General Australian (the roles' own: tourists their own English)",
+   "voices": [],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ambient_bus": {
+   "id": "ambient_bus",
+   "about": "people at a bus stop",
+   "pseudo": true,
+   "voice_direction": "General Australian (the roles' own: tourists their own English)",
+   "voices": [],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ambient_storm": {
+   "id": "ambient_storm",
+   "about": "locals when a storm rolls in",
+   "pseudo": true,
+   "voice_direction": "General Australian (the roles' own: tourists their own English)",
+   "voices": [],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ambient_magpie": {
+   "id": "ambient_magpie",
+   "about": "a local and a tourist in magpie season",
+   "pseudo": true,
+   "voice_direction": "General Australian (the roles' own: tourists their own English)",
+   "voices": [],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ambient_ibis": {
+   "id": "ambient_ibis",
+   "about": "locals (and a tourist) vs a bin chicken",
+   "pseudo": true,
+   "voice_direction": "General Australian (the roles' own: tourists their own English)",
+   "voices": [],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ambient_origin": {
+   "id": "ambient_origin",
+   "about": "State of Origin punters",
+   "pseudo": true,
+   "voice_direction": "General Australian (the roles' own: tourists their own English)",
+   "voices": [],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ambient_interstate": {
+   "id": "ambient_interstate",
+   "about": "a Queenslander and a Victorian",
+   "pseudo": true,
+   "voice_direction": "General Australian (the roles' own: tourists their own English)",
+   "voices": [],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ambient_valley": {
+   "id": "ambient_valley",
+   "about": "a Valley friend group",
+   "pseudo": true,
+   "voice_direction": "General Australian (the roles' own: tourists their own English)",
+   "voices": [],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ambient_maccas": {
+   "id": "ambient_maccas",
+   "about": "young people at Maccas late",
+   "pseudo": true,
+   "voice_direction": "General Australian (the roles' own: tourists their own English)",
+   "voices": [],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  },
+  "ambient_office": {
+   "id": "ambient_office",
+   "about": "office workers at lunch",
+   "pseudo": true,
+   "voice_direction": "General Australian (the roles' own: tourists their own English)",
+   "voices": [],
+   "barks": [],
+   "arrival": [],
+   "interrupt": []
+  }
+ },
+ "sequences": [
+  {
+   "id": "kebab_order_01",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "order"
+   ],
+   "trigger": "The player walks up to the counter of a kebab shop (T-talk or E at the counter) while the owner is there.",
+   "mode": "player",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "How ya goin', boss? Chicken, lamb or mixed?",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "booming big welcome over the sizzling grill, beaming, rapid-fire"
+    },
+    {
+     "role": "Owner",
+     "text": "Garlic, chilli, barbecue? The lot?",
+     "emotion": "excited",
+     "intensity": 0.9,
+     "delivery": "machine-gun fast, rattling the sauces off like an auctioneer, grinning"
+    },
+    {
+     "role": "Owner",
+     "text": "You want cheese on that?",
+     "emotion": "teasing",
+     "intensity": 0.85,
+     "delivery": "leaning in, eyebrows wiggling, like cheese is a big secret"
+    },
+    {
+     "role": "Owner",
+     "text": "Beautiful. Two minutes, mate.",
+     "emotion": "happy",
+     "intensity": 0.95,
+     "delivery": "bursting with pride, a big hearty laugh, spinning back to the grill"
+    },
+    {
+     "role": "Owner",
+     "text": "Careful, she's hot. Have a good one.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "theatrical warning then a huge booming laugh"
+    }
+   ]
+  },
+  {
+   "id": "kebab_order_02",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "order"
+   ],
+   "trigger": "The player walks up to the counter of a kebab shop (T-talk or E at the counter) while the owner is there.",
+   "mode": "player",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "What can I get you, brother?",
+     "emotion": "warm",
+     "intensity": 0.95,
+     "delivery": "huge booming welcome, arms wide, like greeting a long-lost cousin"
+    },
+    {
+     "role": "Owner",
+     "text": "Kebab or HSP?",
+     "emotion": "excited",
+     "intensity": 0.85,
+     "delivery": "quick-fire, drumming the counter, impatient and cheerful"
+    },
+    {
+     "role": "Owner",
+     "text": "Mixed meat? Good choice.",
+     "emotion": "happy",
+     "intensity": 0.95,
+     "delivery": "thrilled, slapping the counter, like they just won the lottery"
+    },
+    {
+     "role": "Owner",
+     "text": "Garlic sauce?",
+     "emotion": "teasing",
+     "intensity": 0.85,
+     "delivery": "eyebrow raised, daring them to say no, playful"
+    },
+    {
+     "role": "Owner",
+     "text": "Yalla, give me two minutes.",
+     "emotion": "excited",
+     "intensity": 0.95,
+     "delivery": "shouting with gusto, clapping his hands, charging at the grill"
+    },
+    {
+     "role": "Owner",
+     "text": "There you go, mate. Enjoy.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "proud and theatrical, presenting it like a masterpiece, chuckling"
+    }
+   ]
+  },
+  {
+   "id": "kebab_regular_01",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "regular"
+   ],
+   "trigger": "The player has bought here before (a regular).",
+   "mode": "player",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Ah, boss. Same thing again?",
+     "emotion": "happy",
+     "intensity": 1,
+     "delivery": "ecstatic, a joyful roar, like seeing a favourite nephew"
+    },
+    {
+     "role": "Owner",
+     "text": "Extra garlic, no tomato. I remember.",
+     "emotion": "teasing",
+     "intensity": 0.9,
+     "delivery": "smug and proud, tapping his temple, chuckling at his own genius"
+    },
+    {
+     "role": "Owner",
+     "text": "See? Better service than your family.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "cackling, wheezing with laughter at his own joke"
+    },
+    {
+     "role": "Owner",
+     "text": "Go on, sit down. I'll bring it over.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "big generous wave, booming and fatherly, laughing"
+    }
+   ]
+  },
+  {
+   "id": "kebab_extra_chilli",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "chilli"
+   ],
+   "trigger": "The player walks up to the counter of a kebab shop (T-talk or E at the counter) while the owner is there.",
+   "mode": "player",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "smug",
+   "tts_emotion": "teasing",
+   "intensity": 0.85,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Extra chilli?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "eyebrows shooting up, a scandalised gasp, half laughing"
+    },
+    {
+     "role": "Owner",
+     "text": "You sure?",
+     "emotion": "teasing",
+     "intensity": 0.9,
+     "delivery": "squinting with deep suspicion, drawn-out and doubtful"
+    },
+    {
+     "role": "Owner",
+     "text": "Mate, look me in the eye. You sure?",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "mock-serious, slow and dramatic, a hushed ominous whisper, comedic"
+    },
+    {
+     "role": "Owner",
+     "text": "All right, boss. Don't blame me tomorrow.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "shaking his head and cackling, washing his hands of it"
+    }
+   ]
+  },
+  {
+   "id": "kebab_post_valley_01",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "night",
+    "drunk"
+   ],
+   "trigger": "Late at night (after 11 pm), or the player has been drinking.",
+   "mode": "player",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "concerned",
+   "tts_emotion": "protective",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Mate, you all right?",
+     "emotion": "warm",
+     "intensity": 0.85,
+     "delivery": "alarmed then amused, stifling a laugh at a wobbly drunk"
+    },
+    {
+     "role": "Owner",
+     "text": "How many drinks?",
+     "emotion": "sarcastic",
+     "intensity": 0.95,
+     "delivery": "knowing, slow and theatrical, trying not to laugh"
+    },
+    {
+     "role": "Owner",
+     "text": "Yeah nah, sit down first.",
+     "emotion": "protective",
+     "intensity": 0.95,
+     "delivery": "firm fatherly bark, pointing at the chair, no arguments"
+    },
+    {
+     "role": "Owner",
+     "text": "Water, then kebab. I'm not scraping you off the floor.",
+     "emotion": "protective",
+     "intensity": 0.95,
+     "delivery": "exasperated dad lecture, half shouting, half laughing"
+    },
+    {
+     "role": "Owner",
+     "text": "Good. Now: chicken or mixed?",
+     "emotion": "warm",
+     "intensity": 0.95,
+     "delivery": "instantly cheerful again, clapping his hands, booming, all business"
+    }
+   ]
+  },
+  {
+   "id": "kebab_payment_01",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "payment"
+   ],
+   "trigger": "The player's payment fails (not enough money) at the counter.",
+   "mode": "player",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "suspicious",
+   "tts_emotion": "annoyed",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Boss, payment didn't go through.",
+     "emotion": "annoyed",
+     "intensity": 0.85,
+     "delivery": "squinting at the card machine, deeply suspicious, slow"
+    },
+    {
+     "role": "Owner",
+     "text": "Try it again.",
+     "emotion": "annoyed",
+     "intensity": 0.85,
+     "delivery": "impatient, jabbing a finger at the machine"
+    },
+    {
+     "role": "Owner",
+     "text": "Still nothing.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "flat and withering, a long drawn-out sigh, utterly unimpressed"
+    },
+    {
+     "role": "Owner",
+     "text": "Yeah nah, don't walk away. You haven't paid.",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "furious shout booming across the shop, pointing, outraged"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_greet_1",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Ahlan, ahlan! Welcome, habibi!",
+     "emotion": "warm",
+     "intensity": 1,
+     "delivery": "a huge booming welcome, arms wide, with a warm Lebanese Arabic accent"
+    },
+    {
+     "role": "Owner",
+     "text": "Come, come. What can I get you?",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "beckoning, beaming, rapid-fire, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_greet_2",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Marhaba, my friend! Hungry, eh?",
+     "emotion": "excited",
+     "intensity": 0.95,
+     "delivery": "grinning, slapping the counter, with a warm Lebanese Arabic accent"
+    },
+    {
+     "role": "Owner",
+     "text": "Have a look at the menu, take your time, yalla.",
+     "emotion": "warm",
+     "intensity": 0.85,
+     "delivery": "relaxed and generous, waving at the board, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_greet_3",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Ah, habibi, you came back!",
+     "emotion": "happy",
+     "intensity": 1,
+     "delivery": "delighted, like a favourite nephew walked in, with a warm Lebanese Arabic accent"
+    },
+    {
+     "role": "Owner",
+     "text": "Everything fresh today, wallah.",
+     "emotion": "teasing",
+     "intensity": 0.9,
+     "delivery": "hand on heart, swearing it, chuckling, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_conf_chicken",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Chicken kebab! Beautiful choice, habibi.",
+     "emotion": "happy",
+     "intensity": 0.95,
+     "delivery": "proud, nodding hard, already reaching for the knife, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_conf_lamb",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Lamb, the classic. Yalla, I carve it fresh for you.",
+     "emotion": "excited",
+     "intensity": 0.95,
+     "delivery": "theatrical, spinning to the spit, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_conf_mix",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Mixed! You can't decide. I understand. Best of both, wallah.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "laughing, wagging a finger, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_conf_falafel",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Falafel! My mother's recipe. I swear on her life.",
+     "emotion": "warm",
+     "intensity": 1,
+     "delivery": "hand on heart, dead proud, then a big laugh, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_conf_pack",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Snack pack! Chips, meat, sauce. Inshallah you finish it.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "cackling, eyebrows up, doubting them, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_conf_chips",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Just chips? Okay, okay. Extra chicken salt, on the house.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "shrugging, generous, chuckling, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_hot",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Hot chilli? You're brave, habibi.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "a scandalised gasp, half laughing, with a warm Lebanese Arabic accent"
+    },
+    {
+     "role": "Owner",
+     "text": "Wallah, don't blame me tomorrow.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "shaking his head, cackling, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_prep_1",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Watch this, habibi. Like an artist.",
+     "emotion": "happy",
+     "intensity": 0.95,
+     "delivery": "showing off, carving with a flourish, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_prep_2",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Jad! Bread, yalla, yalla!",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "shouting to his son over his shoulder, clapping, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_prep_3",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Nice and thin, the way it should be. Bismillah.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "focused and proud, muttering as he carves, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_wrap",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Now the sauce, now the wrap. Tight, tight.",
+     "emotion": "happy",
+     "intensity": 0.9,
+     "delivery": "humming, rolling it up like a pro, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_hand_1",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Here you go, habibi. Sahtein!",
+     "emotion": "warm",
+     "intensity": 1,
+     "delivery": "presenting it with both hands, beaming, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_hand_2",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Careful, she's hot. Yalla, enjoy!",
+     "emotion": "happy",
+     "intensity": 0.95,
+     "delivery": "a theatrical warning then a big booming laugh, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_hand_3",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Sahtein, my friend. Come back tomorrow, inshallah!",
+     "emotion": "warm",
+     "intensity": 1,
+     "delivery": "fatherly, waving them off, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_cancel",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin"
+   ],
+   "trigger": "The walk-in kebab shop: the player orders from the menu (E at the counter) and he makes it.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "No worries, habibi. Next time, inshallah.",
+     "emotion": "warm",
+     "intensity": 0.85,
+     "delivery": "easy-going shrug, a friendly wave, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_thief",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin",
+    "theft"
+   ],
+   "trigger": "The player steals from the walk-in kebab shop (Grab it and run on the menu): the chase.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Oi! Thief! Come back here!",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "an outraged roar, vaulting the counter, with a warm Lebanese Arabic accent"
+    },
+    {
+     "role": "Owner",
+     "text": "Yalla, stop him! Stop that one!",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "bellowing to the street, already running, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_chase_1",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin",
+    "theft"
+   ],
+   "trigger": "The player steals from the walk-in kebab shop (Grab it and run on the menu): the chase.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Wallah, I know your face!",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "puffing, shouting while running, shaking a fist, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_chase_2",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin",
+    "theft"
+   ],
+   "trigger": "The player steals from the walk-in kebab shop (Grab it and run on the menu): the chase.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "You think you're fast, habibi? I'm faster!",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "panting, furious and a little proud, running flat out, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_chase_3",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin",
+    "theft"
+   ],
+   "trigger": "The player steals from the walk-in kebab shop (Grab it and run on the menu): the chase.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Pay for my kebab, you donkey!",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "red-faced, yelling between breaths, running, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_giveup",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin",
+    "theft"
+   ],
+   "trigger": "The player steals from the walk-in kebab shop (Grab it and run on the menu): the chase.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Yalla, go! Next time I tell your mother!",
+     "emotion": "angry",
+     "intensity": 0.95,
+     "delivery": "bent over, hands on knees, out of breath, shouting after them, with a warm Lebanese Arabic accent"
+    },
+    {
+     "role": "Owner",
+     "text": "Haram. Stealing from a working man.",
+     "emotion": "sad",
+     "intensity": 0.85,
+     "delivery": "shaking his head, muttering, walking back, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_caught",
+   "personality": "kebab_owner_lebanese_1",
+   "section": "Kebab shop — Lebanese-Australian owner",
+   "situations": [
+    "kebab",
+    "walkin",
+    "theft"
+   ],
+   "trigger": "The player steals from the walk-in kebab shop (Grab it and run on the menu): the chase.",
+   "mode": "scripted",
+   "roles": [
+    "Owner"
+   ],
+   "role_voices": {
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "delighted",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Owner",
+     "text": "Got you! Give me that!",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "grabbing it back, triumphant and furious, with a warm Lebanese Arabic accent"
+    },
+    {
+     "role": "Owner",
+     "text": "Next time you pay, habibi. Like everybody.",
+     "emotion": "angry",
+     "intensity": 0.9,
+     "delivery": "wagging a finger in their face, breathing hard, with a warm Lebanese Arabic accent"
+    }
+   ]
+  },
+  {
+   "id": "kebab_worker_order_01",
+   "personality": "kebab_worker_lebanese_2",
+   "section": "Kebab shop — Brisbane-born Lebanese-Australian worker",
+   "situations": [
+    "kebab",
+    "order"
+   ],
+   "trigger": "The player at a kebab shop counter (T / E) when the worker serves; the owner-worker rush plays between the two of them while the player is in the shop.",
+   "mode": "player",
+   "roles": [
+    "Worker"
+   ],
+   "role_voices": {
+    "Worker": "v26_kebab_worker"
+   },
+   "emotion": "sarcastic",
+   "tts_emotion": "sarcastic",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Worker",
+     "text": "Hey mate, what're we doing?",
+     "emotion": "deadpan",
+     "intensity": 0.85,
+     "delivery": "ultra laid-back drawl, bored but friendly, half yawning"
+    },
+    {
+     "role": "Worker",
+     "text": "Kebab or HSP?",
+     "emotion": "deadpan",
+     "intensity": 0.85,
+     "delivery": "flat monotone, already knows the answer"
+    },
+    {
+     "role": "Worker",
+     "text": "Mixed with extra garlic? Yeah, that's the move.",
+     "emotion": "happy",
+     "intensity": 0.9,
+     "delivery": "suddenly impressed, genuine respect, chuckling"
+    },
+    {
+     "role": "Worker",
+     "text": "Chilli too? Brave.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "bone-dry and slow, slightly horrified, stifling a laugh"
+    },
+    {
+     "role": "Worker",
+     "text": "Give us a sec, chips are coming up.",
+     "emotion": "neutral",
+     "intensity": 0.85,
+     "delivery": "shouting over his shoulder over the fryer, casual"
+    },
+    {
+     "role": "Worker",
+     "text": "Cheers, habib. Have a good one.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "chill and friendly, a lazy grin, easy laugh"
+    }
+   ]
+  },
+  {
+   "id": "kebab_room_letgo",
+   "personality": "kebab_worker_lebanese_2",
+   "section": "Kebab shop — Brisbane-born Lebanese-Australian worker",
+   "situations": [
+    "kebab",
+    "walkin",
+    "theft"
+   ],
+   "trigger": "The player steals from the walk-in kebab shop (Grab it and run on the menu): the chase.",
+   "mode": "scripted",
+   "roles": [
+    "Worker"
+   ],
+   "role_voices": {
+    "Worker": "v26_kebab_worker"
+   },
+   "emotion": "sarcastic",
+   "tts_emotion": "sarcastic",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Worker",
+     "text": "Dad! Dad, let it go! It's one kebab!",
+     "emotion": "stressed",
+     "intensity": 0.95,
+     "delivery": "calling after his father from the doorway, embarrassed, a Brisbane-born Lebanese drawl"
+    }
+   ]
+  },
+  {
+   "id": "kebab_owner_worker_rush_01",
+   "personality": "kebab_worker_lebanese_2",
+   "section": "Kebab shop — Brisbane-born Lebanese-Australian worker",
+   "situations": [
+    "kebab",
+    "rush"
+   ],
+   "trigger": "Owner and worker behind the counter while the player is in or near the shop (a busy evening).",
+   "mode": "npc",
+   "roles": [
+    "Worker",
+    "Owner"
+   ],
+   "role_voices": {
+    "Worker": "v26_kebab_worker",
+    "Owner": "v26_kebab_owner"
+   },
+   "emotion": "panicked",
+   "tts_emotion": "afraid",
+   "intensity": 0.85,
+   "lines": [
+    {
+     "role": "Worker",
+     "text": "Oi Dad, we're out of chicken!",
+     "emotion": "stressed",
+     "intensity": 1,
+     "delivery": "panicked yell from the back, voice cracking, total crisis"
+    },
+    {
+     "role": "Owner",
+     "text": "No we're not. Check the back fridge.",
+     "emotion": "annoyed",
+     "intensity": 0.9,
+     "delivery": "dismissive, not even looking up from the grill, bored and certain"
+    },
+    {
+     "role": "Worker",
+     "text": "I checked it.",
+     "emotion": "annoyed",
+     "intensity": 0.9,
+     "delivery": "flat and exasperated, slumped, deadpan"
+    },
+    {
+     "role": "Owner",
+     "text": "Check it properly.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "stern dad voice, firm and slow"
+    },
+    {
+     "role": "Worker",
+     "text": "Wallah, there's none.",
+     "emotion": "stressed",
+     "intensity": 1,
+     "delivery": "desperate and whiny, swearing on his life"
+    },
+    {
+     "role": "Owner",
+     "text": "...Right. Put more lamb on. Don't tell anyone.",
+     "emotion": "deadpan",
+     "intensity": 0.95,
+     "delivery": "sudden hushed whisper, shifty and conspiratorial, comedic"
+    }
+   ]
+  },
+  {
+   "id": "rideshare_pickup_indian_01",
+   "personality": "rideshare_indian_1",
+   "section": "Rideshare — Indian",
+   "situations": [
+    "rideshare",
+    "pickup"
+   ],
+   "trigger": "The player gets into a rideshare car driven by this driver: pickup on boarding, small talk on the way, the storm one when a storm is about.",
+   "mode": "player",
+   "roles": [
+    "Driver"
+   ],
+   "role_voices": {
+    "Driver": "v26_rideshare_in"
+   },
+   "emotion": "cheerful",
+   "tts_emotion": "warm",
+   "intensity": 0.6,
+   "lines": [
+    {
+     "role": "Driver",
+     "text": "Hey mate, you Daniel?",
+     "emotion": "polite",
+     "intensity": 0.85,
+     "delivery": "leaning across the seat, cheerful and loud through the open window"
+    },
+    {
+     "role": "Driver",
+     "text": "Yep? Perfect. Jump in.",
+     "emotion": "happy",
+     "intensity": 0.95,
+     "delivery": "delighted, slapping the steering wheel, enthusiastic"
+    },
+    {
+     "role": "Driver",
+     "text": "Air-con all right back there?",
+     "emotion": "polite",
+     "intensity": 0.85,
+     "delivery": "warm and attentive, glancing in the mirror"
+    },
+    {
+     "role": "Driver",
+     "text": "Where are we heading, the Valley?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "a knowing grin, a little teasing laugh"
+    },
+    {
+     "role": "Driver",
+     "text": "No worries.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "breezy and cheerful, totally unbothered"
+    }
+   ]
+  },
+  {
+   "id": "rideshare_smalltalk_indian_01",
+   "personality": "rideshare_indian_1",
+   "section": "Rideshare — Indian",
+   "situations": [
+    "rideshare",
+    "smalltalk",
+    "night"
+   ],
+   "trigger": "The player gets into a rideshare car driven by this driver: pickup on boarding, small talk on the way, the storm one when a storm is about.",
+   "mode": "player",
+   "roles": [
+    "Driver"
+   ],
+   "role_voices": {
+    "Driver": "v26_rideshare_in"
+   },
+   "emotion": "cheerful",
+   "tts_emotion": "warm",
+   "intensity": 0.6,
+   "lines": [
+    {
+     "role": "Driver",
+     "text": "Busy night tonight.",
+     "emotion": "excited",
+     "intensity": 0.85,
+     "delivery": "chatty and animated, drumming the steering wheel"
+    },
+    {
+     "role": "Driver",
+     "text": "Everyone's going into the Valley.",
+     "emotion": "sarcastic",
+     "intensity": 0.85,
+     "delivery": "rolling his eyes, amused"
+    },
+    {
+     "role": "Driver",
+     "text": "Getting them there is easy.",
+     "emotion": "teasing",
+     "intensity": 0.9,
+     "delivery": "knowing, slowing down for effect, smug"
+    },
+    {
+     "role": "Driver",
+     "text": "Getting them home at two in the morning? Different story.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "bursting into laughter, dramatic and weary, comedic"
+    }
+   ]
+  },
+  {
+   "id": "rideshare_storm_indian_01",
+   "personality": "rideshare_indian_1",
+   "section": "Rideshare — Indian",
+   "situations": [
+    "rideshare",
+    "storm"
+   ],
+   "trigger": "The player gets into a rideshare car driven by this driver: pickup on boarding, small talk on the way, the storm one when a storm is about.",
+   "mode": "player",
+   "roles": [
+    "Driver"
+   ],
+   "role_voices": {
+    "Driver": "v26_rideshare_in"
+   },
+   "emotion": "dramatic",
+   "tts_emotion": "excited",
+   "intensity": 0.6,
+   "lines": [
+    {
+     "role": "Driver",
+     "text": "You see that sky?",
+     "emotion": "afraid",
+     "intensity": 0.9,
+     "delivery": "gasping, pointing up through the windscreen, wide-eyed"
+    },
+    {
+     "role": "Driver",
+     "text": "Reckon the storm hits before we get there.",
+     "emotion": "stressed",
+     "intensity": 0.85,
+     "delivery": "nervous, speeding up his words"
+    },
+    {
+     "role": "Driver",
+     "text": "Brisbane does this. Blue sky, then apocalypse.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "deadpan doom, theatrical, then laughing, comedic"
+    },
+    {
+     "role": "Driver",
+     "text": "No worries, windows are already up.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "proud and reassuring, a big satisfied chuckle"
+    }
+   ]
+  },
+  {
+   "id": "rideshare_pickup_colombian_01",
+   "personality": "rideshare_colombian_1",
+   "section": "Rideshare — Colombian",
+   "situations": [
+    "rideshare",
+    "pickup"
+   ],
+   "trigger": "The player rides with this driver: pickup on boarding, then a chat on the way (the Valley one on a Friday/Saturday night).",
+   "mode": "player",
+   "roles": [
+    "Driver"
+   ],
+   "role_voices": {
+    "Driver": "v26_rideshare_co"
+   },
+   "emotion": "giddy",
+   "tts_emotion": "excited",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Driver",
+     "text": "Hey! How are you?",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "huge joyful greeting, like old friends, laughing"
+    },
+    {
+     "role": "Driver",
+     "text": "South Bank, yeah?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "bright and sing-song, upbeat"
+    },
+    {
+     "role": "Driver",
+     "text": "Perfect. Let's go.",
+     "emotion": "excited",
+     "intensity": 0.95,
+     "delivery": "pumped, slapping the dash, let's-go energy"
+    },
+    {
+     "role": "Driver",
+     "text": "You picked a good night. Weather's actually behaving.",
+     "emotion": "happy",
+     "intensity": 0.95,
+     "delivery": "gushing, amazed, laughing"
+    }
+   ]
+  },
+  {
+   "id": "rideshare_coffee_colombian_01",
+   "personality": "rideshare_colombian_1",
+   "section": "Rideshare — Colombian",
+   "situations": [
+    "rideshare",
+    "smalltalk"
+   ],
+   "trigger": "The player rides with this driver: pickup on boarding, then a chat on the way (the Valley one on a Friday/Saturday night).",
+   "mode": "player",
+   "roles": [
+    "Driver"
+   ],
+   "role_voices": {
+    "Driver": "v26_rideshare_co"
+   },
+   "emotion": "passionate",
+   "tts_emotion": "excited",
+   "intensity": 0.9,
+   "lines": [
+    {
+     "role": "Driver",
+     "text": "Australian coffee is good, I admit it.",
+     "emotion": "sarcastic",
+     "intensity": 0.9,
+     "delivery": "a reluctant, painful confession, groaning"
+    },
+    {
+     "role": "Driver",
+     "text": "Do not tell my family I said that.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "hushed panicked whisper, mock-terrified"
+    },
+    {
+     "role": "Driver",
+     "text": "Colombian coffee is still better. Obviously.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "fiercely proud and passionate, almost shouting"
+    },
+    {
+     "role": "Driver",
+     "text": "Mate, I need to be allowed back home.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "cracking up laughing, pleading, comedic"
+    }
+   ]
+  },
+  {
+   "id": "rideshare_valley_colombian_01",
+   "personality": "rideshare_colombian_1",
+   "section": "Rideshare — Colombian",
+   "situations": [
+    "rideshare",
+    "valley",
+    "night"
+   ],
+   "trigger": "The player rides with this driver: pickup on boarding, then a chat on the way (the Valley one on a Friday/Saturday night).",
+   "mode": "player",
+   "roles": [
+    "Driver"
+   ],
+   "role_voices": {
+    "Driver": "v26_rideshare_co"
+   },
+   "emotion": "giddy",
+   "tts_emotion": "excited",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Driver",
+     "text": "The Valley on Saturday?",
+     "emotion": "curious",
+     "intensity": 0.95,
+     "delivery": "a scandalised gasp, then laughing"
+    },
+    {
+     "role": "Driver",
+     "text": "You are brave.",
+     "emotion": "teasing",
+     "intensity": 0.9,
+     "delivery": "slow and impressed, teasing"
+    },
+    {
+     "role": "Driver",
+     "text": "One drink becomes four somehow.",
+     "emotion": "sarcastic",
+     "intensity": 0.95,
+     "delivery": "knowing, mock-wise, chuckling"
+    },
+    {
+     "role": "Driver",
+     "text": "Message your mates before your phone dies. Trust me.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "earnest big-brother advice, then a laugh"
+    }
+   ]
+  },
+  {
+   "id": "rideshare_pickup_filipino_01",
+   "personality": "rideshare_filipino_1",
+   "section": "Rideshare — Filipino",
+   "situations": [
+    "rideshare",
+    "pickup"
+   ],
+   "trigger": "The player rides with this driver: pickup on boarding, the fuel-bill chat on the way.",
+   "mode": "player",
+   "roles": [
+    "Driver"
+   ],
+   "role_voices": {
+    "Driver": "v26_rideshare_ph"
+   },
+   "emotion": "dry",
+   "tts_emotion": "deadpan",
+   "intensity": 0.6,
+   "lines": [
+    {
+     "role": "Driver",
+     "text": "Evening, mate. You're my pickup?",
+     "emotion": "polite",
+     "intensity": 0.85,
+     "delivery": "bright and brisk, peering out the window"
+    },
+    {
+     "role": "Driver",
+     "text": "Seatbelt on? Beautiful.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "sweet and motherly, approving"
+    },
+    {
+     "role": "Driver",
+     "text": "City or South Bank?",
+     "emotion": "neutral",
+     "intensity": 0.85,
+     "delivery": "efficient and quick, all business"
+    },
+    {
+     "role": "Driver",
+     "text": "No worries, we'll get you there.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "breezy and confident, cheerful"
+    }
+   ]
+  },
+  {
+   "id": "rideshare_fuel_filipino_01",
+   "personality": "rideshare_filipino_1",
+   "section": "Rideshare — Filipino",
+   "situations": [
+    "rideshare",
+    "smalltalk"
+   ],
+   "trigger": "The player rides with this driver: pickup on boarding, the fuel-bill chat on the way.",
+   "mode": "player",
+   "roles": [
+    "Driver"
+   ],
+   "role_voices": {
+    "Driver": "v26_rideshare_ph"
+   },
+   "emotion": "exasperated",
+   "tts_emotion": "annoyed",
+   "intensity": 0.6,
+   "lines": [
+    {
+     "role": "Driver",
+     "text": "Everyone wants the air-con on full.",
+     "emotion": "sarcastic",
+     "intensity": 0.95,
+     "delivery": "a long-suffering sigh, dry, an eye-roll in her voice"
+    },
+    {
+     "role": "Driver",
+     "text": "Then I look at the fuel bill.",
+     "emotion": "deadpan",
+     "intensity": 0.95,
+     "delivery": "flat and grim, a pained pause"
+    },
+    {
+     "role": "Driver",
+     "text": "Mate, the car is colder than my house.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "bursting into laughter, scandalised"
+    },
+    {
+     "role": "Driver",
+     "text": "Still too warm back there?",
+     "emotion": "polite",
+     "intensity": 0.9,
+     "delivery": "sweetly sarcastic, checking the mirror"
+    }
+   ]
+  },
+  {
+   "id": "tourist_chinese_citycat_01",
+   "personality": "tourist_chinese_1",
+   "section": "Tourist sequences",
+   "situations": [
+    "tourist",
+    "ferry",
+    "river"
+   ],
+   "trigger": "A tourist asks the player the way near the river / a CityCat terminal.",
+   "mode": "player",
+   "roles": [
+    "Tourist"
+   ],
+   "role_voices": {
+    "Tourist": "v26_tourist_cn_f"
+   },
+   "emotion": "amazed",
+   "tts_emotion": "excited",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Tourist",
+     "text": "Excuse me, is this the way to South Bank?",
+     "emotion": "polite",
+     "intensity": 0.85,
+     "delivery": "careful and polite, a little lost, hopeful"
+    },
+    {
+     "role": "Tourist",
+     "text": "Can we take the ferry from here?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "eager, leaning in"
+    },
+    {
+     "role": "Tourist",
+     "text": "Fifty cents? Really?",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "an astonished shriek of delight, can't believe it"
+    },
+    {
+     "role": "Tourist",
+     "text": "Wait, wait, photo first.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "frantic, flapping, scrambling for the phone"
+    },
+    {
+     "role": "Tourist",
+     "text": "Okay. Now we find the CityCat.",
+     "emotion": "happy",
+     "intensity": 0.9,
+     "delivery": "triumphant and determined, marching off"
+    }
+   ],
+   "removed": true
+  },
+  {
+   "id": "tourist_chinese_storybridge_01",
+   "personality": "tourist_chinese_1",
+   "section": "Tourist sequences",
+   "situations": [
+    "tourist",
+    "landmark",
+    "river"
+   ],
+   "trigger": "A tourist pair near a landmark / the river / an ibis / in the heat, overheard; or the player T-talks to one of them.",
+   "mode": "either",
+   "roles": [
+    "Tourist",
+    "Partner"
+   ],
+   "role_voices": {
+    "Tourist": "v26_tourist_cn_f",
+    "Partner": "v26_tourist_cn_m"
+   },
+   "emotion": "bossy",
+   "tts_emotion": "annoyed",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Tourist",
+     "text": "Is that the Story Bridge?",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "thrilled gasp, pointing, bouncing"
+    },
+    {
+     "role": "Tourist",
+     "text": "No, stand there. I need the whole bridge behind you.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "bossy photo director, commanding, waving him over"
+    },
+    {
+     "role": "Tourist",
+     "text": "Move left. Other left.",
+     "emotion": "annoyed",
+     "intensity": 1,
+     "delivery": "patience snapping, exasperated, raising her voice"
+    },
+    {
+     "role": "Tourist",
+     "text": "Perfect. One more.",
+     "emotion": "happy",
+     "intensity": 0.95,
+     "delivery": "satisfied, then sneaky and greedy for one more"
+    },
+    {
+     "role": "Partner",
+     "text": "I said one more five photos ago.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "long-suffering husband, flat and weary, a comedic sigh"
+    }
+   ],
+   "removed": true
+  },
+  {
+   "id": "tourist_japanese_ibis_01",
+   "personality": "tourist_japanese_1",
+   "section": "Tourist sequences",
+   "situations": [
+    "tourist",
+    "ibis"
+   ],
+   "trigger": "A tourist pair near a landmark / the river / an ibis / in the heat, overheard; or the player T-talks to one of them.",
+   "mode": "either",
+   "roles": [
+    "Tourist"
+   ],
+   "role_voices": {
+    "Tourist": "v26_tourist_jp"
+   },
+   "emotion": "bewildered",
+   "tts_emotion": "curious",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Tourist",
+     "text": "Oh! Look at the ibis.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "squealing with delight, enchanted"
+    },
+    {
+     "role": "Tourist",
+     "text": "Why does everyone call it a bin chicken?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "genuinely puzzled, tilting her head"
+    },
+    {
+     "role": "Tourist",
+     "text": "It is eating from the bin.",
+     "emotion": "neutral",
+     "intensity": 0.9,
+     "delivery": "slow horrified realisation, trailing off"
+    },
+    {
+     "role": "Tourist",
+     "text": "...Okay. I understand now.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "flat, quietly disillusioned, comedic"
+    }
+   ]
+  },
+  {
+   "id": "tourist_japanese_heat_01",
+   "personality": "tourist_japanese_1",
+   "section": "Tourist sequences",
+   "situations": [
+    "tourist",
+    "heat",
+    "day"
+   ],
+   "trigger": "A tourist pair near a landmark / the river / an ibis / in the heat, overheard; or the player T-talks to one of them.",
+   "mode": "either",
+   "roles": [
+    "Tourist"
+   ],
+   "role_voices": {
+    "Tourist": "v26_tourist_jp"
+   },
+   "emotion": "wilting",
+   "tts_emotion": "tired",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Tourist",
+     "text": "It's much hotter than I expected.",
+     "emotion": "tired",
+     "intensity": 1,
+     "delivery": "wilting, gasping, fanning herself, melting"
+    },
+    {
+     "role": "Tourist",
+     "text": "Is it always like this?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "polite but desperate, a little whiny"
+    },
+    {
+     "role": "Tourist",
+     "text": "Maybe CityCat first. Walking later.",
+     "emotion": "stressed",
+     "intensity": 0.9,
+     "delivery": "flustered, re-planning in a hurry"
+    },
+    {
+     "role": "Tourist",
+     "text": "Yes. Air-conditioning is the plan.",
+     "emotion": "happy",
+     "intensity": 1,
+     "delivery": "relieved and triumphant, decided"
+    }
+   ]
+  },
+  {
+   "id": "tourist_korean_food_01",
+   "personality": "tourist_korean_1",
+   "section": "Tourist sequences",
+   "situations": [
+    "tourist",
+    "food"
+   ],
+   "trigger": "A backpacker asks the player where the good food is.",
+   "mode": "player",
+   "roles": [
+    "Tourist"
+   ],
+   "role_voices": {
+    "Tourist": "v26_tourist_kr"
+   },
+   "emotion": "giddy",
+   "tts_emotion": "excited",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Tourist",
+     "text": "Mate, where's the good food around here?",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "eager and bouncy, starving, big smile"
+    },
+    {
+     "role": "Tourist",
+     "text": "Sunnybank? How far is that?",
+     "emotion": "curious",
+     "intensity": 0.95,
+     "delivery": "excited, already googling it"
+    },
+    {
+     "role": "Tourist",
+     "text": "Okay, save it.",
+     "emotion": "excited",
+     "intensity": 0.9,
+     "delivery": "typing fast, muttering happily"
+    },
+    {
+     "role": "Tourist",
+     "text": "Valley tonight, Sunnybank tomorrow.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "giddy, planning out loud, squealing"
+    },
+    {
+     "role": "Tourist",
+     "text": "Wait, I need a photo first.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "frantic, holding everything up for a photo, laughing"
+    }
+   ]
+  },
+  {
+   "id": "local_vietnamese_food_01",
+   "personality": "local_vietnamese_aus_1",
+   "section": "Multicultural Brisbane locals",
+   "situations": [
+    "local",
+    "food"
+   ],
+   "trigger": "The player T-talks to this local (or two of them chat as the player passes).",
+   "mode": "player",
+   "roles": [
+    "Local"
+   ],
+   "role_voices": {
+    "Local": "v26_local_vn"
+   },
+   "emotion": "smug",
+   "tts_emotion": "teasing",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Local",
+     "text": "Mate, if you want proper Vietnamese food, go out Inala way.",
+     "emotion": "sarcastic",
+     "intensity": 0.9,
+     "delivery": "confident and bossy, big know-it-all local energy"
+    },
+    {
+     "role": "Local",
+     "text": "Nah, not that place.",
+     "emotion": "annoyed",
+     "intensity": 1,
+     "delivery": "horrified, absolutely not, scrunching her face"
+    },
+    {
+     "role": "Local",
+     "text": "Trust me.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "smug total certainty, a cheeky grin"
+    },
+    {
+     "role": "Local",
+     "text": "Grab us a bánh mì while you're there.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "cheeky and sly, sneaking in a request"
+    },
+    {
+     "role": "Local",
+     "text": "And don't touch my iced coffee.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "a mock threat, dead serious then laughing, comedic"
+    }
+   ]
+  },
+  {
+   "id": "local_chinese_sunnybank_01",
+   "personality": "local_chinese_aus_1",
+   "section": "Multicultural Brisbane locals",
+   "situations": [
+    "local",
+    "food"
+   ],
+   "trigger": "The player T-talks to this local (or two of them chat as the player passes).",
+   "mode": "player",
+   "roles": [
+    "Local"
+   ],
+   "role_voices": {
+    "Local": "v26_local_cn"
+   },
+   "emotion": "smug",
+   "tts_emotion": "teasing",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Local",
+     "text": "You want good food? Sunnybank.",
+     "emotion": "deadpan",
+     "intensity": 0.9,
+     "delivery": "dry, one-word-answer energy, smug"
+    },
+    {
+     "role": "Local",
+     "text": "No, I'm not giving you my exact spot.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "bone-dry flat refusal, guarding a secret"
+    },
+    {
+     "role": "Local",
+     "text": "Last time I did, there was a line out the door.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "a bitter grumble, still salty about it"
+    },
+    {
+     "role": "Local",
+     "text": "Fine. I'll text it to you.",
+     "emotion": "deadpan",
+     "intensity": 0.95,
+     "delivery": "a big defeated sigh, grudging, comedic"
+    }
+   ]
+  },
+  {
+   "id": "local_indian_weekend_01",
+   "personality": "local_indian_aus_1",
+   "section": "Multicultural Brisbane locals",
+   "situations": [
+    "local",
+    "weekend"
+   ],
+   "trigger": "The player T-talks to this local (or two of them chat as the player passes).",
+   "mode": "either",
+   "roles": [
+    "Local",
+    "Friend"
+   ],
+   "role_voices": {
+    "Local": "v26_local_in",
+    "Friend": "aus_f_young"
+   },
+   "emotion": "deadpan",
+   "tts_emotion": "deadpan",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Local",
+     "text": "What're we doing this arvo?",
+     "emotion": "curious",
+     "intensity": 0.85,
+     "delivery": "breezy and lazy, stretching"
+    },
+    {
+     "role": "Friend",
+     "text": "Anything except the Valley.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "firm and emphatic, a dramatic vow"
+    },
+    {
+     "role": "Local",
+     "text": "You said that last weekend.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "calling her out, cackling"
+    },
+    {
+     "role": "Friend",
+     "text": "Yeah, and where did we end up?",
+     "emotion": "sarcastic",
+     "intensity": 0.95,
+     "delivery": "dry and pointed, eyebrow raised"
+    },
+    {
+     "role": "Local",
+     "text": "...The Valley.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "a defeated whisper, resigned, comedic"
+    }
+   ]
+  },
+  {
+   "id": "student_colombian_valley_01",
+   "personality": "student_colombian_1",
+   "section": "International student sequences",
+   "situations": [
+    "student",
+    "valley",
+    "night"
+   ],
+   "trigger": "Students in pairs around the city (South Bank, the CBD, near the uni / library, the Valley at night), overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Student",
+    "Friend"
+   ],
+   "role_voices": {
+    "Student": "v26_student_co",
+    "Friend": "aus_f_young"
+   },
+   "emotion": "giddy",
+   "tts_emotion": "excited",
+   "intensity": 0.85,
+   "lines": [
+    {
+     "role": "Student",
+     "text": "Mate, I have class in eight hours.",
+     "emotion": "stressed",
+     "intensity": 0.85,
+     "delivery": "mock-serious, pretending to be responsible"
+    },
+    {
+     "role": "Student",
+     "text": "So obviously we're going to the Valley.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "bursting with glee, totally irresponsible, laughing"
+    },
+    {
+     "role": "Student",
+     "text": "I said one drink.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "innocent, a guilty giggle"
+    },
+    {
+     "role": "Friend",
+     "text": "That was four drinks ago.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "flat, unimpressed, bone-dry"
+    },
+    {
+     "role": "Student",
+     "text": "Fifty-cent bus home. Australia, I love you.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "joyful, singing it out, arms in the air"
+    }
+   ]
+  },
+  {
+   "id": "student_indian_deadline_01",
+   "personality": "student_indian_1",
+   "section": "International student sequences",
+   "situations": [
+    "student",
+    "study"
+   ],
+   "trigger": "Students in pairs around the city (South Bank, the CBD, near the uni / library, the Valley at night), overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Student",
+    "Friend"
+   ],
+   "role_voices": {
+    "Student": "v26_student_in",
+    "Friend": "aus_f_young"
+   },
+   "emotion": "panicked",
+   "tts_emotion": "afraid",
+   "intensity": 0.75,
+   "lines": [
+    {
+     "role": "Student",
+     "text": "I've got an assignment due at midnight.",
+     "emotion": "stressed",
+     "intensity": 1,
+     "delivery": "panicking, voice climbing, frantic"
+    },
+    {
+     "role": "Friend",
+     "text": "Mate, don't remind me.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "groaning, covering his ears, dramatic"
+    },
+    {
+     "role": "Student",
+     "text": "Coffee first.",
+     "emotion": "protective",
+     "intensity": 0.9,
+     "delivery": "suddenly decisive, heroic and firm"
+    },
+    {
+     "role": "Friend",
+     "text": "Then we pretend we're productive.",
+     "emotion": "sarcastic",
+     "intensity": 0.95,
+     "delivery": "dry and bitter, comedic"
+    },
+    {
+     "role": "Student",
+     "text": "I came here for a master's degree, not sleep.",
+     "emotion": "stressed",
+     "intensity": 1,
+     "delivery": "exasperated and frantic, near hysterical, comedic"
+    }
+   ]
+  },
+  {
+   "id": "student_chinese_dinner_01",
+   "personality": "student_chinese_1",
+   "section": "International student sequences",
+   "situations": [
+    "student",
+    "food"
+   ],
+   "trigger": "Students in pairs around the city (South Bank, the CBD, near the uni / library, the Valley at night), overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Student",
+    "Friend"
+   ],
+   "role_voices": {
+    "Student": "v26_student_cn",
+    "Friend": "aus_f_young_2"
+   },
+   "emotion": "cheeky",
+   "tts_emotion": "teasing",
+   "intensity": 0.75,
+   "lines": [
+    {
+     "role": "Student",
+     "text": "Have you eaten yet?",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "caring and sweet, motherly"
+    },
+    {
+     "role": "Student",
+     "text": "Let's go Sunnybank.",
+     "emotion": "excited",
+     "intensity": 0.95,
+     "delivery": "lighting up, eager"
+    },
+    {
+     "role": "Student",
+     "text": "No, not the food court. I know somewhere better.",
+     "emotion": "protective",
+     "intensity": 0.95,
+     "delivery": "insistent, scandalised, firm"
+    },
+    {
+     "role": "Student",
+     "text": "Mate, trust me.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "confident, a secretive smile"
+    },
+    {
+     "role": "Student",
+     "text": "We can study after dinner.",
+     "emotion": "teasing",
+     "intensity": 0.9,
+     "delivery": "unconvincing, far too innocent"
+    },
+    {
+     "role": "Friend",
+     "text": "Okay. We are definitely not studying after dinner.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "flat and certain, bone-dry, comedic"
+    }
+   ],
+   "removed": true
+  },
+  {
+   "id": "student_nepali_shift_01",
+   "personality": "student_nepali_1",
+   "section": "International student sequences",
+   "situations": [
+    "student",
+    "night"
+   ],
+   "trigger": "Students in pairs around the city (South Bank, the CBD, near the uni / library, the Valley at night), overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Student"
+   ],
+   "role_voices": {
+    "Student": "v26_student_np"
+   },
+   "emotion": "deadpan",
+   "tts_emotion": "deadpan",
+   "intensity": 0.75,
+   "lines": [
+    {
+     "role": "Student",
+     "text": "I finished my shift at eleven.",
+     "emotion": "tired",
+     "intensity": 0.9,
+     "delivery": "relaxed, yawning, sleepy"
+    },
+    {
+     "role": "Student",
+     "text": "Class is at eight.",
+     "emotion": "deadpan",
+     "intensity": 0.95,
+     "delivery": "flat and matter-of-fact, unbothered"
+    },
+    {
+     "role": "Student",
+     "text": "So naturally we're getting food now.",
+     "emotion": "happy",
+     "intensity": 0.9,
+     "delivery": "dry delight, an understated chuckle"
+    },
+    {
+     "role": "Student",
+     "text": "Mate, sleep is tomorrow's problem.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "philosophical, bone-dry, slow"
+    }
+   ]
+  },
+  {
+   "id": "student_brazilian_weekend_01",
+   "personality": "student_brazilian_1",
+   "section": "International student sequences",
+   "situations": [
+    "student",
+    "weekend"
+   ],
+   "trigger": "Students in pairs around the city (South Bank, the CBD, near the uni / library, the Valley at night), overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Student",
+    "Friend"
+   ],
+   "role_voices": {
+    "Student": "v26_student_br",
+    "Friend": "aus_m_young_3"
+   },
+   "emotion": "excited",
+   "tts_emotion": "excited",
+   "intensity": 0.75,
+   "lines": [
+    {
+     "role": "Student",
+     "text": "Goldie this weekend?",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "pumped, almost shouting, beaming"
+    },
+    {
+     "role": "Friend",
+     "text": "If someone else drives, I'm keen.",
+     "emotion": "neutral",
+     "intensity": 0.85,
+     "delivery": "lazy, half-interested"
+    },
+    {
+     "role": "Friend",
+     "text": "Last time you said 'quick trip' and we got home at midnight.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "accusing and dry, comedic"
+    },
+    {
+     "role": "Student",
+     "text": "Yeah. Good trip though.",
+     "emotion": "happy",
+     "intensity": 1,
+     "delivery": "unrepentant, laughing, totally proud"
+    }
+   ]
+  },
+  {
+   "id": "intl_colombian_tips_01",
+   "personality": "intl_colombian_1",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "situations": [
+    "student",
+    "newcomer",
+    "delivery"
+   ],
+   "trigger": "A newcomer pair (a man and a woman: uni students, working-holiday Uber Eats / DiDi riders, tourists) near the Mall, KGS, South Bank, the Cultural Centre, the State Library or QUT, overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Man",
+    "Woman"
+   ],
+   "role_voices": {
+    "Man": "v26_intl_co_m",
+    "Woman": "v26_intl_co_f"
+   },
+   "emotion": "dramatic",
+   "tts_emotion": "excited",
+   "intensity": 0.85,
+   "lines": [
+    {
+     "role": "Man",
+     "text": "Parce, guess how much tip I got today.",
+     "emotion": "excited",
+     "intensity": 0.95,
+     "delivery": "bursting with drama, building it up"
+    },
+    {
+     "role": "Woman",
+     "text": "Ay no, don't tell me. Zero?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "wincing, already laughing"
+    },
+    {
+     "role": "Man",
+     "text": "Two dollars and a 'cheers, mate'.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "flat, a dramatic pause, comedic"
+    },
+    {
+     "role": "Woman",
+     "text": "Qué chimba, you're rich, hermano!",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "cackling, slapping his arm"
+    },
+    {
+     "role": "Man",
+     "text": "I'm sending it to my mamá. She'll be so proud.",
+     "emotion": "happy",
+     "intensity": 1,
+     "delivery": "mock-proud, hand on heart, laughing"
+    }
+   ]
+  },
+  {
+   "id": "intl_colombian_rain_01",
+   "personality": "intl_colombian_1",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "situations": [
+    "student",
+    "newcomer",
+    "rain",
+    "storm"
+   ],
+   "trigger": "A newcomer pair (a man and a woman: uni students, working-holiday Uber Eats / DiDi riders, tourists) near the Mall, KGS, South Bank, the Cultural Centre, the State Library or QUT, overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Woman",
+    "Man"
+   ],
+   "role_voices": {
+    "Woman": "v26_intl_co_f",
+    "Man": "v26_intl_co_m"
+   },
+   "emotion": "giddy",
+   "tts_emotion": "excited",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Woman",
+     "text": "Ay no, it's raining again. Sideways!",
+     "emotion": "stressed",
+     "intensity": 1,
+     "delivery": "shrieking, holding her bag over her head"
+    },
+    {
+     "role": "Man",
+     "text": "In Medellín it's spring all year, parcera.",
+     "emotion": "teasing",
+     "intensity": 0.9,
+     "delivery": "dreamy and smug, rubbing it in"
+    },
+    {
+     "role": "Woman",
+     "text": "Then why are we here?",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "outraged, laughing"
+    },
+    {
+     "role": "Man",
+     "text": "Fifty-cent ferry, hermana. And the beaches.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "grinning, totally sold on Brisbane"
+    }
+   ]
+  },
+  {
+   "id": "intl_arab_heat_01",
+   "personality": "intl_arab_1",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "situations": [
+    "student",
+    "newcomer",
+    "heat",
+    "delivery"
+   ],
+   "trigger": "A newcomer pair (a man and a woman: uni students, working-holiday Uber Eats / DiDi riders, tourists) near the Mall, KGS, South Bank, the Cultural Centre, the State Library or QUT, overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Man",
+    "Woman"
+   ],
+   "role_voices": {
+    "Man": "v26_intl_ar_m",
+    "Woman": "v26_intl_ar_f"
+   },
+   "emotion": "exasperated",
+   "tts_emotion": "annoyed",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Man",
+     "text": "Wallah, it's hotter here than Cairo.",
+     "emotion": "stressed",
+     "intensity": 0.95,
+     "delivery": "fanning himself, outraged at the weather"
+    },
+    {
+     "role": "Woman",
+     "text": "Habibi, Cairo is hotter. You just forgot.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "smug, rolling her eyes"
+    },
+    {
+     "role": "Man",
+     "text": "Then why is my shirt wet?",
+     "emotion": "annoyed",
+     "intensity": 1,
+     "delivery": "indignant, holding his shirt out, comedic"
+    },
+    {
+     "role": "Woman",
+     "text": "Because you ride with a hot pizza on your back.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "bone-dry, unimpressed"
+    },
+    {
+     "role": "Man",
+     "text": "Khalas. Next shift I'm taking the ice-cream orders.",
+     "emotion": "happy",
+     "intensity": 0.95,
+     "delivery": "triumphant, a big laugh"
+    }
+   ]
+  },
+  {
+   "id": "intl_arab_bus_01",
+   "personality": "intl_arab_1",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "situations": [
+    "student",
+    "newcomer",
+    "bus"
+   ],
+   "trigger": "A newcomer pair (a man and a woman: uni students, working-holiday Uber Eats / DiDi riders, tourists) near the Mall, KGS, South Bank, the Cultural Centre, the State Library or QUT, overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Woman",
+    "Man"
+   ],
+   "role_voices": {
+    "Woman": "v26_intl_ar_f",
+    "Man": "v26_intl_ar_m"
+   },
+   "emotion": "cheeky",
+   "tts_emotion": "teasing",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Woman",
+     "text": "Yalla, we're late for the bus.",
+     "emotion": "stressed",
+     "intensity": 0.95,
+     "delivery": "brisk, tugging his sleeve"
+    },
+    {
+     "role": "Man",
+     "text": "It's fifty cents. We'll catch the next one.",
+     "emotion": "warm",
+     "intensity": 0.85,
+     "delivery": "relaxed, unbothered, smiling"
+    },
+    {
+     "role": "Woman",
+     "text": "You said that about the last one.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "dry, pointed, eyebrow up"
+    },
+    {
+     "role": "Man",
+     "text": "Inshallah, this one waits for us.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "cheeky, hands up, laughing"
+    }
+   ]
+  },
+  {
+   "id": "intl_korean_shift_01",
+   "personality": "intl_korean_1",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "situations": [
+    "student",
+    "newcomer",
+    "delivery"
+   ],
+   "trigger": "A newcomer pair (a man and a woman: uni students, working-holiday Uber Eats / DiDi riders, tourists) near the Mall, KGS, South Bank, the Cultural Centre, the State Library or QUT, overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Man",
+    "Woman"
+   ],
+   "role_voices": {
+    "Man": "v26_intl_kr_m",
+    "Woman": "v26_intl_kr_f"
+   },
+   "emotion": "dramatic",
+   "tts_emotion": "excited",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Man",
+     "text": "Aigoo, eleven deliveries and my legs are finished.",
+     "emotion": "tired",
+     "intensity": 0.95,
+     "delivery": "groaning, rubbing his legs, dramatic"
+    },
+    {
+     "role": "Woman",
+     "text": "Only eleven? I did fifteen. Hwaiting!",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "smug, a fist pump, cackling"
+    },
+    {
+     "role": "Man",
+     "text": "You have a battery. I have my legs.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "indignant, pointing at her e-bike"
+    },
+    {
+     "role": "Woman",
+     "text": "Then Korean barbecue tonight. Protein for the legs.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "decisive, cheering him up"
+    },
+    {
+     "role": "Man",
+     "text": "Daebak. You are a genius.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "instantly revived, delighted"
+    }
+   ]
+  },
+  {
+   "id": "intl_korean_ibis_01",
+   "personality": "intl_korean_1",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "situations": [
+    "student",
+    "newcomer",
+    "ibis"
+   ],
+   "trigger": "A newcomer pair (a man and a woman: uni students, working-holiday Uber Eats / DiDi riders, tourists) near the Mall, KGS, South Bank, the Cultural Centre, the State Library or QUT, overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Woman",
+    "Man"
+   ],
+   "role_voices": {
+    "Woman": "v26_intl_kr_f",
+    "Man": "v26_intl_kr_m"
+   },
+   "emotion": "amused",
+   "tts_emotion": "teasing",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Woman",
+     "text": "Omo, that bird just stole his chips.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "a shocked gasp, then laughing"
+    },
+    {
+     "role": "Man",
+     "text": "In Busan the seagulls do this too.",
+     "emotion": "deadpan",
+     "intensity": 0.9,
+     "delivery": "flat, unimpressed, a local expert"
+    },
+    {
+     "role": "Woman",
+     "text": "Jinjja? I thought Busan seagulls had manners.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "mock-surprised, teasing"
+    },
+    {
+     "role": "Man",
+     "text": "No bird has manners. Only grandmothers.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "bone-dry wisdom, comedic"
+    }
+   ]
+  },
+  {
+   "id": "intl_vietnamese_pho_01",
+   "personality": "intl_vietnamese_1",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "situations": [
+    "student",
+    "newcomer",
+    "food"
+   ],
+   "trigger": "A newcomer pair (a man and a woman: uni students, working-holiday Uber Eats / DiDi riders, tourists) near the Mall, KGS, South Bank, the Cultural Centre, the State Library or QUT, overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Woman",
+    "Man"
+   ],
+   "role_voices": {
+    "Woman": "v26_intl_vn_f",
+    "Man": "v26_intl_vn_m"
+   },
+   "emotion": "bossy",
+   "tts_emotion": "annoyed",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Woman",
+     "text": "Anh, have you eaten yet?",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "caring, already suspicious"
+    },
+    {
+     "role": "Man",
+     "text": "Only a sausage roll from the servo.",
+     "emotion": "deadpan",
+     "intensity": 0.9,
+     "delivery": "sheepish, flat"
+    },
+    {
+     "role": "Woman",
+     "text": "Troi oi. That's not food. We go to Inala, real pho.",
+     "emotion": "annoyed",
+     "intensity": 1,
+     "delivery": "scandalised, bossy, comedic"
+    },
+    {
+     "role": "Man",
+     "text": "Inala is forty minutes on the bus.",
+     "emotion": "tired",
+     "intensity": 0.9,
+     "delivery": "a weak protest, sighing"
+    },
+    {
+     "role": "Woman",
+     "text": "Fifty cents and real pho. Worth it.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "triumphant, unbeatable logic"
+    },
+    {
+     "role": "Man",
+     "text": "Duoc roi, duoc roi. You win.",
+     "emotion": "happy",
+     "intensity": 0.9,
+     "delivery": "giving in, laughing"
+    }
+   ]
+  },
+  {
+   "id": "intl_vietnamese_rain_01",
+   "personality": "intl_vietnamese_1",
+   "section": "Newcomers — Colombian, Egyptian, Korean and Vietnamese",
+   "situations": [
+    "student",
+    "newcomer",
+    "rain",
+    "storm"
+   ],
+   "trigger": "A newcomer pair (a man and a woman: uni students, working-holiday Uber Eats / DiDi riders, tourists) near the Mall, KGS, South Bank, the Cultural Centre, the State Library or QUT, overheard; or the player T-talks to one.",
+   "mode": "either",
+   "roles": [
+    "Man",
+    "Woman"
+   ],
+   "role_voices": {
+    "Man": "v26_intl_vn_m",
+    "Woman": "v26_intl_vn_f"
+   },
+   "emotion": "deadpan",
+   "tts_emotion": "deadpan",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Man",
+     "text": "Oi troi, look at that sky.",
+     "emotion": "afraid",
+     "intensity": 0.9,
+     "delivery": "wide-eyed, pointing up"
+    },
+    {
+     "role": "Woman",
+     "text": "Saigon storms are worse. Don't be dramatic.",
+     "emotion": "deadpan",
+     "intensity": 0.95,
+     "delivery": "flat, unimpressed"
+    },
+    {
+     "role": "Man",
+     "text": "In Saigon I had a raincoat. Here I have a pizza.",
+     "emotion": "stressed",
+     "intensity": 1,
+     "delivery": "despairing, holding up the bag, comedic"
+    },
+    {
+     "role": "Woman",
+     "text": "Then ride faster. The pizza won't wait.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "bossy, shooing him off, laughing"
+    }
+   ]
+  },
+  {
+   "id": "tradie_smoko_01",
+   "personality": "tradie_smoko_1",
+   "section": "Tradie smoko — NPC to NPC",
+   "situations": [
+    "smoko"
+   ],
+   "trigger": "Two tradies standing about near a work site or the construction fence at smoko (9-10:30 am, 12-1 pm); the storm one when a storm is coming.",
+   "mode": "npc",
+   "roles": [
+    "Tradie A",
+    "Tradie B"
+   ],
+   "role_voices": {
+    "Tradie A": "v26_tradie_a",
+    "Tradie B": "v26_tradie_b"
+   },
+   "emotion": "devastated",
+   "tts_emotion": "sad",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Tradie A",
+     "text": "You get the pies?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "hopeful, practically drooling, eager"
+    },
+    {
+     "role": "Tradie B",
+     "text": "Servo was cleaned out.",
+     "emotion": "deadpan",
+     "intensity": 0.95,
+     "delivery": "flat, delivering tragic news"
+    },
+    {
+     "role": "Tradie A",
+     "text": "You're joking.",
+     "emotion": "annoyed",
+     "intensity": 1,
+     "delivery": "devastated outrage, voice cracking"
+    },
+    {
+     "role": "Tradie B",
+     "text": "Got sausage rolls.",
+     "emotion": "neutral",
+     "intensity": 0.9,
+     "delivery": "a weak consolation, sheepish"
+    },
+    {
+     "role": "Tradie A",
+     "text": "Yeah nah. Smoko's ruined.",
+     "emotion": "sad",
+     "intensity": 1,
+     "delivery": "mock-tragic despair, heartbroken, comedic"
+    }
+   ]
+  },
+  {
+   "id": "tradie_storm_01",
+   "personality": "tradie_smoko_1",
+   "section": "Tradie smoko — NPC to NPC",
+   "situations": [
+    "smoko",
+    "storm"
+   ],
+   "trigger": "Two tradies standing about near a work site or the construction fence at smoko (9-10:30 am, 12-1 pm); the storm one when a storm is coming.",
+   "mode": "npc",
+   "roles": [
+    "Tradie A",
+    "Tradie B"
+   ],
+   "role_voices": {
+    "Tradie A": "v26_tradie_a",
+    "Tradie B": "v26_tradie_b"
+   },
+   "emotion": "exasperated",
+   "tts_emotion": "annoyed",
+   "intensity": 0.75,
+   "lines": [
+    {
+     "role": "Tradie A",
+     "text": "Reckon that storm's coming this way?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "squinting at the sky, wary"
+    },
+    {
+     "role": "Tradie B",
+     "text": "Look at the sky, mate. What d'you reckon?",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "dripping sarcasm, pointing up"
+    },
+    {
+     "role": "Tradie A",
+     "text": "Pack the tools?",
+     "emotion": "stressed",
+     "intensity": 0.85,
+     "delivery": "half-hearted, hoping not"
+    },
+    {
+     "role": "Tradie B",
+     "text": "Five more minutes.",
+     "emotion": "tired",
+     "intensity": 0.95,
+     "delivery": "lazy, not moving an inch"
+    },
+    {
+     "role": "Tradie A",
+     "text": "That's what you said five minutes ago.",
+     "emotion": "annoyed",
+     "intensity": 1,
+     "delivery": "exasperated and dry, comedic"
+    }
+   ]
+  },
+  {
+   "id": "bunnings_snag_01",
+   "personality": "bunnings_volunteer_1",
+   "section": "Bunnings sausage sizzle — NPC to NPC",
+   "situations": [
+    "sizzle"
+   ],
+   "trigger": "At the sausage sizzle (a volunteer at the barbecue) on a weekend day, as the player passes within ~25 m.",
+   "mode": "npc",
+   "roles": [
+    "Volunteer",
+    "Customer"
+   ],
+   "role_voices": {
+    "Volunteer": "v26_sizzle_vol",
+    "Customer": "aus_f_mid"
+   },
+   "emotion": "cheerful",
+   "tts_emotion": "warm",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Volunteer",
+     "text": "Snag with onion?",
+     "emotion": "warm",
+     "intensity": 1,
+     "delivery": "jolly and booming over the sizzling barbecue"
+    },
+    {
+     "role": "Customer",
+     "text": "Yeah, cheers.",
+     "emotion": "happy",
+     "intensity": 0.85,
+     "delivery": "keen and cheerful"
+    },
+    {
+     "role": "Volunteer",
+     "text": "Sauce?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "tongs poised, cheerful"
+    },
+    {
+     "role": "Customer",
+     "text": "Barbecue.",
+     "emotion": "neutral",
+     "intensity": 0.9,
+     "delivery": "firm and certain"
+    },
+    {
+     "role": "Volunteer",
+     "text": "Bold choice. Here ya go.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "mock-shocked, then laughing, jolly"
+    }
+   ]
+  },
+  {
+   "id": "bunnings_one_thing_01",
+   "personality": "bunnings_volunteer_1",
+   "section": "Bunnings sausage sizzle — NPC to NPC",
+   "situations": [
+    "sizzle"
+   ],
+   "trigger": "At the sausage sizzle (a volunteer at the barbecue) on a weekend day, as the player passes within ~25 m.",
+   "mode": "npc",
+   "roles": [
+    "Customer A",
+    "Customer B",
+    "Volunteer"
+   ],
+   "role_voices": {
+    "Customer A": "aus_m_mid",
+    "Customer B": "aus_f_mid_2",
+    "Volunteer": "v26_sizzle_vol"
+   },
+   "emotion": "guilty",
+   "tts_emotion": "polite",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Customer A",
+     "text": "I came in for one screw.",
+     "emotion": "sad",
+     "intensity": 0.9,
+     "delivery": "a sheepish, guilty mumble"
+    },
+    {
+     "role": "Customer B",
+     "text": "What's in the trolley then?",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "accusing, pointed and dry"
+    },
+    {
+     "role": "Customer A",
+     "text": "Don't worry about it.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "defensive, flustered, guilty"
+    },
+    {
+     "role": "Volunteer",
+     "text": "Snag?",
+     "emotion": "warm",
+     "intensity": 1,
+     "delivery": "a jolly rescue, cheerful offer"
+    },
+    {
+     "role": "Customer A",
+     "text": "...Yeah, go on.",
+     "emotion": "happy",
+     "intensity": 0.95,
+     "delivery": "caving instantly, guilty delight"
+    }
+   ]
+  },
+  {
+   "id": "citycat_commute_01",
+   "personality": "ferry_commuter_1",
+   "section": "CityCat / fifty-cent fare — NPC to NPC",
+   "situations": [
+    "ferry"
+   ],
+   "trigger": "A commuter and a tourist at a CityCat terminal or on board while the player is there.",
+   "mode": "npc",
+   "roles": [
+    "Commuter",
+    "Tourist"
+   ],
+   "role_voices": {
+    "Commuter": "v26_commuter",
+    "Tourist": "tourist_uk_m"
+   },
+   "emotion": "smug",
+   "tts_emotion": "teasing",
+   "intensity": 0.65,
+   "lines": [
+    {
+     "role": "Commuter",
+     "text": "Fifty cents for this view. Can't complain.",
+     "emotion": "happy",
+     "intensity": 0.9,
+     "delivery": "smug contentment, stretching out"
+    },
+    {
+     "role": "Tourist",
+     "text": "This is public transport?",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "astonished, almost shouting"
+    },
+    {
+     "role": "Commuter",
+     "text": "Yeah. Best bus in Brisbane just happens to float.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "bone-dry and smug, comedic"
+    },
+    {
+     "role": "Tourist",
+     "text": "I think we picked the right city.",
+     "emotion": "happy",
+     "intensity": 1,
+     "delivery": "gleeful, chuffed to bits"
+    }
+   ]
+  },
+  {
+   "id": "citycat_wrong_stop_01",
+   "personality": "ferry_commuter_1",
+   "section": "CityCat / fifty-cent fare — NPC to NPC",
+   "situations": [
+    "ferry"
+   ],
+   "trigger": "A commuter and a tourist at a CityCat terminal or on board while the player is there.",
+   "mode": "npc",
+   "roles": [
+    "Tourist",
+    "Commuter"
+   ],
+   "role_voices": {
+    "Tourist": "tourist_uk_m",
+    "Commuter": "v26_commuter"
+   },
+   "emotion": "patient",
+   "tts_emotion": "polite",
+   "intensity": 0.65,
+   "lines": [
+    {
+     "role": "Tourist",
+     "text": "Is this South Bank?",
+     "emotion": "stressed",
+     "intensity": 0.9,
+     "delivery": "anxious, fretting, clutching a map"
+    },
+    {
+     "role": "Commuter",
+     "text": "Nah, next one.",
+     "emotion": "deadpan",
+     "intensity": 0.9,
+     "delivery": "flat, not even looking up"
+    },
+    {
+     "role": "Tourist",
+     "text": "Are you sure?",
+     "emotion": "stressed",
+     "intensity": 0.95,
+     "delivery": "panicky doubt"
+    },
+    {
+     "role": "Commuter",
+     "text": "Mate, I do this every day.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "withering and weary, deadpan"
+    },
+    {
+     "role": "Tourist",
+     "text": "Okay. I trust you.",
+     "emotion": "polite",
+     "intensity": 0.9,
+     "delivery": "meek and sheepish"
+    }
+   ]
+  },
+  {
+   "id": "bus_stop_01",
+   "personality": "ambient_bus",
+   "section": "Bus stop — fifty-cent fare",
+   "situations": [
+    "bus"
+   ],
+   "trigger": "Two people waiting at a bus stop as the player passes or waits there.",
+   "mode": "npc",
+   "roles": [
+    "Student",
+    "Older local"
+   ],
+   "role_voices": {
+    "Student": "aus_m_young_3",
+    "Older local": "aus_f_old"
+   },
+   "emotion": "sarcastic",
+   "tts_emotion": "sarcastic",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Student",
+     "text": "Bus late again?",
+     "emotion": "annoyed",
+     "intensity": 0.9,
+     "delivery": "groaning, checking the time"
+    },
+    {
+     "role": "Older local",
+     "text": "For fifty cents, I'll allow it.",
+     "emotion": "happy",
+     "intensity": 0.9,
+     "delivery": "chirpy, a generous old-timer"
+    },
+    {
+     "role": "Student",
+     "text": "You said that ten minutes ago.",
+     "emotion": "sarcastic",
+     "intensity": 0.95,
+     "delivery": "dry and pointed"
+    },
+    {
+     "role": "Older local",
+     "text": "Yeah, I'm less generous now.",
+     "emotion": "annoyed",
+     "intensity": 1,
+     "delivery": "suddenly grumpy, comedic"
+    }
+   ]
+  },
+  {
+   "id": "bus_stop_go_card_01",
+   "personality": "ambient_bus",
+   "section": "Bus stop — fifty-cent fare",
+   "situations": [
+    "bus"
+   ],
+   "trigger": "Two people waiting at a bus stop as the player passes or waits there.",
+   "mode": "npc",
+   "roles": [
+    "Tourist",
+    "Local"
+   ],
+   "role_voices": {
+    "Tourist": "tourist_us_f",
+    "Local": "aus_f_mid_2"
+   },
+   "emotion": "amused",
+   "tts_emotion": "teasing",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Tourist",
+     "text": "Do I need a go card?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "anxious, fumbling for a card"
+    },
+    {
+     "role": "Local",
+     "text": "You can tap on.",
+     "emotion": "warm",
+     "intensity": 0.85,
+     "delivery": "breezy and helpful"
+    },
+    {
+     "role": "Tourist",
+     "text": "And it's really fifty cents?",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "disbelieving and delighted"
+    },
+    {
+     "role": "Local",
+     "text": "Yep. Welcome to Queensland.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "proud and smug, grinning"
+    }
+   ]
+  },
+  {
+   "id": "storm_before_01",
+   "personality": "ambient_storm",
+   "section": "Brisbane storm chatter — NPC to NPC",
+   "situations": [
+    "storm",
+    "storm_before"
+   ],
+   "trigger": "Storm season (Oct-Mar) afternoons when the sky turns, or the Storm Chaser mission: \"before\" as it builds, \"after\" once it has passed.",
+   "mode": "npc",
+   "roles": [
+    "Office worker",
+    "Local"
+   ],
+   "role_voices": {
+    "Office worker": "aus_f_mid_10",
+    "Local": "aus_f_mid"
+   },
+   "emotion": "nervous",
+   "tts_emotion": "afraid",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Office worker",
+     "text": "Wasn't it sunny five minutes ago?",
+     "emotion": "afraid",
+     "intensity": 0.9,
+     "delivery": "nervous, glancing up at the sky"
+    },
+    {
+     "role": "Local",
+     "text": "Yeah. That's why everyone's packing up.",
+     "emotion": "stressed",
+     "intensity": 0.9,
+     "delivery": "hurried, grabbing her things"
+    },
+    {
+     "role": "Office worker",
+     "text": "Think it'll be bad?",
+     "emotion": "afraid",
+     "intensity": 0.95,
+     "delivery": "worried, voice wobbling"
+    },
+    {
+     "role": "Local",
+     "text": "Reckon we're about to find out.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "ominous, bone-dry"
+    }
+   ]
+  },
+  {
+   "id": "storm_after_01",
+   "personality": "ambient_storm",
+   "section": "Brisbane storm chatter — NPC to NPC",
+   "situations": [
+    "storm",
+    "storm_after"
+   ],
+   "trigger": "Storm season (Oct-Mar) afternoons when the sky turns, or the Storm Chaser mission: \"before\" as it builds, \"after\" once it has passed.",
+   "mode": "npc",
+   "roles": [
+    "Young local",
+    "Friend"
+   ],
+   "role_voices": {
+    "Young local": "aus_f_young_2",
+    "Friend": "aus_m_young_3"
+   },
+   "emotion": "giddy",
+   "tts_emotion": "excited",
+   "intensity": 0.85,
+   "lines": [
+    {
+     "role": "Young local",
+     "text": "That was hectic.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "breathless and giddy, laughing"
+    },
+    {
+     "role": "Friend",
+     "text": "My umbrella lasted six seconds.",
+     "emotion": "sad",
+     "intensity": 0.95,
+     "delivery": "mock-tragic, comedic"
+    },
+    {
+     "role": "Young local",
+     "text": "Six? That's pretty good.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "cackling, impressed"
+    },
+    {
+     "role": "Friend",
+     "text": "It's in the river now.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "flat and defeated"
+    }
+   ]
+  },
+  {
+   "id": "magpie_warning_01",
+   "personality": "ambient_magpie",
+   "section": "Magpie season — NPC to NPC",
+   "situations": [
+    "magpie",
+    "nest"
+   ],
+   "trigger": "Swooping season (Aug-Oct) by day near a nesting magpie: the warning as two people approach its tree; the \"after\" when it has just swooped someone.",
+   "mode": "npc",
+   "roles": [
+    "Local",
+    "Tourist"
+   ],
+   "role_voices": {
+    "Local": "aus_f_mid",
+    "Tourist": "tourist_uk_m"
+   },
+   "emotion": "ominous",
+   "tts_emotion": "deadpan",
+   "intensity": 0.85,
+   "lines": [
+    {
+     "role": "Local",
+     "text": "Mate, other side of the road.",
+     "emotion": "protective",
+     "intensity": 0.95,
+     "delivery": "urgent and hushed, pulling them aside"
+    },
+    {
+     "role": "Tourist",
+     "text": "Why?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "baffled"
+    },
+    {
+     "role": "Local",
+     "text": "Magpie.",
+     "emotion": "afraid",
+     "intensity": 1,
+     "delivery": "an ominous whisper, wide-eyed"
+    },
+    {
+     "role": "Tourist",
+     "text": "The bird?",
+     "emotion": "curious",
+     "intensity": 0.95,
+     "delivery": "incredulous, laughing nervously"
+    },
+    {
+     "role": "Local",
+     "text": "You'll understand in about ten metres.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "a grim prophecy, bone-dry"
+    }
+   ]
+  },
+  {
+   "id": "magpie_after_01",
+   "personality": "ambient_magpie",
+   "section": "Magpie season — NPC to NPC",
+   "situations": [
+    "magpie",
+    "swooped"
+   ],
+   "trigger": "Right after a magpie swoops someone near the player; their companion answers.",
+   "mode": "npc",
+   "roles": [
+    "Tourist",
+    "Local"
+   ],
+   "role_voices": {
+    "Tourist": "tourist_uk_f",
+    "Local": "aus_m_mid_8"
+   },
+   "emotion": "terrified",
+   "tts_emotion": "afraid",
+   "intensity": 1,
+   "lines": [
+    {
+     "role": "Tourist",
+     "text": "IT HIT MY HEAD!",
+     "emotion": "horror",
+     "intensity": 1,
+     "delivery": "shrieking, hysterical, clutching their head"
+    },
+    {
+     "role": "Local",
+     "text": "Yeah. That's him.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "totally unbothered, bone-dry"
+    },
+    {
+     "role": "Tourist",
+     "text": "You knew?!",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "outraged and betrayed, shouting"
+    },
+    {
+     "role": "Local",
+     "text": "I literally warned ya.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "smug, deadpan"
+    }
+   ]
+  },
+  {
+   "id": "bin_chicken_theft_01",
+   "personality": "ambient_ibis",
+   "section": "Bin chicken / food theft — NPC to NPC",
+   "situations": [
+    "ibis",
+    "theft"
+   ],
+   "trigger": "Right after a bin chicken nicks someone's food near the player.",
+   "mode": "npc",
+   "roles": [
+    "Young local",
+    "Friend"
+   ],
+   "role_voices": {
+    "Young local": "aus_m_young_3",
+    "Friend": "aus_m_young"
+   },
+   "emotion": "furious",
+   "tts_emotion": "angry",
+   "intensity": 0.95,
+   "lines": [
+    {
+     "role": "Young local",
+     "text": "Oi! That's my chips!",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "a furious shriek, chasing it"
+    },
+    {
+     "role": "Friend",
+     "text": "Mate, don't fight the ibis.",
+     "emotion": "protective",
+     "intensity": 0.95,
+     "delivery": "calm and wise, holding them back"
+    },
+    {
+     "role": "Young local",
+     "text": "He took the good ones.",
+     "emotion": "sad",
+     "intensity": 1,
+     "delivery": "devastated, whining"
+    },
+    {
+     "role": "Friend",
+     "text": "It's his lunch now. Move on.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "philosophical, bone-dry"
+    }
+   ]
+  },
+  {
+   "id": "bin_chicken_tourist_01",
+   "personality": "ambient_ibis",
+   "section": "Bin chicken / food theft — NPC to NPC",
+   "situations": [
+    "ibis",
+    "eating"
+   ],
+   "trigger": "A bin chicken is eyeing someone eating; a local warns them (before the theft).",
+   "mode": "npc",
+   "roles": [
+    "Tourist",
+    "Local"
+   ],
+   "role_voices": {
+    "Tourist": "tourist_uk_f",
+    "Local": "aus_m_mid"
+   },
+   "emotion": "nervous",
+   "tts_emotion": "afraid",
+   "intensity": 0.85,
+   "lines": [
+    {
+     "role": "Tourist",
+     "text": "Why is it staring at me?",
+     "emotion": "afraid",
+     "intensity": 0.95,
+     "delivery": "nervous, edging away"
+    },
+    {
+     "role": "Local",
+     "text": "You've got food.",
+     "emotion": "deadpan",
+     "intensity": 0.9,
+     "delivery": "flat, stating the obvious"
+    },
+    {
+     "role": "Tourist",
+     "text": "It wouldn't actually steal it, right?",
+     "emotion": "afraid",
+     "intensity": 0.95,
+     "delivery": "hopeful, a nervous laugh"
+    },
+    {
+     "role": "Local",
+     "text": "...Hold that thought.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "an ominous pause, bone-dry"
+    },
+    {
+     "role": "Tourist",
+     "text": "HEY!",
+     "emotion": "horror",
+     "intensity": 1,
+     "delivery": "a shrieking outraged yell"
+    }
+   ]
+  },
+  {
+   "id": "origin_pub_01",
+   "personality": "ambient_origin",
+   "section": "State of Origin / Caxton Street — NPC to NPC",
+   "situations": [
+    "origin",
+    "pub"
+   ],
+   "trigger": "Origin night (a Wednesday evening in June-July): punters near a pub; the \"after\" one late that night.",
+   "mode": "npc",
+   "roles": [
+    "Queenslander",
+    "NSW visitor"
+   ],
+   "role_voices": {
+    "Queenslander": "aus_f_mid",
+    "NSW visitor": "aus_f_mid_8"
+   },
+   "emotion": "giddy",
+   "tts_emotion": "excited",
+   "intensity": 1,
+   "lines": [
+    {
+     "role": "Queenslander",
+     "text": "Carn the Maroons!",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "roaring, fist in the air, ecstatic"
+    },
+    {
+     "role": "NSW visitor",
+     "text": "You've been yelling that for twenty minutes.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "exasperated, ears ringing"
+    },
+    {
+     "role": "Queenslander",
+     "text": "And I'll do it for another eighty.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "defiant, cackling"
+    },
+    {
+     "role": "NSW visitor",
+     "text": "Your shout then.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "sly and sneaky"
+    },
+    {
+     "role": "Queenslander",
+     "text": "Yeah nah, don't change the subject.",
+     "emotion": "annoyed",
+     "intensity": 1,
+     "delivery": "indignant, pointing, comedic"
+    }
+   ]
+  },
+  {
+   "id": "origin_after_01",
+   "personality": "ambient_origin",
+   "section": "State of Origin / Caxton Street — NPC to NPC",
+   "situations": [
+    "origin",
+    "late"
+   ],
+   "trigger": "Origin night (a Wednesday evening in June-July): punters near a pub; the \"after\" one late that night.",
+   "mode": "npc",
+   "roles": [
+    "Local",
+    "Friend"
+   ],
+   "role_voices": {
+    "Local": "aus_m_mid",
+    "Friend": "aus_m_young_2"
+   },
+   "emotion": "smug",
+   "tts_emotion": "teasing",
+   "intensity": 0.9,
+   "lines": [
+    {
+     "role": "Local",
+     "text": "Caxton's cooked tonight.",
+     "emotion": "excited",
+     "intensity": 0.95,
+     "delivery": "giddy and rowdy"
+    },
+    {
+     "role": "Friend",
+     "text": "Good cooked or bad cooked?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "wary"
+    },
+    {
+     "role": "Local",
+     "text": "Queensland won. What d'you reckon?",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "smug, cackling"
+    },
+    {
+     "role": "Friend",
+     "text": "Right. Walking it is.",
+     "emotion": "tired",
+     "intensity": 0.95,
+     "delivery": "a resigned groan"
+    }
+   ]
+  },
+  {
+   "id": "bartender_round_01",
+   "personality": "bartender_queensland_1",
+   "section": "Valley pub / bartender",
+   "situations": [
+    "pub",
+    "round"
+   ],
+   "trigger": "At a pub or bar in the evening: the bartender with a customer (and their friend) as the player stands near the bar, or the player at the bar (T / E).",
+   "mode": "either",
+   "roles": [
+    "Bartender",
+    "Customer",
+    "Friend"
+   ],
+   "role_voices": {
+    "Bartender": "v26_bartender",
+    "Customer": "aus_m_mid_2",
+    "Friend": "aus_m_young_3"
+   },
+   "emotion": "sarcastic",
+   "tts_emotion": "sarcastic",
+   "intensity": 0.75,
+   "lines": [
+    {
+     "role": "Bartender",
+     "text": "What're we drinking?",
+     "emotion": "neutral",
+     "intensity": 0.9,
+     "delivery": "rapid-fire and brisk, slapping the bar"
+    },
+    {
+     "role": "Customer",
+     "text": "Two schooners.",
+     "emotion": "happy",
+     "intensity": 0.85,
+     "delivery": "keen and thirsty"
+    },
+    {
+     "role": "Bartender",
+     "text": "Same beer?",
+     "emotion": "neutral",
+     "intensity": 0.85,
+     "delivery": "quick, already pouring"
+    },
+    {
+     "role": "Customer",
+     "text": "Yep.",
+     "emotion": "happy",
+     "intensity": 0.85,
+     "delivery": "eager"
+    },
+    {
+     "role": "Bartender",
+     "text": "Whose shout?",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "sly, stirring the pot, grinning"
+    },
+    {
+     "role": "Friend",
+     "text": "His. Definitely his.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "betrayal, cackling, pointing"
+    }
+   ]
+  },
+  {
+   "id": "bartender_water_01",
+   "personality": "bartender_queensland_1",
+   "section": "Valley pub / bartender",
+   "situations": [
+    "pub",
+    "drunk"
+   ],
+   "trigger": "At a pub or bar in the evening: the bartender with a customer (and their friend) as the player stands near the bar, or the player at the bar (T / E).",
+   "mode": "either",
+   "roles": [
+    "Bartender",
+    "Customer"
+   ],
+   "role_voices": {
+    "Bartender": "v26_bartender",
+    "Customer": "aus_m_mid_2"
+   },
+   "emotion": "stern",
+   "tts_emotion": "protective",
+   "intensity": 0.75,
+   "lines": [
+    {
+     "role": "Bartender",
+     "text": "Mate, water first.",
+     "emotion": "protective",
+     "intensity": 0.95,
+     "delivery": "firm and no-nonsense, sliding a glass over"
+    },
+    {
+     "role": "Customer",
+     "text": "I'm fine.",
+     "emotion": "annoyed",
+     "intensity": 0.9,
+     "delivery": "slurring, indignant, swaying"
+    },
+    {
+     "role": "Bartender",
+     "text": "Beautiful. Then you'll have no problem drinking this.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "sickly sweet, dripping sarcasm"
+    },
+    {
+     "role": "Customer",
+     "text": "...Fair.",
+     "emotion": "deadpan",
+     "intensity": 0.85,
+     "delivery": "a defeated mumble"
+    },
+    {
+     "role": "Bartender",
+     "text": "Good man. Sit down for five.",
+     "emotion": "warm",
+     "intensity": 0.9,
+     "delivery": "brisk approval, warm"
+    }
+   ]
+  },
+  {
+   "id": "bartender_last_drink_01",
+   "personality": "bartender_queensland_1",
+   "section": "Valley pub / bartender",
+   "situations": [
+    "pub",
+    "late"
+   ],
+   "trigger": "At a pub or bar in the evening: the bartender with a customer (and their friend) as the player stands near the bar, or the player at the bar (T / E).",
+   "mode": "either",
+   "roles": [
+    "Customer",
+    "Bartender"
+   ],
+   "role_voices": {
+    "Customer": "aus_m_mid_2",
+    "Bartender": "v26_bartender"
+   },
+   "emotion": "deadpan",
+   "tts_emotion": "deadpan",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Customer",
+     "text": "One more?",
+     "emotion": "pleading",
+     "intensity": 1,
+     "delivery": "puppy-dog begging, whiny"
+    },
+    {
+     "role": "Bartender",
+     "text": "Yeah nah.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "an instant flat refusal, bored"
+    },
+    {
+     "role": "Customer",
+     "text": "Just one.",
+     "emotion": "pleading",
+     "intensity": 1,
+     "delivery": "desperate and wheedling, dragging it out"
+    },
+    {
+     "role": "Bartender",
+     "text": "You said that three drinks ago.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "dry, unimpressed, an eye-roll"
+    },
+    {
+     "role": "Customer",
+     "text": "You remember me?",
+     "emotion": "happy",
+     "intensity": 1,
+     "delivery": "drunkenly touched, flattered, gushing"
+    },
+    {
+     "role": "Bartender",
+     "text": "Mate, everyone remembers you.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "bone-dry, comedic"
+    }
+   ]
+  },
+  {
+   "id": "bartender_origin_01",
+   "personality": "bartender_queensland_1",
+   "section": "Valley pub / bartender",
+   "situations": [
+    "pub",
+    "origin"
+   ],
+   "trigger": "At a pub or bar in the evening: the bartender with a customer (and their friend) as the player stands near the bar, or the player at the bar (T / E).",
+   "mode": "either",
+   "roles": [
+    "Bartender",
+    "Customer"
+   ],
+   "role_voices": {
+    "Bartender": "v26_bartender",
+    "Customer": "aus_m_mid_2"
+   },
+   "emotion": "sarcastic",
+   "tts_emotion": "sarcastic",
+   "intensity": 0.75,
+   "lines": [
+    {
+     "role": "Bartender",
+     "text": "You watching Origin or just yelling at the screen?",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "smirking, teasing"
+    },
+    {
+     "role": "Customer",
+     "text": "Both.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "hyped, shouting, a fist pump"
+    },
+    {
+     "role": "Bartender",
+     "text": "Good. Just don't throw anything.",
+     "emotion": "protective",
+     "intensity": 0.95,
+     "delivery": "a stern warning, finger up"
+    },
+    {
+     "role": "Customer",
+     "text": "No promises.",
+     "emotion": "teasing",
+     "intensity": 1,
+     "delivery": "a cheeky grin, mischievous"
+    },
+    {
+     "role": "Bartender",
+     "text": "Then your next one's in plastic.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "a flat threat, bone-dry"
+    }
+   ]
+  },
+  {
+   "id": "scallop_argument_01",
+   "personality": "ambient_interstate",
+   "section": "Interstate terminology argument — NPC to NPC",
+   "situations": [
+    "interstate",
+    "food"
+   ],
+   "trigger": "A Queenslander and a Victorian at a takeaway / fish-and-chip shop (scallops) or near Streets Beach (togs), daytime.",
+   "mode": "npc",
+   "roles": [
+    "Queenslander",
+    "Victorian"
+   ],
+   "role_voices": {
+    "Queenslander": "aus_f_mid",
+    "Victorian": "aus_m_mid_3"
+   },
+   "emotion": "indignant",
+   "tts_emotion": "angry",
+   "intensity": 0.9,
+   "lines": [
+    {
+     "role": "Queenslander",
+     "text": "Two scallops and minimum chips.",
+     "emotion": "neutral",
+     "intensity": 0.9,
+     "delivery": "confident, ordering loudly"
+    },
+    {
+     "role": "Victorian",
+     "text": "Two what?",
+     "emotion": "curious",
+     "intensity": 0.95,
+     "delivery": "baffled, squinting"
+    },
+    {
+     "role": "Queenslander",
+     "text": "Scallops.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "impatient, louder"
+    },
+    {
+     "role": "Victorian",
+     "text": "That's a potato cake.",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "indignant, outraged"
+    },
+    {
+     "role": "Queenslander",
+     "text": "Mate, you're in Queensland now.",
+     "emotion": "protective",
+     "intensity": 1,
+     "delivery": "fierce and territorial"
+    },
+    {
+     "role": "Victorian",
+     "text": "This country needs federal regulation.",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "pompous and outraged, comedic"
+    }
+   ]
+  },
+  {
+   "id": "togs_argument_01",
+   "personality": "ambient_interstate",
+   "section": "Interstate terminology argument — NPC to NPC",
+   "situations": [
+    "interstate",
+    "beach"
+   ],
+   "trigger": "A Queenslander and a Victorian at a takeaway / fish-and-chip shop (scallops) or near Streets Beach (togs), daytime.",
+   "mode": "npc",
+   "roles": [
+    "Queenslander",
+    "Victorian"
+   ],
+   "role_voices": {
+    "Queenslander": "aus_f_mid_2",
+    "Victorian": "aus_f_mid_8"
+   },
+   "emotion": "indignant",
+   "tts_emotion": "angry",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Queenslander",
+     "text": "Grab your togs.",
+     "emotion": "happy",
+     "intensity": 0.9,
+     "delivery": "cheerful and upbeat"
+    },
+    {
+     "role": "Victorian",
+     "text": "My what?",
+     "emotion": "curious",
+     "intensity": 0.95,
+     "delivery": "baffled"
+    },
+    {
+     "role": "Queenslander",
+     "text": "Togs. For swimming.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "slow and patronising"
+    },
+    {
+     "role": "Victorian",
+     "text": "Bathers.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "a smug, firm correction"
+    },
+    {
+     "role": "Queenslander",
+     "text": "Yeah nah. We're not doing this.",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "outraged, shutting it down, comedic"
+    }
+   ]
+  },
+  {
+   "id": "valley_one_more_01",
+   "personality": "ambient_valley",
+   "section": "Valley late night — friend group",
+   "situations": [
+    "valley",
+    "night"
+   ],
+   "trigger": "Friends out late (10 pm - 3 am) near pubs and bars.",
+   "mode": "npc",
+   "roles": [
+    "Friend A",
+    "Friend B",
+    "Friend C"
+   ],
+   "role_voices": {
+    "Friend A": "aus_m_young_3",
+    "Friend B": "aus_f_young",
+    "Friend C": "aus_m_young_2"
+   },
+   "emotion": "tipsy",
+   "tts_emotion": "happy",
+   "intensity": 0.85,
+   "lines": [
+    {
+     "role": "Friend A",
+     "text": "One more place.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "tipsy, rallying the troops"
+    },
+    {
+     "role": "Friend B",
+     "text": "You said that two places ago.",
+     "emotion": "sarcastic",
+     "intensity": 0.95,
+     "delivery": "tipsy and dry"
+    },
+    {
+     "role": "Friend A",
+     "text": "This one's actually the last one.",
+     "emotion": "pleading",
+     "intensity": 1,
+     "delivery": "swaying, a solemn drunken promise"
+    },
+    {
+     "role": "Friend B",
+     "text": "Bullshit.",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "cackling outrage"
+    },
+    {
+     "role": "Friend C",
+     "text": "Maccas?",
+     "emotion": "curious",
+     "intensity": 0.95,
+     "delivery": "hopeful, tipsy"
+    },
+    {
+     "role": "Everyone",
+     "text": "Maccas.",
+     "emotion": "excited",
+     "intensity": 1,
+     "delivery": "a triumphant tipsy cheer"
+    }
+   ]
+  },
+  {
+   "id": "valley_phone_01",
+   "personality": "ambient_valley",
+   "section": "Valley late night — friend group",
+   "situations": [
+    "valley",
+    "night"
+   ],
+   "trigger": "Friends out late (10 pm - 3 am) near pubs and bars.",
+   "mode": "npc",
+   "roles": [
+    "Friend A",
+    "Friend B"
+   ],
+   "role_voices": {
+    "Friend A": "aus_m_young_2",
+    "Friend B": "aus_f_young_2"
+   },
+   "emotion": "exasperated",
+   "tts_emotion": "annoyed",
+   "intensity": 0.85,
+   "lines": [
+    {
+     "role": "Friend A",
+     "text": "Where's Josh?",
+     "emotion": "stressed",
+     "intensity": 0.9,
+     "delivery": "tipsy and confused, looking around"
+    },
+    {
+     "role": "Friend B",
+     "text": "Thought he was with you.",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "tipsy, baffled"
+    },
+    {
+     "role": "Friend A",
+     "text": "Nah. Ring him.",
+     "emotion": "stressed",
+     "intensity": 0.95,
+     "delivery": "urgent"
+    },
+    {
+     "role": "Friend B",
+     "text": "Phone's dead.",
+     "emotion": "sad",
+     "intensity": 0.95,
+     "delivery": "a deflated groan"
+    },
+    {
+     "role": "Friend A",
+     "text": "Of course it is.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "exasperated, a dramatic sigh"
+    }
+   ]
+  },
+  {
+   "id": "maccas_after_valley_01",
+   "personality": "ambient_maccas",
+   "section": "Late-night Maccas — NPC to NPC",
+   "situations": [
+    "maccas",
+    "night"
+   ],
+   "trigger": "Young people near a McDonald's late at night (11 pm - 4 am).",
+   "mode": "npc",
+   "roles": [
+    "Young A",
+    "Young B"
+   ],
+   "role_voices": {
+    "Young A": "aus_m_young_2",
+    "Young B": "aus_f_young"
+   },
+   "emotion": "tipsy",
+   "tts_emotion": "happy",
+   "intensity": 0.8,
+   "lines": [
+    {
+     "role": "Young A",
+     "text": "What'd you order?",
+     "emotion": "curious",
+     "intensity": 0.9,
+     "delivery": "tipsy, munching"
+    },
+    {
+     "role": "Young B",
+     "text": "I don't remember.",
+     "emotion": "happy",
+     "intensity": 1,
+     "delivery": "giggling, very drunk"
+    },
+    {
+     "role": "Young A",
+     "text": "You ordered it thirty seconds ago.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "incredulous, cracking up"
+    },
+    {
+     "role": "Young B",
+     "text": "Big night.",
+     "emotion": "happy",
+     "intensity": 1,
+     "delivery": "proud, slurring"
+    },
+    {
+     "role": "Young A",
+     "text": "Mate, it's one-thirty.",
+     "emotion": "annoyed",
+     "intensity": 0.95,
+     "delivery": "exasperated, laughing"
+    }
+   ]
+  },
+  {
+   "id": "maccas_sauce_01",
+   "personality": "ambient_maccas",
+   "section": "Late-night Maccas — NPC to NPC",
+   "situations": [
+    "maccas",
+    "night"
+   ],
+   "trigger": "Young people near a McDonald's late at night (11 pm - 4 am).",
+   "mode": "npc",
+   "roles": [
+    "Young A",
+    "Young B"
+   ],
+   "role_voices": {
+    "Young A": "aus_f_young_2",
+    "Young B": "aus_m_young"
+   },
+   "emotion": "outraged",
+   "tts_emotion": "angry",
+   "intensity": 0.9,
+   "lines": [
+    {
+     "role": "Young A",
+     "text": "You got sweet and sour?",
+     "emotion": "curious",
+     "intensity": 0.95,
+     "delivery": "greedy, eyeing it"
+    },
+    {
+     "role": "Young B",
+     "text": "One.",
+     "emotion": "protective",
+     "intensity": 0.95,
+     "delivery": "guarding it, suspicious"
+    },
+    {
+     "role": "Young A",
+     "text": "Give us it.",
+     "emotion": "pleading",
+     "intensity": 1,
+     "delivery": "demanding and grabby"
+    },
+    {
+     "role": "Young B",
+     "text": "Absolutely not.",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "outraged, clutching it"
+    },
+    {
+     "role": "Young A",
+     "text": "Dog act.",
+     "emotion": "angry",
+     "intensity": 1,
+     "delivery": "scornful and disgusted, comedic"
+    }
+   ]
+  },
+  {
+   "id": "office_lunch_01",
+   "personality": "ambient_office",
+   "section": "Office lunch — NPC to NPC",
+   "situations": [
+    "office",
+    "lunch"
+   ],
+   "trigger": "Two office workers in the CBD at lunchtime (11:45 am - 2 pm, weekdays).",
+   "mode": "npc",
+   "roles": [
+    "Office A",
+    "Office B"
+   ],
+   "role_voices": {
+    "Office A": "aus_m_mid_5",
+    "Office B": "aus_f_mid_10"
+   },
+   "emotion": "stressed",
+   "tts_emotion": "stressed",
+   "intensity": 0.7,
+   "lines": [
+    {
+     "role": "Office A",
+     "text": "Woolies run?",
+     "emotion": "excited",
+     "intensity": 0.9,
+     "delivery": "hopeful, conspiratorial"
+    },
+    {
+     "role": "Office B",
+     "text": "Can't. Meeting in twelve minutes.",
+     "emotion": "stressed",
+     "intensity": 1,
+     "delivery": "frantic, checking the time"
+    },
+    {
+     "role": "Office A",
+     "text": "That's heaps of time.",
+     "emotion": "teasing",
+     "intensity": 0.95,
+     "delivery": "breezy, overconfident"
+    },
+    {
+     "role": "Office B",
+     "text": "You said that yesterday.",
+     "emotion": "sarcastic",
+     "intensity": 1,
+     "delivery": "dry, accusing"
+    },
+    {
+     "role": "Office A",
+     "text": "And we made it.",
+     "emotion": "happy",
+     "intensity": 1,
+     "delivery": "smug, triumphant"
+    },
+    {
+     "role": "Office B",
+     "text": "We joined from the lift.",
+     "emotion": "deadpan",
+     "intensity": 1,
+     "delivery": "bone-dry, comedic"
+    }
+   ]
+  }
+ ],
+ "exits": [
+  "Righto then.",
+  "No worries, catch ya.",
+  "All good, mate.",
+  "Yeah nah, I've gotta go.",
+  "Oi, where ya going?",
+  "Mate? ...Right."
+ ],
+ "ambient_one_liners": {
+  "Ordinary / young": [
+   "Yeah nah, I'm not going back to the Valley tonight.",
+   "Nah yeah, I'm keen. Just give us ten.",
+   "Reckon it'll storm this arvo?",
+   "Mate, parking in the city is cooked.",
+   "Someone nicked my sunnies.",
+   "Duck into Woolies, grab us some Tim Tams.",
+   "Who's smashed the whole box of Shapes?",
+   "Servo pie at this hour? Dangerous.",
+   "He stacked the scooter right outside the pub.",
+   "That bloke's a bit sus.",
+   "Old mate's blocking the driveway again.",
+   "I'm absolutely devo.",
+   "Good on ya, legend.",
+   "Yeah nah, give that a miss.",
+   "Can't be bothered walking. Fifty-cent bus."
+  ],
+  "Tradie": [
+   "Chuck it in the ute, mate.",
+   "Smoko in five.",
+   "Sparky reckons he'll be here by lunch. Sure.",
+   "I'm on the tools tomorrow. I'm not staying out.",
+   "Grab us a pie if you're at the servo.",
+   "Mate, I'm in hi-vis. How'd you miss me?",
+   "Knock off early Friday? Now you're talking."
+  ],
+  "Brisbane / Queensland": [
+   "Fifty cents on the CityCat. How good's that?",
+   "Traffic's cooked around the Gabba.",
+   "Caxton's going off tonight.",
+   "Heading up the Sunny Coast this weekend.",
+   "Straddie if the weather holds.",
+   "Grab your togs.",
+   "Two scallops, extra chicken salt.",
+   "Bloody scrub turkey's wrecked the garden again.",
+   "Storm's coming. Get the washing in.",
+   "Carn the Maroons!",
+   "Ekka Wednesday off. Beautiful."
+  ],
+  "Food / culture": [
+   "I'm only going to Bunnings for a snag.",
+   "Do a Tim Tam Slam, coward.",
+   "Three heaped spoons of Milo minimum.",
+   "Extra chicken salt, mate.",
+   "HSP after the Valley?",
+   "Who's bringing the pav?",
+   "Bin chicken's nicked me sausage roll.",
+   "Maccas run? I'm keen."
+  ]
+ },
+ "eshay_refresh": [
+  "Oi lad, you right?",
+  "Nah lad, leave it.",
+  "C'mon lad, we're missin' the train.",
+  "Yes lad! That's mint.",
+  "That your mate, lad?",
+  "Adlay!"
+ ]
+}

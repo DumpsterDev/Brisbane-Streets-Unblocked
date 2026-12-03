@@ -1,0 +1,16 @@
+{
+ "_note": "Queen St Mall, Albert St to Edward St: the far view of tools/blocks/queen_mall_east, where the survey in cbd_survey.json has none.",
+ "140998705": {
+  "type": "ribbon",
+  "frame": "#d3c4a6",
+  "accent": "#c6b697",
+  "glass": "#3d5a70",
+  "bay": 3.0,
+  "floor": 3.4,
+  "sill": 0.5,
+  "base": 5.0,
+  "lit": 0.3,
+  "refl": 0.4,
+  "podium": false
+ }
+}

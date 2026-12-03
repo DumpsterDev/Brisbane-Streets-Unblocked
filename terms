@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Brisbane Streets · Terms of use</title>
+<style>body{margin:0;background:#0d120f;color:#d7e2d8;font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 18px 60px}h1{color:#cefa57;font-size:24px;letter-spacing:.5px;margin:18px 0 4px}h2{color:#cefa57;font-size:18px;margin:30px 0 6px}
+a{color:#cefa57}nav{display:flex;flex-wrap:wrap;gap:4px 16px}nav a{white-space:nowrap}.meta{opacity:.75;font-size:13px}
+.unset{color:#ffb4a8}li{margin:4px 0}a:focus-visible{outline:2px solid #cefa57;outline-offset:3px}</style></head>
+<body><main>
+<nav><a href="./">← Back to the game</a><a href="safety.html">Safety</a><a href="privacy.html">Privacy policy</a><a href="terms.html" aria-current="page">Terms of use</a></nav>
+<h1>Terms of use</h1>
+<p class="meta">Last updated <span data-legal-n="updated">30 October 2026</span>.</p>
+
+<h2>Who we are</h2>
+<p>Brisbane Streets is a free browser game made by one person in Queensland, Australia. No accounts, no ads, nothing to buy. Contact: <span data-legal="contact">see the Safety page</span>. By playing you agree to these terms.</p>
+
+<h2>The game</h2>
+<ul>
+<li><b>Solo play</b> is open to everyone. It has violence and strong language.</li>
+<li><b>Online play</b> (a test, "beta") puts you in a room with other players. It contains their text chat and voice chat: what they say is theirs, not ours. Chat is filtered and voice is live, so you may still meet things you don't like. Online play is meant for players 13 and over; if you're younger, play solo or ask a parent.</li>
+<li><b>AI characters</b>: some people in the city answer with replies made by AI. They are made up and may say incorrect or unexpected things. Nothing they say is advice.</li>
+</ul>
+
+<h2>Acceptable behaviour</h2>
+<p>Be kind and play fair. Online, don't do anything on the prohibited list on the <a href="safety.html">Safety</a> page: no hate, bullying, threats, sexual content, asking for personal details, pretending to be staff or police, encouraging harm, cheating, hacking, bots or spam, and no rude names.</p>
+
+<h2>Moderation and bans</h2>
+<p>We may warn you, mute you (up to a week; the game also mutes for 10 minutes after 3 blocked messages), kick you from the room, or ban you from online play for a time or for good. Solo play stays open. Threats, grooming, child abuse material and terrorist material get a ban straight away and are reported to the police.</p>
+
+<h2>Appeals</h2>
+<p>A ban message shows a <b>ban code</b>. If you think it was wrong, email <span data-legal="contact">the safety address</span> within 30 days with the code and why. A person will look at it again.</p>
+
+<h2>What you write and say</h2>
+<p>It's yours. You let us show it to the players in your room and check it with the filter. What we keep is in the <a href="privacy.html">Privacy policy</a>.</p>
+
+<h2>Support the game</h2>
+<p>Donations through the Ko-fi link are optional and not needed to play anything: the game is free, and a donation is a gift that unlocks nothing.</p>
+
+<h2>No guarantees</h2>
+<p>The game is free and given as it is. It may break, change or close (online included) at any time. Nothing here takes away your rights under the Australian Consumer Law. Apart from those, we aren't responsible for loss caused by the game being down, by other players, or by what an AI character says. These terms are under Queensland law. If they change, the date at the top changes.</p>
+<p class="meta"><a href="safety.html">Safety: how to report</a> · <a href="privacy.html">Privacy policy</a> · <a href="credits.html">Credits</a></p>
+</main><script type="module" src="src/legal_page.js"></script></body></html>

@@ -1,0 +1,9317 @@
+{
+ "_about": "  python tools/streetcheck/houses.py            (writes data/looks/houses.json; --dry to only count)",
+ "23552350": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "26326112": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "26385698": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "42539900": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "44360729": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "60349175": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.2,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.4 m, top 9.1 m)"
+ },
+ "60349186": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -801.64,
+    "cz": 970.78,
+    "len": 19.4,
+    "wid": 13.8,
+    "heading": -148.1,
+    "y": 5.1,
+    "rise": 3.0,
+    "key": "brickRed"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.1 m, top 8.1 m)"
+ },
+ "69184600": {
+  "type": "punched",
+  "frame": "#e9e3d3",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -342.44,
+    "cz": 1544.69,
+    "len": 21.6,
+    "wid": 10.6,
+    "heading": -10.5,
+    "y": 5.8,
+    "rise": 2.1,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -349.13,
+    "az": 1554.02,
+    "bx": -339.53,
+    "bz": 1555.67,
+    "out": [
+     -0.169,
+     0.986
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.8 m, top 7.9 m)"
+ },
+ "69184618": {
+  "type": "punched",
+  "frame": "#f0e9dd",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -353.28,
+    "cz": 1544.0,
+    "len": 15.8,
+    "wid": 8.8,
+    "heading": 169.5,
+    "y": 4.8,
+    "rise": 1.5,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -358.48,
+    "az": 1550.61,
+    "bx": -350.72,
+    "bz": 1552.11,
+    "out": [
+     -0.19,
+     0.982
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.8 m, top 6.4 m)"
+ },
+ "69184636": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -361.32,
+    "cz": 1541.83,
+    "len": 18.8,
+    "wid": 8.9,
+    "heading": 170.2,
+    "y": 4.7,
+    "rise": 2.5,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -358.87,
+    "az": 1551.39,
+    "bx": -366.75,
+    "bz": 1549.81,
+    "out": [
+     -0.197,
+     0.98
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.7 m, top 7.2 m)"
+ },
+ "69707800": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -138.27,
+    "cz": 1523.09,
+    "len": 17.0,
+    "wid": 9.7,
+    "heading": 170.5,
+    "y": 4.8,
+    "rise": 3.4,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -132.54,
+    "az": 1515.89,
+    "bx": -141.35,
+    "bz": 1514.37,
+    "out": [
+     0.17,
+     -0.985
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.8 m, top 8.4 m)"
+ },
+ "69707804": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.0,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -148.61,
+    "cz": 1520.56,
+    "len": 18.1,
+    "wid": 9.8,
+    "heading": 169.6,
+    "y": 5.0,
+    "rise": 3.4,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -147.32,
+    "az": 1512.01,
+    "bx": -142.67,
+    "bz": 1513.12,
+    "out": [
+     0.232,
+     -0.973
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.0 m, top 9.0 m)"
+ },
+ "69707922": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -159.55,
+    "cz": 1520.55,
+    "len": 22.9,
+    "wid": 9.4,
+    "heading": 170.1,
+    "y": 4.2,
+    "rise": 3.2,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -162.21,
+    "az": 1510.69,
+    "bx": -157.71,
+    "bz": 1511.62,
+    "out": [
+     0.202,
+     -0.979
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.2 m, top 7.4 m)"
+ },
+ "69707929": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -173.23,
+    "cz": 1521.64,
+    "len": 22.6,
+    "wid": 12.4,
+    "heading": -10.3,
+    "y": 4.2,
+    "rise": 2.8,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -173.2,
+    "az": 1510.56,
+    "bx": -165.73,
+    "bz": 1512.01,
+    "out": [
+     0.191,
+     -0.982
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.2 m, top 7.0 m)"
+ },
+ "69707930": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "69830334": {
+  "type": "punched",
+  "frame": "#e9e3d3",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.3,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -135.7,
+    "cz": 1409.86,
+    "len": 35.7,
+    "wid": 10.7,
+    "heading": 31.2,
+    "y": 4.3,
+    "rise": 1.4,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -131.04,
+    "az": 1427.1,
+    "bx": -122.43,
+    "bz": 1422.23,
+    "out": [
+     0.492,
+     0.87
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.3 m, top 5.5 m)"
+ },
+ "69830535": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -202.58,
+    "cz": 1514.72,
+    "len": 19.3,
+    "wid": 16.1,
+    "heading": -8.4,
+    "y": 5.1,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -208.82,
+    "az": 1504.43,
+    "bx": -198.76,
+    "bz": 1506.08,
+    "out": [
+     0.162,
+     -0.987
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.1 m, top 9.2 m)"
+ },
+ "69830536": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "69830538": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.8 m, top 10.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -220.45,
+    "cz": 1514.14,
+    "len": 18.9,
+    "wid": 16.7,
+    "heading": -99.4,
+    "y": 6.8,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "69830645": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -235.21,
+    "cz": 1512.23,
+    "len": 32.4,
+    "wid": 10.0,
+    "heading": 171.0,
+    "y": 4.1,
+    "rise": 2.6,
+    "key": "brickRed"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.1 m, top 6.7 m)"
+ },
+ "69830723": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -244.67,
+    "cz": 1506.78,
+    "len": 23.9,
+    "wid": 9.1,
+    "heading": -8.1,
+    "y": 3.7,
+    "rise": 2.1,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -247.17,
+    "az": 1494.77,
+    "bx": -242.21,
+    "bz": 1495.55,
+    "out": [
+     0.155,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.7 m, top 5.9 m)"
+ },
+ "69830803": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -259.55,
+    "cz": 1506.6,
+    "len": 15.7,
+    "wid": 15.0,
+    "heading": 80.2,
+    "y": 4.9,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -253.66,
+    "az": 1500.42,
+    "bx": -263.33,
+    "bz": 1498.72,
+    "out": [
+     0.173,
+     -0.985
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.9 m, top 8.7 m)"
+ },
+ "69830828": {
+  "type": "punched",
+  "frame": "#e9e3d3",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -273.38,
+    "cz": 1497.54,
+    "len": 16.5,
+    "wid": 9.0,
+    "heading": 170.9,
+    "y": 4.4,
+    "rise": 2.7,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -276.52,
+    "az": 1491.47,
+    "bx": -272.01,
+    "bz": 1492.2,
+    "out": [
+     0.16,
+     -0.987
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.4 m, top 7.2 m)"
+ },
+ "69830829": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "69830833": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.4,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.4 m, top 14.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -293.54,
+    "cz": 1495.2,
+    "len": 16.6,
+    "wid": 7.8,
+    "heading": -8.9,
+    "y": 7.4,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "69830834": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.8 m, top 13.4 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -303.36,
+    "cz": 1493.64,
+    "len": 16.3,
+    "wid": 8.3,
+    "heading": -8.9,
+    "y": 7.8,
+    "rise": 3.5,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "69830836": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 6.5,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -312.48,
+    "cz": 1491.41,
+    "len": 15.5,
+    "wid": 9.3,
+    "heading": -10.7,
+    "y": 6.5,
+    "rise": 2.8,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -311.82,
+    "az": 1484.04,
+    "bx": -307.37,
+    "bz": 1484.9,
+    "out": [
+     0.19,
+     -0.982
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.5 m, top 9.2 m)"
+ },
+ "69830838": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "69830840": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "verandah",
+    "ax": -345.53,
+    "az": 1479.9,
+    "bx": -337.24,
+    "bz": 1481.21,
+    "out": [
+     0.156,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.9 m, top 7.7 m)"
+ },
+ "69830842": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -359.69,
+    "cz": 1492.16,
+    "len": 26.3,
+    "wid": 15.9,
+    "heading": 170.3,
+    "y": 4.8,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -365.0,
+    "az": 1478.33,
+    "bx": -350.16,
+    "bz": 1481.21,
+    "out": [
+     0.191,
+     -0.982
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.8 m, top 8.2 m)"
+ },
+ "69830882": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -376.26,
+    "cz": 1484.09,
+    "len": 18.6,
+    "wid": 13.5,
+    "heading": -9.7,
+    "y": 5.8,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -381.03,
+    "az": 1474.25,
+    "bx": -374.47,
+    "bz": 1475.43,
+    "out": [
+     0.177,
+     -0.984
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.8 m, top 9.4 m)"
+ },
+ "69830889": {
+  "type": "punched",
+  "frame": "#f0e9dd",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 6.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -397.82,
+    "cz": 1483.03,
+    "len": 20.9,
+    "wid": 12.5,
+    "heading": -9.6,
+    "y": 6.2,
+    "rise": 1.9,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -401.89,
+    "az": 1472.13,
+    "bx": -390.5,
+    "bz": 1474.18,
+    "out": [
+     0.177,
+     -0.984
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.2 m, top 8.1 m)"
+ },
+ "69830921": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.0,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.0 m, top 9.7 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -395.11,
+    "cz": 1515.71,
+    "len": 14.6,
+    "wid": 13.2,
+    "heading": 126.9,
+    "y": 6.0,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "69830929": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "69830935": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "verandah",
+    "ax": -368.67,
+    "az": 1555.09,
+    "bx": -376.86,
+    "bz": 1553.77,
+    "out": [
+     -0.159,
+     0.987
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.7 m, top 8.6 m)"
+ },
+ "69830936": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -372.0,
+    "cz": 1527.37,
+    "len": 16.6,
+    "wid": 7.1,
+    "heading": -8.9,
+    "y": 3.7,
+    "rise": 1.4,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -376.26,
+    "az": 1534.63,
+    "bx": -373.88,
+    "bz": 1519.11,
+    "out": [
+     -0.988,
+     -0.152
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.7 m, top 5.0 m)"
+ },
+ "69839245": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "69843510": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.3,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -298.79,
+    "cz": 1454.49,
+    "len": 18.4,
+    "wid": 8.4,
+    "heading": -11.0,
+    "y": 5.3,
+    "rise": 3.2,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -304.0,
+    "az": 1462.47,
+    "bx": -296.84,
+    "bz": 1463.52,
+    "out": [
+     -0.145,
+     0.989
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.3 m, top 8.6 m)"
+ },
+ "69843618": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "69843660": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "69843661": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "69843681": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 11.0,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 10.2 m, top 11.8 m)"
+ },
+ "69844586": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "69844591": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "72836791": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "72836844": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "72836845": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "72836962": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "72938324": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.7,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.7 m, top 11.6 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -403.56,
+    "cz": 1320.66,
+    "len": 34.9,
+    "wid": 16.8,
+    "heading": -147.7,
+    "y": 7.7,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "72938331": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -392.1,
+    "cz": 1312.58,
+    "len": 33.0,
+    "wid": 12.8,
+    "heading": -148.0,
+    "y": 5.9,
+    "rise": 2.1,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -401.74,
+    "az": 1299.59,
+    "bx": -397.97,
+    "bz": 1305.91,
+    "out": [
+     -0.859,
+     0.512
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.9 m, top 8.0 m)"
+ },
+ "72938357": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "72938358": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.1,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.1 m, top 17.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -349.79,
+    "cz": 1287.97,
+    "len": 34.6,
+    "wid": 18.7,
+    "heading": -148.4,
+    "y": 7.1,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "72938359": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "73121080": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "93535702": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.3,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.3 m, top 16.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 328.77,
+    "cz": 1531.09,
+    "len": 19.7,
+    "wid": 11.7,
+    "heading": -144.4,
+    "y": 9.3,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "118521505": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 10.0,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 10.0 m, top 14.1 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -199.93,
+    "cz": -480.01,
+    "len": 30.0,
+    "wid": 16.7,
+    "heading": -19.3,
+    "y": 10.0,
+    "rise": 3.5,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "118521508": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "122374220": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "123558581": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 14.4,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 14.4 m, top 19.9 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -540.34,
+    "cz": 987.91,
+    "len": 37.5,
+    "wid": 21.0,
+    "heading": -58.6,
+    "y": 14.4,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "123558720": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "123558859": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 12.2,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 12.2 m, top 20.9 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -623.19,
+    "cz": 927.35,
+    "len": 29.1,
+    "wid": 22.2,
+    "heading": 31.6,
+    "y": 12.2,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "149328116": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.5,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -539.97,
+    "cz": 1456.0,
+    "len": 16.2,
+    "wid": 9.4,
+    "heading": 170.1,
+    "y": 5.5,
+    "rise": 2.6,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -534.39,
+    "az": 1449.18,
+    "bx": -542.91,
+    "bz": 1447.72,
+    "out": [
+     0.169,
+     -0.986
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.5 m, top 8.1 m)"
+ },
+ "149328117": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.7,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.7 m, top 10.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -554.71,
+    "cz": 1451.76,
+    "len": 13.5,
+    "wid": 12.2,
+    "heading": 81.8,
+    "y": 6.7,
+    "rise": 3.3,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "149328120": {
+  "type": "punched",
+  "frame": "#e9e3d3",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -585.52,
+    "cz": 1450.49,
+    "len": 20.7,
+    "wid": 11.9,
+    "heading": -9.3,
+    "y": 3.6,
+    "rise": 2.5,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -578.46,
+    "az": 1441.56,
+    "bx": -589.37,
+    "bz": 1439.8,
+    "out": [
+     0.159,
+     -0.987
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.1 m, top 6.1 m)"
+ },
+ "149328123": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.0,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 8.0 m, top 10.4 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -571.0,
+    "cz": 1454.23,
+    "len": 23.0,
+    "wid": 12.5,
+    "heading": 170.3,
+    "y": 8.0,
+    "rise": 2.3,
+    "key": "steel"
+   }
+  ]
+ },
+ "149328124": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -524.93,
+    "cz": 1459.23,
+    "len": 17.9,
+    "wid": 10.4,
+    "heading": 170.1,
+    "y": 4.4,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -518.72,
+    "az": 1451.63,
+    "bx": -528.2,
+    "bz": 1450.01,
+    "out": [
+     0.168,
+     -0.986
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.4 m, top 8.1 m)"
+ },
+ "149328125": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -509.21,
+    "cz": 1462.27,
+    "len": 19.8,
+    "wid": 13.6,
+    "heading": 170.2,
+    "y": 5.8,
+    "rise": 3.3,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -501.3,
+    "az": 1454.01,
+    "bx": -513.89,
+    "bz": 1451.87,
+    "out": [
+     0.168,
+     -0.986
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.8 m, top 9.1 m)"
+ },
+ "149328228": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -600.5,
+    "cz": 1449.31,
+    "len": 20.4,
+    "wid": 13.3,
+    "heading": 170.8,
+    "y": 4.8,
+    "rise": 2.6,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -594.17,
+    "az": 1440.48,
+    "bx": -603.71,
+    "bz": 1438.89,
+    "out": [
+     0.164,
+     -0.986
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.8 m, top 7.4 m)"
+ },
+ "149328229": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.5,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -629.08,
+    "cz": 1445.33,
+    "len": 21.5,
+    "wid": 11.0,
+    "heading": 170.0,
+    "y": 4.5,
+    "rise": 2.9,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -632.32,
+    "az": 1435.48,
+    "bx": -627.29,
+    "bz": 1436.53,
+    "out": [
+     0.204,
+     -0.979
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.5 m, top 7.3 m)"
+ },
+ "149328230": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -616.32,
+    "cz": 1448.5,
+    "len": 18.9,
+    "wid": 13.4,
+    "heading": -9.7,
+    "y": 5.1,
+    "rise": 3.2,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -608.56,
+    "az": 1440.65,
+    "bx": -621.03,
+    "bz": 1438.55,
+    "out": [
+     0.166,
+     -0.986
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.1 m, top 8.3 m)"
+ },
+ "149328233": {
+  "type": "punched",
+  "frame": "#f0e9dd",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -642.27,
+    "cz": 1435.99,
+    "len": 14.8,
+    "wid": 9.7,
+    "heading": 170.9,
+    "y": 4.9,
+    "rise": 2.6,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -636.78,
+    "az": 1429.75,
+    "bx": -645.54,
+    "bz": 1428.38,
+    "out": [
+     0.155,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.9 m, top 7.5 m)"
+ },
+ "149328370": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -651.91,
+    "cz": 1434.19,
+    "len": 15.9,
+    "wid": 10.1,
+    "heading": -8.8,
+    "y": 5.1,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -646.18,
+    "az": 1427.45,
+    "bx": -655.34,
+    "bz": 1426.05,
+    "out": [
+     0.151,
+     -0.989
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.1 m, top 9.0 m)"
+ },
+ "149328630": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.7,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.7 m, top 10.4 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -669.67,
+    "cz": 1463.76,
+    "len": 13.9,
+    "wid": 12.8,
+    "heading": -104.0,
+    "y": 6.7,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "149328907": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 6.0,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -662.34,
+    "cz": 1479.59,
+    "len": 28.2,
+    "wid": 12.2,
+    "heading": 82.4,
+    "y": 6.0,
+    "rise": 2.9,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -649.81,
+    "az": 1487.04,
+    "bx": -664.51,
+    "bz": 1485.07,
+    "out": [
+     -0.133,
+     0.991
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.0 m, top 8.9 m)"
+ },
+ "149328908": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -606.64,
+    "cz": 1485.38,
+    "len": 15.2,
+    "wid": 12.4,
+    "heading": 81.6,
+    "y": 5.7,
+    "rise": 2.0,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -600.39,
+    "az": 1492.17,
+    "bx": -614.57,
+    "bz": 1490.07,
+    "out": [
+     -0.146,
+     0.989
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.7 m, top 7.7 m)"
+ },
+ "149328910": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "149328914": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -589.42,
+    "cz": 1482.88,
+    "len": 16.9,
+    "wid": 10.8,
+    "heading": -9.4,
+    "y": 4.6,
+    "rise": 2.3,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -595.65,
+    "az": 1490.01,
+    "bx": -585.82,
+    "bz": 1491.62,
+    "out": [
+     -0.162,
+     0.987
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.6 m, top 6.9 m)"
+ },
+ "149329111": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -577.32,
+    "cz": 1491.52,
+    "len": 14.4,
+    "wid": 10.1,
+    "heading": -9.9,
+    "y": 4.6,
+    "rise": 2.7,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -578.47,
+    "az": 1495.64,
+    "bx": -573.48,
+    "bz": 1496.5,
+    "out": [
+     -0.17,
+     0.985
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.6 m, top 7.3 m)"
+ },
+ "149329112": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -544.09,
+    "cz": 1497.1,
+    "len": 13.8,
+    "wid": 10.2,
+    "heading": 171.0,
+    "y": 5.4,
+    "rise": 2.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -549.76,
+    "az": 1502.77,
+    "bx": -540.46,
+    "bz": 1504.23,
+    "out": [
+     -0.155,
+     0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.4 m, top 7.8 m)"
+ },
+ "149329113": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -515.47,
+    "cz": 1499.55,
+    "len": 18.9,
+    "wid": 12.4,
+    "heading": 170.4,
+    "y": 5.8,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -511.27,
+    "az": 1509.42,
+    "bx": -522.69,
+    "bz": 1507.51,
+    "out": [
+     -0.165,
+     0.986
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.8 m, top 9.2 m)"
+ },
+ "149329114": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.3,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -565.98,
+    "cz": 1493.62,
+    "len": 14.1,
+    "wid": 9.8,
+    "heading": -9.1,
+    "y": 5.3,
+    "rise": 2.3,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -571.46,
+    "az": 1499.5,
+    "bx": -566.9,
+    "bz": 1500.23,
+    "out": [
+     -0.158,
+     0.987
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.3 m, top 7.6 m)"
+ },
+ "149329115": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -531.89,
+    "cz": 1498.1,
+    "len": 16.1,
+    "wid": 11.1,
+    "heading": 170.1,
+    "y": 4.2,
+    "rise": 3.1,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -528.1,
+    "az": 1506.48,
+    "bx": -538.3,
+    "bz": 1504.73,
+    "out": [
+     -0.169,
+     0.986
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.2 m, top 7.4 m)"
+ },
+ "149329116": {
+  "type": "punched",
+  "frame": "#e9e3d3",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.5,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -555.2,
+    "cz": 1495.13,
+    "len": 13.9,
+    "wid": 9.6,
+    "heading": -9.7,
+    "y": 5.5,
+    "rise": 2.1,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -560.66,
+    "az": 1500.85,
+    "bx": -551.96,
+    "bz": 1502.33,
+    "out": [
+     -0.168,
+     0.986
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.5 m, top 7.7 m)"
+ },
+ "158677556": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.0,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.0 m, top 14.6 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -687.93,
+    "cz": -283.66,
+    "len": 47.6,
+    "wid": 11.3,
+    "heading": -15.5,
+    "y": 9.0,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "159251399": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "186995048": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "187594109": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.8 m, top 13.7 m)"
+ },
+ "188543242": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "188544777": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "188544778": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "192901617": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "193427148": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "193427240": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.9,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.9 m, top 10.8 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -787.91,
+    "cz": 803.52,
+    "len": 46.0,
+    "wid": 20.9,
+    "heading": 121.2,
+    "y": 6.9,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "193427255": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 10.0,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 10.0 m, top 16.6 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -752.28,
+    "cz": 852.53,
+    "len": 37.2,
+    "wid": 20.8,
+    "heading": -59.1,
+    "y": 10.0,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "193427309": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.5,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.5 m, top 12.2 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -734.07,
+    "cz": 923.36,
+    "len": 32.2,
+    "wid": 30.2,
+    "heading": 31.2,
+    "y": 6.5,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "193430624": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 12.0,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 12.0 m, top 16.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -785.2,
+    "cz": 697.33,
+    "len": 27.4,
+    "wid": 13.5,
+    "heading": 30.9,
+    "y": 12.0,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "196033319": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "196033320": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -22.2,
+    "cz": -474.45,
+    "len": 13.1,
+    "wid": 8.6,
+    "heading": -109.6,
+    "y": 3.6,
+    "rise": 2.6,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -26.63,
+    "az": -480.19,
+    "bx": -29.29,
+    "bz": -472.81,
+    "out": [
+     -0.941,
+     -0.339
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.1 m, top 6.2 m)"
+ },
+ "196033321": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -14.0,
+    "cz": -506.11,
+    "len": 11.6,
+    "wid": 7.8,
+    "heading": -19.4,
+    "y": 3.9,
+    "rise": 3.4,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -15.52,
+    "az": -512.35,
+    "bx": -19.1,
+    "bz": -502.18,
+    "out": [
+     -0.943,
+     -0.332
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.9 m, top 8.3 m)"
+ },
+ "196033322": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -19.42,
+    "cz": -483.9,
+    "len": 12.0,
+    "wid": 8.3,
+    "heading": -108.7,
+    "y": 4.9,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -23.47,
+    "az": -489.25,
+    "bx": -25.92,
+    "bz": -482.12,
+    "out": [
+     -0.946,
+     -0.325
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.9 m, top 8.3 m)"
+ },
+ "196033323": {
+  "type": "punched",
+  "frame": "#f0e9dd",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 6.3,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -3.23,
+    "cz": -504.68,
+    "len": 11.5,
+    "wid": 11.0,
+    "heading": -2.5,
+    "y": 6.3,
+    "rise": 2.6,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": 1.79,
+    "az": -504.13,
+    "bx": 1.61,
+    "bz": -499.1,
+    "out": [
+     0.999,
+     0.036
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.3 m, top 8.9 m)"
+ },
+ "196033324": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -16.16,
+    "cz": -492.8,
+    "len": 12.5,
+    "wid": 9.1,
+    "heading": -110.8,
+    "y": 5.8,
+    "rise": 2.7,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -22.81,
+    "az": -491.14,
+    "bx": -20.16,
+    "bz": -498.73,
+    "out": [
+     -0.944,
+     -0.33
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.8 m, top 8.5 m)"
+ },
+ "196033325": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -21.52,
+    "cz": -463.15,
+    "len": 22.0,
+    "wid": 8.5,
+    "heading": 69.9,
+    "y": 4.2,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -30.13,
+    "az": -470.4,
+    "bx": -32.81,
+    "bz": -463.17,
+    "out": [
+     -0.938,
+     -0.348
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.2 m, top 7.6 m)"
+ },
+ "196033625": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.4,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.4 m, top 12.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 1.73,
+    "cz": -467.88,
+    "len": 16.9,
+    "wid": 10.5,
+    "heading": -90.6,
+    "y": 7.4,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "196033626": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "196033627": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.1,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.1 m, top 12.6 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -0.35,
+    "cz": -485.68,
+    "len": 23.4,
+    "wid": 12.1,
+    "heading": -163.0,
+    "y": 6.1,
+    "rise": 3.5,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "196033772": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "196033774": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "196949558": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "202504998": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 10.5,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 10.5 m, top 16.1 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 311.68,
+    "cz": -658.36,
+    "len": 25.6,
+    "wid": 20.4,
+    "heading": 16.4,
+    "y": 10.5,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "202505120": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "207415970": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "207415971": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "207416620": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "210903801": {
+  "type": "punched",
+  "frame": "#f0e9dd",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 496.24,
+    "cz": -742.44,
+    "len": 13.9,
+    "wid": 9.5,
+    "heading": -139.3,
+    "y": 5.8,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": 488.66,
+    "az": -744.55,
+    "bx": 495.31,
+    "bz": -750.19,
+    "out": [
+     -0.647,
+     -0.763
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.8 m, top 9.4 m)"
+ },
+ "232395376": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.5,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -680.57,
+    "cz": 1507.13,
+    "len": 16.3,
+    "wid": 10.7,
+    "heading": 80.4,
+    "y": 4.5,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -672.13,
+    "az": 1503.55,
+    "bx": -687.35,
+    "bz": 1500.98,
+    "out": [
+     0.166,
+     -0.986
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.5 m, top 8.1 m)"
+ },
+ "232395390": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -685.3,
+    "cz": 1519.58,
+    "len": 16.1,
+    "wid": 11.8,
+    "heading": 82.2,
+    "y": 4.6,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -692.11,
+    "az": 1513.1,
+    "bx": -693.61,
+    "bz": 1524.01,
+    "out": [
+     -0.991,
+     -0.136
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.6 m, top 8.1 m)"
+ },
+ "232395391": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.0,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -687.7,
+    "cz": 1533.21,
+    "len": 17.7,
+    "wid": 9.1,
+    "heading": 81.1,
+    "y": 4.0,
+    "rise": 3.1,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -695.42,
+    "az": 1527.83,
+    "bx": -696.7,
+    "bz": 1535.98,
+    "out": [
+     -0.988,
+     -0.155
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.0 m, top 7.0 m)"
+ },
+ "232395393": {
+  "type": "punched",
+  "frame": "#f0e9dd",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -686.97,
+    "cz": 1544.46,
+    "len": 14.4,
+    "wid": 12.3,
+    "heading": 80.7,
+    "y": 5.1,
+    "rise": 2.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -694.64,
+    "az": 1549.06,
+    "bx": -692.75,
+    "bz": 1537.67,
+    "out": [
+     -0.987,
+     -0.164
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.1 m, top 7.4 m)"
+ },
+ "232395559": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -691.02,
+    "cz": 1559.51,
+    "len": 30.7,
+    "wid": 14.5,
+    "heading": 75.5,
+    "y": 4.4,
+    "rise": 3.4,
+    "key": "brickRed"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.4 m, top 8.7 m)"
+ },
+ "232397371": {
+  "type": "punched",
+  "frame": "#e9e3d3",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -448.24,
+    "cz": 1552.87,
+    "len": 18.0,
+    "wid": 14.4,
+    "heading": 169.9,
+    "y": 3.7,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -442.71,
+    "az": 1560.69,
+    "bx": -440.06,
+    "bz": 1545.83,
+    "out": [
+     0.984,
+     0.176
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.7 m, top 7.7 m)"
+ },
+ "232398686": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "232398687": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.2,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.2 m, top 12.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -502.24,
+    "cz": 1544.95,
+    "len": 24.1,
+    "wid": 19.3,
+    "heading": -99.5,
+    "y": 9.2,
+    "rise": 2.7,
+    "key": "steel"
+   }
+  ]
+ },
+ "232398688": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -477.3,
+    "cz": 1545.75,
+    "len": 16.5,
+    "wid": 13.5,
+    "heading": 171.0,
+    "y": 3.9,
+    "rise": 3.1,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -480.37,
+    "az": 1537.35,
+    "bx": -471.99,
+    "bz": 1538.65,
+    "out": [
+     0.153,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.9 m, top 7.1 m)"
+ },
+ "232398691": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "232398730": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -538.17,
+    "cz": 1536.37,
+    "len": 17.9,
+    "wid": 13.1,
+    "heading": -8.4,
+    "y": 4.4,
+    "rise": 2.9,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -532.72,
+    "az": 1528.66,
+    "bx": -541.24,
+    "bz": 1527.25,
+    "out": [
+     0.163,
+     -0.987
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.4 m, top 7.3 m)"
+ },
+ "232398731": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "232398732": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.3,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -568.45,
+    "cz": 1532.89,
+    "len": 18.8,
+    "wid": 12.4,
+    "heading": -9.0,
+    "y": 4.3,
+    "rise": 2.8,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -561.33,
+    "az": 1524.93,
+    "bx": -572.76,
+    "bz": 1523.13,
+    "out": [
+     0.156,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.3 m, top 7.1 m)"
+ },
+ "232398875": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.0,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -582.38,
+    "cz": 1525.45,
+    "len": 15.0,
+    "wid": 15.0,
+    "heading": 170.8,
+    "y": 4.0,
+    "rise": 3.4,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -574.25,
+    "az": 1519.57,
+    "bx": -588.24,
+    "bz": 1517.34,
+    "out": [
+     0.157,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.0 m, top 8.2 m)"
+ },
+ "232398876": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.5,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -597.17,
+    "cz": 1525.94,
+    "len": 19.2,
+    "wid": 13.5,
+    "heading": 170.9,
+    "y": 4.5,
+    "rise": 3.4,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -589.43,
+    "az": 1517.88,
+    "bx": -602.0,
+    "bz": 1515.89,
+    "out": [
+     0.156,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.5 m, top 8.5 m)"
+ },
+ "232398877": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -612.98,
+    "cz": 1523.98,
+    "len": 21.5,
+    "wid": 9.9,
+    "heading": -9.2,
+    "y": 4.8,
+    "rise": 3.2,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -606.84,
+    "az": 1514.47,
+    "bx": -615.81,
+    "bz": 1513.05,
+    "out": [
+     0.156,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.8 m, top 8.1 m)"
+ },
+ "232398879": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -629.21,
+    "cz": 1520.45,
+    "len": 19.8,
+    "wid": 9.9,
+    "heading": 170.4,
+    "y": 4.4,
+    "rise": 3.0,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -623.62,
+    "az": 1514.64,
+    "bx": -628.33,
+    "bz": 1513.82,
+    "out": [
+     0.172,
+     -0.985
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.4 m, top 7.3 m)"
+ },
+ "232398880": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -655.04,
+    "cz": 1511.96,
+    "len": 12.7,
+    "wid": 11.1,
+    "heading": 170.7,
+    "y": 4.1,
+    "rise": 2.9,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -648.99,
+    "az": 1506.92,
+    "bx": -659.17,
+    "bz": 1505.27,
+    "out": [
+     0.16,
+     -0.987
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.1 m, top 7.0 m)"
+ },
+ "232398881": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.3,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -641.74,
+    "cz": 1515.13,
+    "len": 13.7,
+    "wid": 11.0,
+    "heading": -9.1,
+    "y": 4.3,
+    "rise": 2.8,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -635.7,
+    "az": 1509.56,
+    "bx": -645.75,
+    "bz": 1507.97,
+    "out": [
+     0.156,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.3 m, top 7.1 m)"
+ },
+ "235566780": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.5,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.5 m, top 17.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 454.86,
+    "cz": -778.37,
+    "len": 40.0,
+    "wid": 14.1,
+    "heading": -49.5,
+    "y": 9.5,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "235566783": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.8 m, top 18.7 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 448.87,
+    "cz": -810.37,
+    "len": 33.4,
+    "wid": 15.6,
+    "heading": 81.1,
+    "y": 9.8,
+    "rise": 3.5,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "235566785": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.7,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 8.7 m, top 15.5 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 436.81,
+    "cz": -790.65,
+    "len": 18.6,
+    "wid": 13.0,
+    "heading": 170.5,
+    "y": 8.7,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "235567867": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.6,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.6 m, top 11.2 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 482.37,
+    "cz": -774.36,
+    "len": 17.9,
+    "wid": 9.4,
+    "heading": 40.6,
+    "y": 7.6,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "235567872": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.5,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.5 m, top 9.9 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 476.93,
+    "cz": -765.92,
+    "len": 15.1,
+    "wid": 8.5,
+    "heading": 42.1,
+    "y": 7.5,
+    "rise": 2.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "237757457": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "245907407": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.6,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 8.6 m, top 16.2 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 23.07,
+    "cz": -649.39,
+    "len": 25.9,
+    "wid": 13.5,
+    "heading": 85.7,
+    "y": 8.6,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "245907555": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.3,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.3 m, top 13.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 25.77,
+    "cz": -617.96,
+    "len": 32.9,
+    "wid": 16.3,
+    "heading": 94.0,
+    "y": 7.3,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "245907556": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.2,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.2 m, top 10.7 m)"
+ },
+ "248759626": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -12.76,
+    "cz": -594.23,
+    "len": 12.2,
+    "wid": 10.1,
+    "heading": -92.7,
+    "y": 4.9,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -6.84,
+    "az": -598.6,
+    "bx": -7.28,
+    "bz": -589.32,
+    "out": [
+     0.999,
+     0.047
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.9 m, top 9.3 m)"
+ },
+ "248759735": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -14.65,
+    "cz": -583.47,
+    "len": 15.6,
+    "wid": 9.7,
+    "heading": 88.8,
+    "y": 5.4,
+    "rise": 3.3,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -17.89,
+    "az": -587.99,
+    "bx": -18.01,
+    "bz": -582.46,
+    "out": [
+     -1.0,
+     -0.022
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.4 m, top 8.7 m)"
+ },
+ "248759826": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.6,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.6 m, top 10.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -14.52,
+    "cz": -573.92,
+    "len": 15.6,
+    "wid": 8.6,
+    "heading": -91.3,
+    "y": 7.6,
+    "rise": 2.6,
+    "key": "steel"
+   }
+  ]
+ },
+ "248759907": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -12.95,
+    "cz": -564.09,
+    "len": 12.9,
+    "wid": 9.9,
+    "heading": -91.2,
+    "y": 4.9,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -6.99,
+    "az": -559.42,
+    "bx": -6.8,
+    "bz": -568.5,
+    "out": [
+     1.0,
+     0.021
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.9 m, top 8.8 m)"
+ },
+ "248759930": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -15.27,
+    "cz": -553.96,
+    "len": 18.0,
+    "wid": 9.9,
+    "heading": 89.3,
+    "y": 5.1,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -6.64,
+    "az": -558.4,
+    "bx": -6.75,
+    "bz": -549.3,
+    "out": [
+     1.0,
+     0.012
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.1 m, top 8.7 m)"
+ },
+ "281074163": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "281074164": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "281074165": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.6,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.6 m, top 13.5 m)"
+ },
+ "353808662": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 12.4,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 12.4 m, top 19.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 757.7,
+    "cz": 1508.91,
+    "len": 31.3,
+    "wid": 18.9,
+    "heading": 84.7,
+    "y": 12.4,
+    "rise": 3.5,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "353808663": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 10.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 10.8 m, top 16.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 796.55,
+    "cz": 1492.38,
+    "len": 24.3,
+    "wid": 13.5,
+    "heading": 82.5,
+    "y": 10.8,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "354418488": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.6,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.6 m, top 9.4 m)"
+ },
+ "354418489": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "354418492": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "369314767": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "482249755": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -771.16,
+    "cz": -552.13,
+    "len": 15.0,
+    "wid": 6.8,
+    "heading": 10.8,
+    "y": 3.6,
+    "rise": 1.9,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -769.56,
+    "az": -559.66,
+    "bx": -766.88,
+    "bz": -545.71,
+    "out": [
+     0.982,
+     -0.189
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.3 m, top 3.7 m)"
+ },
+ "507309965": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "516734883": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.3,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.3 m, top 11.1 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 460.81,
+    "cz": -880.39,
+    "len": 13.1,
+    "wid": 10.4,
+    "heading": 48.7,
+    "y": 6.3,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "516734884": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.7,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.7 m, top 12.2 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 472.79,
+    "cz": -867.56,
+    "len": 12.2,
+    "wid": 8.5,
+    "heading": 49.6,
+    "y": 7.7,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "526615873": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 6.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -811.72,
+    "cz": 1294.99,
+    "len": 18.8,
+    "wid": 9.4,
+    "heading": 120.7,
+    "y": 6.4,
+    "rise": 2.8,
+    "key": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.4 m, top 9.1 m)"
+ },
+ "526615874": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -803.73,
+    "cz": 1305.33,
+    "len": 15.2,
+    "wid": 10.9,
+    "heading": -59.3,
+    "y": 3.7,
+    "rise": 2.7,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -807.28,
+    "az": 1313.32,
+    "bx": -812.49,
+    "bz": 1304.64,
+    "out": [
+     -0.857,
+     0.515
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.7 m, top 6.4 m)"
+ },
+ "526615875": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -797.47,
+    "cz": 1315.39,
+    "len": 17.6,
+    "wid": 10.0,
+    "heading": -59.3,
+    "y": 3.6,
+    "rise": 3.0,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -802.31,
+    "az": 1323.58,
+    "bx": -807.02,
+    "bz": 1315.73,
+    "out": [
+     -0.857,
+     0.514
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.5 m, top 6.6 m)"
+ },
+ "526615876": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -789.14,
+    "cz": 1323.65,
+    "len": 21.1,
+    "wid": 9.3,
+    "heading": -59.3,
+    "y": 3.9,
+    "rise": 3.1,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -795.68,
+    "az": 1332.46,
+    "bx": -800.05,
+    "bz": 1325.2,
+    "out": [
+     -0.857,
+     0.516
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.9 m, top 7.1 m)"
+ },
+ "526615877": {
+  "type": "punched",
+  "frame": "#f0e9dd",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -784.82,
+    "cz": 1333.84,
+    "len": 17.7,
+    "wid": 9.3,
+    "heading": 120.7,
+    "y": 4.2,
+    "rise": 3.1,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -789.86,
+    "az": 1341.76,
+    "bx": -794.23,
+    "bz": 1334.5,
+    "out": [
+     -0.857,
+     0.516
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.2 m, top 7.2 m)"
+ },
+ "526615878": {
+  "type": "punched",
+  "frame": "#e9e3d3",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -781.44,
+    "cz": 1342.19,
+    "len": 16.8,
+    "wid": 8.9,
+    "heading": 120.7,
+    "y": 4.8,
+    "rise": 2.6,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -786.21,
+    "az": 1349.73,
+    "bx": -790.39,
+    "bz": 1342.78,
+    "out": [
+     -0.857,
+     0.515
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.8 m, top 7.4 m)"
+ },
+ "526615879": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -774.03,
+    "cz": 1350.68,
+    "len": 19.5,
+    "wid": 9.5,
+    "heading": 120.7,
+    "y": 4.1,
+    "rise": 2.1,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -779.83,
+    "az": 1359.16,
+    "bx": -784.29,
+    "bz": 1351.73,
+    "out": [
+     -0.857,
+     0.515
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.1 m, top 6.2 m)"
+ },
+ "526615880": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.6,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.6 m, top 9.8 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -756.87,
+    "cz": 1335.23,
+    "len": 17.8,
+    "wid": 12.5,
+    "heading": 31.0,
+    "y": 6.6,
+    "rise": 3.2,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "526615881": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "526615882": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -785.16,
+    "cz": 1283.45,
+    "len": 21.5,
+    "wid": 10.2,
+    "heading": -149.0,
+    "y": 4.2,
+    "rise": 3.0,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -794.5,
+    "az": 1277.0,
+    "bx": -786.44,
+    "bz": 1272.23,
+    "out": [
+     -0.509,
+     -0.861
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.2 m, top 7.2 m)"
+ },
+ "526615886": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.2,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 8.2 m, top 10.5 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -730.58,
+    "cz": 1318.98,
+    "len": 19.6,
+    "wid": 13.0,
+    "heading": 120.7,
+    "y": 8.2,
+    "rise": 2.3,
+    "key": "steel"
+   }
+  ]
+ },
+ "526615887": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.5,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 8.5 m, top 12.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -716.34,
+    "cz": 1328.32,
+    "len": 23.9,
+    "wid": 10.1,
+    "heading": 120.7,
+    "y": 8.5,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "526615888": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.3,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -761.4,
+    "cz": 1358.67,
+    "len": 25.2,
+    "wid": 16.4,
+    "heading": 120.7,
+    "y": 4.3,
+    "rise": 3.4,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -753.56,
+    "az": 1348.16,
+    "bx": -746.94,
+    "bz": 1359.18,
+    "out": [
+     0.857,
+     -0.515
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.3 m, top 9.4 m)"
+ },
+ "526615892": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.5,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.5 m, top 9.8 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -681.44,
+    "cz": 1383.16,
+    "len": 20.6,
+    "wid": 13.9,
+    "heading": 120.7,
+    "y": 6.5,
+    "rise": 3.2,
+    "key": "steel"
+   }
+  ]
+ },
+ "526615893": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "526615902": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.1,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.1 m, top 13.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -813.67,
+    "cz": 1370.49,
+    "len": 20.4,
+    "wid": 15.7,
+    "heading": -149.4,
+    "y": 9.1,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "526615903": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "526615904": {
+  "type": "punched",
+  "frame": "#e9e3d3",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -825.62,
+    "cz": 1347.13,
+    "len": 18.1,
+    "wid": 9.7,
+    "heading": 120.3,
+    "y": 5.2,
+    "rise": 2.6,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -820.45,
+    "az": 1338.97,
+    "bx": -815.93,
+    "bz": 1346.61,
+    "out": [
+     0.861,
+     -0.509
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.2 m, top 7.8 m)"
+ },
+ "526615905": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "526615909": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.1,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.1 m, top 11.7 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -836.27,
+    "cz": 1251.21,
+    "len": 37.4,
+    "wid": 15.5,
+    "heading": -148.1,
+    "y": 7.1,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "526615911": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "526615912": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "526615914": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "526615918": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.1,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.1 m, top 12.6 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -828.54,
+    "cz": 1141.57,
+    "len": 20.4,
+    "wid": 16.6,
+    "heading": -58.4,
+    "y": 6.1,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "526615919": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.0,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.0 m, top 14.5 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -847.08,
+    "cz": 1151.43,
+    "len": 19.6,
+    "wid": 11.2,
+    "heading": 31.9,
+    "y": 9.0,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "526615922": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.1,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.1 m, top 12.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -836.15,
+    "cz": 1122.88,
+    "len": 19.8,
+    "wid": 12.1,
+    "heading": 31.9,
+    "y": 7.1,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "526615923": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "526746130": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -825.87,
+    "cz": 1454.57,
+    "len": 28.1,
+    "wid": 17.2,
+    "heading": -9.1,
+    "y": 4.7,
+    "rise": 3.4,
+    "key": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.7 m, top 9.3 m)"
+ },
+ "526746131": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -841.46,
+    "cz": 1457.44,
+    "len": 26.3,
+    "wid": 10.4,
+    "heading": 170.9,
+    "y": 4.6,
+    "rise": 3.4,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -838.74,
+    "az": 1470.8,
+    "bx": -848.22,
+    "bz": 1469.29,
+    "out": [
+     -0.157,
+     0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.6 m, top 8.7 m)"
+ },
+ "526746137": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 6.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -716.5,
+    "cz": 1421.4,
+    "len": 33.0,
+    "wid": 13.6,
+    "heading": 80.7,
+    "y": 6.4,
+    "rise": 2.5,
+    "key": "paleRoof"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.4 m, top 9.0 m)"
+ },
+ "526746139": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.6,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.6 m, top 9.7 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -717.07,
+    "cz": 1438.5,
+    "len": 25.2,
+    "wid": 10.6,
+    "heading": -99.3,
+    "y": 6.6,
+    "rise": 3.1,
+    "key": "steel"
+   }
+  ]
+ },
+ "526746140": {
+  "type": "punched",
+  "frame": "#f0e9dd",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -717.73,
+    "cz": 1448.89,
+    "len": 19.3,
+    "wid": 9.8,
+    "heading": 80.7,
+    "y": 5.7,
+    "rise": 2.6,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -707.87,
+    "az": 1445.93,
+    "bx": -709.35,
+    "bz": 1454.85,
+    "out": [
+     0.987,
+     0.164
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.7 m, top 8.3 m)"
+ },
+ "526746142": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -720.59,
+    "cz": 1459.74,
+    "len": 17.2,
+    "wid": 10.2,
+    "heading": 80.7,
+    "y": 4.2,
+    "rise": 3.4,
+    "key": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.2 m, top 7.7 m)"
+ },
+ "526746156": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -797.83,
+    "cz": 1523.37,
+    "len": 21.4,
+    "wid": 15.4,
+    "heading": -99.8,
+    "y": 4.9,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -807.83,
+    "az": 1520.64,
+    "bx": -806.74,
+    "bz": 1514.44,
+    "out": [
+     -0.985,
+     -0.173
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.9 m, top 8.7 m)"
+ },
+ "526746158": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -802.27,
+    "cz": 1543.25,
+    "len": 17.1,
+    "wid": 16.1,
+    "heading": -6.2,
+    "y": 3.6,
+    "rise": 2.9,
+    "key": "brickRed"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.4 m, top 6.5 m)"
+ },
+ "526746169": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 7.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "verandah",
+    "ax": -819.07,
+    "az": 1567.33,
+    "bx": -818.57,
+    "bz": 1562.74,
+    "out": [
+     -0.994,
+     -0.108
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.2 m, top 9.5 m)"
+ },
+ "526746181": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "526746182": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.1,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.1 m, top 10.2 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -846.72,
+    "cz": 1522.09,
+    "len": 18.5,
+    "wid": 12.3,
+    "heading": -99.0,
+    "y": 6.1,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "526746183": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -835.95,
+    "cz": 1506.41,
+    "len": 17.2,
+    "wid": 12.8,
+    "heading": 170.9,
+    "y": 4.6,
+    "rise": 2.4,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -828.7,
+    "az": 1499.26,
+    "bx": -830.52,
+    "bz": 1510.59,
+    "out": [
+     0.987,
+     0.159
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.6 m, top 7.1 m)"
+ },
+ "526746218": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -845.43,
+    "cz": 1406.0,
+    "len": 20.4,
+    "wid": 9.8,
+    "heading": 170.9,
+    "y": 4.9,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -848.29,
+    "az": 1395.61,
+    "bx": -839.45,
+    "bz": 1397.01,
+    "out": [
+     0.156,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.9 m, top 8.6 m)"
+ },
+ "526746219": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 6.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -833.46,
+    "cz": 1408.59,
+    "len": 22.2,
+    "wid": 10.1,
+    "heading": -9.1,
+    "y": 6.1,
+    "rise": 2.9,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -836.35,
+    "az": 1397.32,
+    "bx": -827.19,
+    "bz": 1398.77,
+    "out": [
+     0.156,
+     -0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.1 m, top 9.1 m)"
+ },
+ "526746220": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.4,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 8.4 m, top 13.7 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -815.29,
+    "cz": 1428.25,
+    "len": 25.5,
+    "wid": 14.2,
+    "heading": 81.0,
+    "y": 8.4,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "526746221": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "526746222": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "528930767": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "528930768": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "537816018": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.3,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.3 m, top 12.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -300.36,
+    "cz": -827.8,
+    "len": 32.7,
+    "wid": 15.5,
+    "heading": 170.2,
+    "y": 7.3,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "537816085": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.8 m, top 11.7 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -263.95,
+    "cz": -804.4,
+    "len": 40.6,
+    "wid": 14.2,
+    "heading": 67.3,
+    "y": 7.8,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "537816865": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 13.7,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 13.7 m, top 19.5 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -312.2,
+    "cz": -853.9,
+    "len": 52.8,
+    "wid": 15.2,
+    "heading": -9.8,
+    "y": 13.7,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "537816878": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "537816899": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.4,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.4 m, top 10.2 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -169.19,
+    "cz": -638.81,
+    "len": 15.5,
+    "wid": 10.4,
+    "heading": 161.3,
+    "y": 7.4,
+    "rise": 2.8,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "537816909": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.7,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.7 m, top 10.8 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -163.93,
+    "cz": -655.86,
+    "len": 15.9,
+    "wid": 10.2,
+    "heading": -18.7,
+    "y": 7.7,
+    "rise": 3.1,
+    "key": "steel"
+   }
+  ]
+ },
+ "537816913": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -129.98,
+    "cz": -714.84,
+    "len": 16.4,
+    "wid": 12.4,
+    "heading": 70.3,
+    "y": 4.6,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -135.37,
+    "az": -722.93,
+    "bx": -139.28,
+    "bz": -712.0,
+    "out": [
+     -0.942,
+     -0.337
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.6 m, top 8.3 m)"
+ },
+ "537816939": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.5,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.5 m, top 11.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -114.92,
+    "cz": -740.27,
+    "len": 13.9,
+    "wid": 13.6,
+    "heading": -19.9,
+    "y": 6.5,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "571124327": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -97.72,
+    "cz": -564.04,
+    "len": 22.7,
+    "wid": 8.6,
+    "heading": 69.1,
+    "y": 3.8,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -88.91,
+    "az": -556.5,
+    "bx": -86.1,
+    "bz": -563.76,
+    "out": [
+     0.933,
+     0.361
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.8 m, top 7.6 m)"
+ },
+ "571124371": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -93.4,
+    "cz": -573.46,
+    "len": 19.4,
+    "wid": 9.0,
+    "heading": 69.0,
+    "y": 5.1,
+    "rise": 3.1,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -83.26,
+    "az": -573.94,
+    "bx": -86.22,
+    "bz": -566.33,
+    "out": [
+     0.932,
+     0.363
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.1 m, top 8.2 m)"
+ },
+ "571124612": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.3,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -90.3,
+    "cz": -582.34,
+    "len": 18.5,
+    "wid": 9.4,
+    "heading": -111.1,
+    "y": 4.3,
+    "rise": 3.3,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -83.63,
+    "az": -575.19,
+    "bx": -80.51,
+    "bz": -583.15,
+    "out": [
+     0.931,
+     0.365
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.3 m, top 7.6 m)"
+ },
+ "571124613": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.8 m, top 10.4 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -78.76,
+    "cz": -608.88,
+    "len": 14.1,
+    "wid": 10.0,
+    "heading": 70.3,
+    "y": 7.8,
+    "rise": 2.6,
+    "key": "steel"
+   }
+  ]
+ },
+ "571124614": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.4,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.4 m, top 9.9 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -78.32,
+    "cz": -619.36,
+    "len": 21.5,
+    "wid": 9.4,
+    "heading": 70.0,
+    "y": 7.4,
+    "rise": 2.5,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "571124615": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -88.08,
+    "cz": -601.28,
+    "len": 17.0,
+    "wid": 10.5,
+    "heading": 71.1,
+    "y": 4.9,
+    "rise": 2.7,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -79.41,
+    "az": -601.6,
+    "bx": -81.98,
+    "bz": -594.11,
+    "out": [
+     0.946,
+     0.325
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.9 m, top 7.6 m)"
+ },
+ "571124616": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -86.85,
+    "cz": -590.87,
+    "len": 18.9,
+    "wid": 8.3,
+    "heading": 69.3,
+    "y": 4.6,
+    "rise": 3.4,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -79.76,
+    "az": -584.16,
+    "bx": -77.06,
+    "bz": -591.21,
+    "out": [
+     0.934,
+     0.358
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.6 m, top 8.6 m)"
+ },
+ "571180166": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -72.74,
+    "cz": -628.07,
+    "len": 15.9,
+    "wid": 9.7,
+    "heading": 70.7,
+    "y": 5.8,
+    "rise": 2.2,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -64.13,
+    "az": -629.79,
+    "bx": -67.13,
+    "bz": -621.36,
+    "out": [
+     0.942,
+     0.335
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.8 m, top 8.0 m)"
+ },
+ "571180167": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -70.97,
+    "cz": -639.47,
+    "len": 20.0,
+    "wid": 10.9,
+    "heading": 71.4,
+    "y": 4.9,
+    "rise": 2.9,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -60.26,
+    "az": -641.19,
+    "bx": -63.52,
+    "bz": -631.63,
+    "out": [
+     0.946,
+     0.323
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.9 m, top 7.9 m)"
+ },
+ "571180168": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "571180171": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "572750477": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -39.69,
+    "cz": -628.89,
+    "len": 21.4,
+    "wid": 13.0,
+    "heading": -107.8,
+    "y": 4.8,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -28.82,
+    "az": -629.04,
+    "bx": -31.79,
+    "bz": -619.95,
+    "out": [
+     0.951,
+     0.311
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.8 m, top 8.6 m)"
+ },
+ "572750478": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -43.16,
+    "cz": -617.28,
+    "len": 20.4,
+    "wid": 9.8,
+    "heading": 69.9,
+    "y": 5.4,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -32.4,
+    "az": -618.15,
+    "bx": -35.55,
+    "bz": -609.68,
+    "out": [
+     0.937,
+     0.349
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.4 m, top 8.8 m)"
+ },
+ "572750479": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.3,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.3 m, top 13.7 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -45.56,
+    "cz": -607.56,
+    "len": 21.6,
+    "wid": 8.4,
+    "heading": -109.6,
+    "y": 7.3,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "572750480": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 10.3,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.8 m, top 10.8 m)"
+ },
+ "572750481": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.6,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.6 m, top 12.4 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -53.72,
+    "cz": -577.21,
+    "len": 26.8,
+    "wid": 26.1,
+    "heading": -109.8,
+    "y": 7.6,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "589393174": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 2.7 m, top 2.8 m)"
+ },
+ "626313405": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "683331931": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "697527035": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "697527036": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "697527037": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.8 m, top 11.6 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -121.67,
+    "cz": -830.33,
+    "len": 16.0,
+    "wid": 9.4,
+    "heading": -99.9,
+    "y": 6.8,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "697527038": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 6.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -125.31,
+    "cz": -819.95,
+    "len": 21.2,
+    "wid": 10.2,
+    "heading": 80.7,
+    "y": 6.1,
+    "rise": 2.6,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -116.02,
+    "az": -813.65,
+    "bx": -114.49,
+    "bz": -822.96,
+    "out": [
+     0.987,
+     0.162
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.1 m, top 8.8 m)"
+ },
+ "746507951": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.7,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.7 m, top 18.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 17.95,
+    "cz": -805.89,
+    "len": 27.5,
+    "wid": 15.8,
+    "heading": 80.4,
+    "y": 9.7,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "746507953": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 13.1,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 13.1 m, top 21.4 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 20.54,
+    "cz": -833.42,
+    "len": 34.4,
+    "wid": 19.3,
+    "heading": 81.3,
+    "y": 13.1,
+    "rise": 3.5,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "746535271": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "746535287": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.4,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.4 m, top 10.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 271.46,
+    "cz": -828.16,
+    "len": 24.8,
+    "wid": 16.8,
+    "heading": 76.3,
+    "y": 7.4,
+    "rise": 2.8,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "746535288": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.3,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.3 m, top 10.6 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 218.93,
+    "cz": -802.74,
+    "len": 35.8,
+    "wid": 15.0,
+    "heading": -99.9,
+    "y": 6.3,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "746535289": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "746535290": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "746535291": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "746535292": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "746535294": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1012215755": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1012215756": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1041854192": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1086126884": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1210526657": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1210526678": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1210526679": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1210910990": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1305250927": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.3,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.3 m, top 12.4 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -50.37,
+    "cz": -474.29,
+    "len": 27.9,
+    "wid": 15.0,
+    "heading": 158.5,
+    "y": 7.3,
+    "rise": 3.5,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "1305250928": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.3,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -41.1,
+    "cz": -492.11,
+    "len": 14.5,
+    "wid": 8.0,
+    "heading": -109.7,
+    "y": 5.3,
+    "rise": 2.2,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -33.45,
+    "az": -493.2,
+    "bx": -35.91,
+    "bz": -486.41,
+    "out": [
+     0.94,
+     0.341
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.3 m, top 7.5 m)"
+ },
+ "1305250929": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -39.65,
+    "cz": -501.18,
+    "len": 17.2,
+    "wid": 8.5,
+    "heading": 69.4,
+    "y": 3.7,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -30.6,
+    "az": -501.92,
+    "bx": -33.35,
+    "bz": -494.69,
+    "out": [
+     0.935,
+     0.356
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.7 m, top 7.5 m)"
+ },
+ "1305250930": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -37.28,
+    "cz": -510.74,
+    "len": 20.0,
+    "wid": 8.1,
+    "heading": -110.4,
+    "y": 5.9,
+    "rise": 2.9,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -27.03,
+    "az": -510.81,
+    "bx": -29.59,
+    "bz": -504.0,
+    "out": [
+     0.936,
+     0.352
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.9 m, top 8.8 m)"
+ },
+ "1305250931": {
+  "type": "punched",
+  "frame": "#e9e3d3",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -33.04,
+    "cz": -520.29,
+    "len": 19.4,
+    "wid": 7.9,
+    "heading": 68.9,
+    "y": 5.4,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -25.67,
+    "az": -513.65,
+    "bx": -23.09,
+    "bz": -520.23,
+    "out": [
+     0.931,
+     0.365
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.4 m, top 9.1 m)"
+ },
+ "1305250932": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.7,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.7 m, top 9.8 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -28.51,
+    "cz": -527.82,
+    "len": 15.7,
+    "wid": 8.5,
+    "heading": 68.0,
+    "y": 6.7,
+    "rise": 3.2,
+    "key": "steel"
+   }
+  ]
+ },
+ "1305255902": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1305255903": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.3,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.3 m, top 17.3 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -82.33,
+    "cz": -817.36,
+    "len": 31.7,
+    "wid": 19.9,
+    "heading": 79.6,
+    "y": 6.3,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "1305255904": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 12.9,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 12.1 m, top 13.7 m)"
+ },
+ "1305255905": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.9,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.9 m, top 13.5 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -88.39,
+    "cz": -779.09,
+    "len": 19.3,
+    "wid": 9.5,
+    "heading": 171.2,
+    "y": 9.9,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "1305255906": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.9,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.9 m, top 9.8 m)"
+ },
+ "1305255907": {
+  "type": "punched",
+  "frame": "#8f5d45",
+  "accent": "#e6ddcc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.3,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.3 m, top 11.5 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -69.54,
+    "cz": -723.72,
+    "len": 23.6,
+    "wid": 13.8,
+    "heading": -19.8,
+    "y": 7.3,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "1305255908": {
+  "type": "punched",
+  "frame": "#f0e9dd",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -101.54,
+    "cz": -704.49,
+    "len": 15.3,
+    "wid": 10.0,
+    "heading": 70.8,
+    "y": 5.6,
+    "rise": 2.0,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -93.17,
+    "az": -706.45,
+    "bx": -96.23,
+    "bz": -697.76,
+    "out": [
+     0.943,
+     0.332
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.6 m, top 7.6 m)"
+ },
+ "1305255909": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1305255912": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.8 m, top 8.7 m)"
+ },
+ "1305255915": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1363710798": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.6,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.6 m, top 23.6 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 482.43,
+    "cz": -888.31,
+    "len": 27.9,
+    "wid": 19.5,
+    "heading": -131.4,
+    "y": 9.6,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "1363710799": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 8.8 m, top 23.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 510.83,
+    "cz": -878.82,
+    "len": 27.9,
+    "wid": 19.7,
+    "heading": 138.8,
+    "y": 8.8,
+    "rise": 3.5,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "1363710802": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.5,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.5 m, top 12.9 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 443.84,
+    "cz": -863.53,
+    "len": 32.8,
+    "wid": 9.4,
+    "heading": -41.0,
+    "y": 6.5,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "1363710803": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.0,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.0 m, top 14.9 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 458.87,
+    "cz": -852.31,
+    "len": 23.6,
+    "wid": 19.1,
+    "heading": -41.8,
+    "y": 7.0,
+    "rise": 3.5,
+    "key": "paleRoof"
+   }
+  ]
+ },
+ "1365008209": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1365718020": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.2,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.2 m, top 13.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -121.93,
+    "cz": -575.76,
+    "len": 17.1,
+    "wid": 13.9,
+    "heading": 160.8,
+    "y": 7.2,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "1365718021": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -114.14,
+    "cz": -604.17,
+    "len": 11.6,
+    "wid": 11.3,
+    "heading": 70.7,
+    "y": 3.6,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -117.67,
+    "az": -610.22,
+    "bx": -120.94,
+    "bz": -601.02,
+    "out": [
+     -0.942,
+     -0.335
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.4 m, top 7.7 m)"
+ },
+ "1365718022": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -110.66,
+    "cz": -618.73,
+    "len": 14.7,
+    "wid": 9.8,
+    "heading": -19.3,
+    "y": 3.6,
+    "rise": 2.3,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -112.63,
+    "az": -626.73,
+    "bx": -117.2,
+    "bz": -613.67,
+    "out": [
+     -0.944,
+     -0.33
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.6 m, top 5.9 m)"
+ },
+ "1365718023": {
+  "type": "punched",
+  "frame": "#c9b48e",
+  "accent": "#efe9dc",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.2,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 8.2 m, top 11.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -102.42,
+    "cz": -634.24,
+    "len": 14.9,
+    "wid": 13.4,
+    "heading": -19.1,
+    "y": 8.2,
+    "rise": 2.8,
+    "key": "steel"
+   }
+  ]
+ },
+ "1365718024": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.0,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -98.92,
+    "cz": -646.52,
+    "len": 11.1,
+    "wid": 8.4,
+    "heading": -108.5,
+    "y": 5.0,
+    "rise": 2.7,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -105.01,
+    "az": -644.53,
+    "bx": -102.56,
+    "bz": -651.77,
+    "out": [
+     -0.947,
+     -0.321
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.0 m, top 7.6 m)"
+ },
+ "1365718026": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1365718027": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -119.71,
+    "cz": -654.02,
+    "len": 15.7,
+    "wid": 10.2,
+    "heading": -110.2,
+    "y": 5.1,
+    "rise": 2.2,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -111.07,
+    "az": -655.87,
+    "bx": -114.36,
+    "bz": -647.03,
+    "out": [
+     0.937,
+     0.349
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.1 m, top 7.3 m)"
+ },
+ "1365718030": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -126.77,
+    "cz": -668.79,
+    "len": 4.9,
+    "wid": 4.9,
+    "heading": 158.5,
+    "y": 3.6,
+    "rise": 1.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -125.63,
+    "az": -666.17,
+    "bx": -124.14,
+    "bz": -669.95,
+    "out": [
+     0.93,
+     0.367
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.5 m, top 4.9 m)"
+ },
+ "1365718031": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.4,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -115.62,
+    "cz": -663.73,
+    "len": 16.2,
+    "wid": 9.1,
+    "heading": -109.3,
+    "y": 5.4,
+    "rise": 2.3,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -108.63,
+    "az": -660.42,
+    "bx": -106.96,
+    "bz": -665.12,
+    "out": [
+     0.942,
+     0.335
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.4 m, top 7.7 m)"
+ },
+ "1365718032": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.1,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.1 m, top 10.5 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -110.79,
+    "cz": -683.89,
+    "len": 30.7,
+    "wid": 18.1,
+    "heading": 160.8,
+    "y": 6.1,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "1365718033": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.5,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.5 m, top 11.2 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -122.46,
+    "cz": -692.85,
+    "len": 16.8,
+    "wid": 11.1,
+    "heading": -19.4,
+    "y": 7.5,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "1365718034": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1365718035": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.0,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.0 m, top 11.8 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -143.74,
+    "cz": -675.65,
+    "len": 33.4,
+    "wid": 17.5,
+    "heading": -19.2,
+    "y": 6.0,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "1365971223": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -169.16,
+    "cz": -514.93,
+    "len": 17.6,
+    "wid": 10.8,
+    "heading": -109.8,
+    "y": 4.2,
+    "rise": 2.6,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -163.85,
+    "az": -507.72,
+    "bx": -175.95,
+    "bz": -512.06,
+    "out": [
+     -0.338,
+     0.941
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.2 m, top 6.8 m)"
+ },
+ "1365971224": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -162.07,
+    "cz": -529.72,
+    "len": 14.3,
+    "wid": 10.1,
+    "heading": 69.2,
+    "y": 5.1,
+    "rise": 2.3,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -154.1,
+    "az": -531.69,
+    "bx": -156.06,
+    "bz": -526.6,
+    "out": [
+     0.933,
+     0.359
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.1 m, top 7.4 m)"
+ },
+ "1365971225": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.3,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -157.92,
+    "cz": -542.64,
+    "len": 13.7,
+    "wid": 13.1,
+    "heading": 161.0,
+    "y": 4.3,
+    "rise": 2.9,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -149.99,
+    "az": -546.74,
+    "bx": -154.23,
+    "bz": -534.54,
+    "out": [
+     0.945,
+     0.328
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.3 m, top 7.2 m)"
+ },
+ "1365971228": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -170.83,
+    "cz": -547.58,
+    "len": 16.5,
+    "wid": 9.0,
+    "heading": -18.7,
+    "y": 3.6,
+    "rise": 2.6,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -172.23,
+    "az": -556.29,
+    "bx": -164.42,
+    "bz": -553.68,
+    "out": [
+     0.317,
+     -0.948
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 2.9 m, top 4.5 m)"
+ },
+ "1365971230": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -149.98,
+    "cz": -567.17,
+    "len": 14.7,
+    "wid": 11.9,
+    "heading": 71.1,
+    "y": 5.9,
+    "rise": 2.3,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -145.23,
+    "az": -559.67,
+    "bx": -141.59,
+    "bz": -570.17,
+    "out": [
+     0.945,
+     0.328
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.9 m, top 8.1 m)"
+ },
+ "1365971231": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -164.65,
+    "cz": -571.61,
+    "len": 14.3,
+    "wid": 12.3,
+    "heading": 160.9,
+    "y": 5.2,
+    "rise": 3.4,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -161.43,
+    "az": -563.38,
+    "bx": -168.77,
+    "bz": -565.89,
+    "out": [
+     -0.324,
+     0.946
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.2 m, top 8.6 m)"
+ },
+ "1365971232": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.1,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -175.37,
+    "cz": -575.4,
+    "len": 14.2,
+    "wid": 12.1,
+    "heading": 160.6,
+    "y": 5.1,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -175.21,
+    "az": -568.22,
+    "bx": -182.94,
+    "bz": -570.94,
+    "out": [
+     -0.332,
+     0.943
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.1 m, top 8.7 m)"
+ },
+ "1365971233": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -186.32,
+    "cz": -577.78,
+    "len": 13.6,
+    "wid": 8.7,
+    "heading": 161.0,
+    "y": 5.8,
+    "rise": 2.5,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -192.13,
+    "az": -573.02,
+    "bx": -184.65,
+    "bz": -570.48,
+    "out": [
+     -0.322,
+     0.947
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.8 m, top 8.4 m)"
+ },
+ "1365971236": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1365971237": {
+  "type": "punched",
+  "frame": "#e9e3d3",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.9,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -208.94,
+    "cz": -586.92,
+    "len": 15.6,
+    "wid": 10.5,
+    "heading": -19.9,
+    "y": 4.9,
+    "rise": 3.2,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -214.47,
+    "az": -581.06,
+    "bx": -206.96,
+    "bz": -578.34,
+    "out": [
+     -0.341,
+     0.94
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.9 m, top 8.2 m)"
+ },
+ "1365971238": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.4,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.4 m, top 12.6 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -218.83,
+    "cz": -591.0,
+    "len": 16.1,
+    "wid": 8.5,
+    "heading": 161.2,
+    "y": 9.4,
+    "rise": 3.2,
+    "key": "steel"
+   }
+  ]
+ },
+ "1365971239": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 6.0,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -203.87,
+    "cz": -614.64,
+    "len": 25.1,
+    "wid": 11.6,
+    "heading": -19.8,
+    "y": 6.0,
+    "rise": 3.3,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -195.11,
+    "az": -624.42,
+    "bx": -204.56,
+    "bz": -627.78,
+    "out": [
+     0.335,
+     -0.942
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.0 m, top 9.3 m)"
+ },
+ "1365971240": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -191.99,
+    "cz": -607.79,
+    "len": 30.9,
+    "wid": 10.7,
+    "heading": 159.1,
+    "y": 4.8,
+    "rise": 3.4,
+    "key": "brickRed"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.8 m, top 8.5 m)"
+ },
+ "1365971242": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1365971243": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1365971244": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 7.2,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 7.2 m, top 10.1 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -136.31,
+    "cz": -607.84,
+    "len": 16.2,
+    "wid": 11.6,
+    "heading": 71.1,
+    "y": 7.2,
+    "rise": 2.9,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "1365971247": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.5,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -131.88,
+    "cz": -621.17,
+    "len": 17.0,
+    "wid": 10.3,
+    "heading": -111.9,
+    "y": 4.5,
+    "rise": 1.8,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -124.45,
+    "az": -618.56,
+    "bx": -126.01,
+    "bz": -614.06,
+    "out": [
+     0.945,
+     0.328
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.5 m, top 6.3 m)"
+ },
+ "1365971248": {
+  "type": "punched",
+  "frame": "#efe0c8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -127.38,
+    "cz": -632.48,
+    "len": 16.1,
+    "wid": 10.1,
+    "heading": 69.9,
+    "y": 4.6,
+    "rise": 3.1,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -118.62,
+    "az": -634.22,
+    "bx": -121.84,
+    "bz": -625.51,
+    "out": [
+     0.938,
+     0.347
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.6 m, top 7.7 m)"
+ },
+ "1365971249": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.0,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -123.48,
+    "cz": -643.53,
+    "len": 16.1,
+    "wid": 10.0,
+    "heading": -109.7,
+    "y": 5.0,
+    "rise": 3.1,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -117.88,
+    "az": -636.66,
+    "bx": -114.74,
+    "bz": -645.27,
+    "out": [
+     0.939,
+     0.343
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.0 m, top 8.1 m)"
+ },
+ "1365971250": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.5,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -145.62,
+    "cz": -652.32,
+    "len": 19.0,
+    "wid": 9.8,
+    "heading": 71.3,
+    "y": 4.5,
+    "rise": 1.8,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -152.79,
+    "az": -659.47,
+    "bx": -155.47,
+    "bz": -651.58,
+    "out": [
+     -0.947,
+     -0.322
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.5 m, top 6.3 m)"
+ },
+ "1365971252": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 6.0,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -146.93,
+    "cz": -630.54,
+    "len": 15.0,
+    "wid": 9.4,
+    "heading": -19.1,
+    "y": 6.0,
+    "rise": 3.3,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -145.18,
+    "az": -622.47,
+    "bx": -153.3,
+    "bz": -625.23,
+    "out": [
+     -0.322,
+     0.947
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.0 m, top 9.3 m)"
+ },
+ "1365971253": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -157.0,
+    "cz": -637.27,
+    "len": 19.8,
+    "wid": 10.3,
+    "heading": -19.3,
+    "y": 5.8,
+    "rise": 2.8,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -164.09,
+    "az": -629.69,
+    "bx": -155.96,
+    "bz": -626.89,
+    "out": [
+     -0.326,
+     0.945
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.8 m, top 8.6 m)"
+ },
+ "1365978068": {
+  "type": "punched",
+  "frame": "#f0e9dd",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.0,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -82.99,
+    "cz": -836.26,
+    "len": 28.7,
+    "wid": 14.8,
+    "heading": 80.5,
+    "y": 5.0,
+    "rise": 3.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -96.22,
+    "az": -841.71,
+    "bx": -97.92,
+    "bz": -831.65,
+    "out": [
+     -0.986,
+     -0.167
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.0 m, top 8.9 m)"
+ },
+ "1365978072": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1365978073": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -83.93,
+    "cz": -865.45,
+    "len": 14.8,
+    "wid": 8.8,
+    "heading": 80.3,
+    "y": 5.8,
+    "rise": 2.5,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -90.14,
+    "az": -870.56,
+    "bx": -91.49,
+    "bz": -862.69,
+    "out": [
+     -0.986,
+     -0.169
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.8 m, top 8.3 m)"
+ },
+ "1365978074": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 8.4,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 8.4 m, top 13.1 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -67.93,
+    "cz": -857.25,
+    "len": 17.2,
+    "wid": 15.5,
+    "heading": -9.0,
+    "y": 8.4,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "1365978075": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -55.49,
+    "cz": -844.71,
+    "len": 7.3,
+    "wid": 7.2,
+    "heading": 171.5,
+    "y": 3.6,
+    "rise": 2.0,
+    "key": "brickRed"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.1 m, top 3.8 m)"
+ },
+ "1365978077": {
+  "type": "punched",
+  "frame": "#a8765a",
+  "accent": "#efe7da",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 14.8,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 14.8 m, top 20.6 m)"
+ },
+ "1365978078": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1365978083": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 5.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -133.07,
+    "cz": -850.18,
+    "len": 14.9,
+    "wid": 11.5,
+    "heading": 171.9,
+    "y": 5.2,
+    "rise": 3.4,
+    "key": "paleRoof"
+   },
+   {
+    "type": "verandah",
+    "ax": -126.8,
+    "az": -856.4,
+    "bx": -128.78,
+    "bz": -842.48,
+    "out": [
+     0.99,
+     0.141
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 5.2 m, top 9.5 m)"
+ },
+ "1365978084": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -129.02,
+    "cz": -866.19,
+    "len": 4.3,
+    "wid": 3.7,
+    "heading": 82.5,
+    "y": 3.6,
+    "rise": 1.4,
+    "key": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 2.5 m, top 3.2 m)"
+ },
+ "1365978085": {
+  "type": "punched",
+  "frame": "#e8dcc0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -133.54,
+    "cz": -872.33,
+    "len": 5.8,
+    "wid": 3.7,
+    "heading": 171.0,
+    "y": 3.6,
+    "rise": 1.4,
+    "key": "brickRed"
+   },
+   {
+    "type": "verandah",
+    "ax": -132.48,
+    "az": -869.61,
+    "bx": -131.69,
+    "bz": -874.58,
+    "out": [
+     0.988,
+     0.157
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.6 m, top 4.1 m)"
+ },
+ "1366865535": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1366865555": {
+  "type": "punched",
+  "frame": "#9a6a4c",
+  "accent": "#e9e1d2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 6.7,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 6.7 m, top 10.4 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -330.82,
+    "cz": -877.57,
+    "len": 14.7,
+    "wid": 8.1,
+    "heading": 81.0,
+    "y": 6.7,
+    "rise": 3.5,
+    "key": "steel"
+   }
+  ]
+ },
+ "1366865556": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -331.97,
+    "cz": -865.55,
+    "len": 14.0,
+    "wid": 9.6,
+    "heading": -99.6,
+    "y": 4.8,
+    "rise": 1.6,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -324.71,
+    "az": -868.78,
+    "bx": -326.18,
+    "bz": -860.13,
+    "out": [
+     0.986,
+     0.168
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.8 m, top 6.4 m)"
+ },
+ "1366865557": {
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 4.2,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -334.51,
+    "cz": -855.18,
+    "len": 14.5,
+    "wid": 9.7,
+    "heading": -99.6,
+    "y": 4.2,
+    "rise": 3.0,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -327.08,
+    "az": -857.98,
+    "bx": -328.43,
+    "bz": -850.09,
+    "out": [
+     0.986,
+     0.169
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 4.2 m, top 7.1 m)"
+ },
+ "1366865558": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1367207872": {
+  "type": "punched",
+  "frame": "#d2bf98",
+  "accent": "#f3eee2",
+  "glass": "#717f89",
+  "bay": 3.0,
+  "floor": 2.9,
+  "win": 0.36,
+  "sill": 0.38,
+  "refl": 0.3,
+  "lit": 0.35,
+  "h": 9.2,
+  "shop": "none",
+  "base": 0,
+  "_ref": "Spring Hill / Petrie Terrace walk-up flats in brick (street check Area 3, Street View 2024; LiDAR 2019 eaves 9.2 m, top 18.0 m)",
+  "extras": [
+   {
+    "type": "hip",
+    "cx": 48.11,
+    "cz": -775.93,
+    "len": 33.1,
+    "wid": 11.1,
+    "heading": -99.4,
+    "y": 9.2,
+    "rise": 3.5,
+    "key": "brickRed"
+   }
+  ]
+ },
+ "1419352094": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1431652258": {
+  "type": "punched",
+  "frame": "#efe6cf",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -660.82,
+    "cz": 498.5,
+    "len": 10.0,
+    "wid": 5.0,
+    "heading": -148.7,
+    "y": 3.6,
+    "rise": 1.4,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -664.98,
+    "az": 495.67,
+    "bx": -661.4,
+    "bz": 493.52,
+    "out": [
+     -0.515,
+     -0.857
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.4 m, top 3.8 m)"
+ },
+ "1431652259": {
+  "type": "punched",
+  "frame": "#e4ead9",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -653.5,
+    "cz": 500.93,
+    "len": 7.2,
+    "wid": 4.2,
+    "heading": -149.9,
+    "y": 3.6,
+    "rise": 1.4,
+    "key": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.3 m, top 3.4 m)"
+ },
+ "1431652260": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1431922021": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.6,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -655.15,
+    "cz": 447.43,
+    "len": 8.6,
+    "wid": 6.6,
+    "heading": 121.6,
+    "y": 3.6,
+    "rise": 1.6,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -659.99,
+    "az": 446.97,
+    "bx": -653.45,
+    "bz": 443.04,
+    "out": [
+     -0.515,
+     -0.857
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.5 m, top 5.2 m)"
+ },
+ "1456808939": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1457041352": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1457064224": {
+  "type": "punched",
+  "frame": "#d9e2e8",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.7,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -220.28,
+    "cz": 659.08,
+    "len": 7.0,
+    "wid": 6.3,
+    "heading": 30.6,
+    "y": 3.7,
+    "rise": 2.7,
+    "key": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.7 m, top 6.4 m)"
+ },
+ "1502727645": {
+  "type": "punched",
+  "frame": "#dfe6e0",
+  "accent": "#ffffff",
+  "glass": "#8796a0",
+  "bay": 2.6,
+  "floor": 3.1,
+  "win": 0.3,
+  "sill": 0.42,
+  "refl": 0.2,
+  "lit": 0.3,
+  "h": 3.8,
+  "shop": "none",
+  "parapet": 0,
+  "base": 0,
+  "extras": [
+   {
+    "type": "hip",
+    "cx": -746.47,
+    "cz": -552.84,
+    "len": 16.7,
+    "wid": 6.0,
+    "heading": -171.1,
+    "y": 3.8,
+    "rise": 1.7,
+    "key": "steel"
+   },
+   {
+    "type": "verandah",
+    "ax": -742.67,
+    "az": -545.39,
+    "bx": -747.83,
+    "bz": -544.6,
+    "out": [
+     0.151,
+     0.988
+    ],
+    "tiers": 1,
+    "floor": 3.6,
+    "depth": 2.2,
+    "key": "white",
+    "lace": "white",
+    "roofKey": "steel"
+   }
+  ],
+  "_ref": "Spring Hill / Petrie Terrace house: timber Queenslander (street check Area 3, Street View 2024; LiDAR 2019 eaves 3.8 m, top 4.6 m)"
+ },
+ "1503603944": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace residential block: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "1552032531": {
+  "shop": "none",
+  "_ref": "Spring Hill / Petrie Terrace building with no LiDAR match: no shopfronts (street check Area 3, Street View 2024)"
+ },
+ "7704161": {
+  "shop": "none",
+  "_ref": "Residential block on a Spring Hill / Roma Street Parkland street: no shopfronts (street check Area 3, Street View 2024)"
+ }
+}

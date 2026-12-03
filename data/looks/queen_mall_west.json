@@ -1,0 +1,225 @@
+{
+ "_note": "Queen St Mall, George St to Albert St: the far view of tools/blocks/queen_mall_west.",
+ "141001956": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "classical",
+  "style": "windows",
+  "palette": "sandstone",
+  "bay": 3.6,
+  "floor": 4.4,
+  "win": 0.5,
+  "base": 5.2
+ },
+ "129902331": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "classical",
+  "style": "windows",
+  "frame": "#efe9dd",
+  "accent": "#b55f55",
+  "glass": "#2f5a48",
+  "bay": 3.6,
+  "floor": 4.0
+ },
+ "246103012": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "punched",
+  "frame": "#8b6a55",
+  "accent": "#a08a70",
+  "glass": "#2b2f33",
+  "bay": 3.0,
+  "floor": 3.8
+ },
+ "141001636": {
+  "lit": 0.3,
+  "refl": 0.1,
+  "type": "classical",
+  "style": "windows",
+  "frame": "#666a6e",
+  "accent": "#73777b",
+  "glass": "#595e63",
+  "bay": 8.0,
+  "floor": 7.0,
+  "win": 0.82,
+  "base": 5.2
+ },
+ "129394741": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "punched",
+  "frame": "#5e3a30",
+  "accent": "#e8e4da",
+  "glass": "#2b2f33",
+  "bay": 3.0,
+  "floor": 3.4
+ },
+ "129394739": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "punched",
+  "frame": "#dccda4",
+  "accent": "#3b8f85",
+  "glass": "#2b2f33",
+  "bay": 3.0,
+  "floor": 3.8
+ },
+ "129394742": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "punched",
+  "frame": "#d9c79c",
+  "accent": "#efe3c5",
+  "glass": "#2b2f33",
+  "bay": 3.0,
+  "floor": 3.8
+ },
+ "129394740": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "classical",
+  "style": "windows",
+  "frame": "#d9b45a",
+  "accent": "#3b8f85",
+  "glass": "#2b2f33",
+  "bay": 3.0,
+  "floor": 4.2
+ },
+ "129394738": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "classical",
+  "style": "windows",
+  "frame": "#d9b45a",
+  "accent": "#3b8f85",
+  "glass": "#2b2f33",
+  "bay": 3.0,
+  "floor": 4.2
+ },
+ "130996368": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "ribbon",
+  "frame": "#b9bdc0",
+  "accent": "#a8acb0",
+  "glass": "#2a3036",
+  "bay": 3.0,
+  "floor": 3.8
+ },
+ "130996365": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "grid",
+  "frame": "#d8dcdf",
+  "accent": "#b8bcc0",
+  "glass": "#2b3238",
+  "bay": 3.0,
+  "floor": 3.8
+ },
+ "130996364": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "punched",
+  "frame": "#f2efe6",
+  "accent": "#d8d4c8",
+  "glass": "#3a4048",
+  "bay": 3.0,
+  "floor": 3.8
+ },
+ "141281889": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "grid",
+  "frame": "#3a3b3e",
+  "accent": "#e8e8e4",
+  "glass": "#2a2c30",
+  "bay": 4.0,
+  "floor": 3.3
+ },
+ "141281873": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "punched",
+  "frame": "#e6dcc2",
+  "accent": "#f2ecd8",
+  "glass": "#2b2f33",
+  "bay": 3.0,
+  "floor": 3.6
+ },
+ "141281678": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "punched",
+  "frame": "#ece6d4",
+  "accent": "#f4efe0",
+  "glass": "#2b2f33",
+  "bay": 3.0,
+  "floor": 3.6
+ },
+ "141281668": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "classical",
+  "style": "windows",
+  "frame": "#eadcc0",
+  "accent": "#f6efde",
+  "glass": "#2b2f33",
+  "bay": 3.1,
+  "floor": 4.2,
+  "win": 0.62,
+  "base": 4.8
+ },
+ "685763679": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "punched",
+  "frame": "#d9cfb4",
+  "accent": "#e6dfc8",
+  "glass": "#2b2f33",
+  "bay": 3.1,
+  "floor": 4.0
+ },
+ "141278427": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "classical",
+  "style": "windows",
+  "frame": "#c9a96a",
+  "accent": "#efe3c5",
+  "glass": "#2b2f33",
+  "bay": 2.6,
+  "floor": 4.2
+ },
+ "141278409": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "punched",
+  "frame": "#b4b6a4",
+  "accent": "#d8d9cc",
+  "glass": "#2b2f33",
+  "bay": 3.0,
+  "floor": 4.0
+ },
+ "141278384": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "classical",
+  "style": "windows",
+  "frame": "#e8dcbc",
+  "accent": "#f4efdd",
+  "glass": "#2b2f33",
+  "bay": 3.2,
+  "floor": 4.0
+ },
+ "141273487": {
+  "lit": 0.3,
+  "refl": 0.4,
+  "type": "grid",
+  "frame": "#2f3033",
+  "accent": "#8e8a84",
+  "glass": "#2a3644",
+  "bay": 3.6,
+  "floor": 5.0
+ }
+}

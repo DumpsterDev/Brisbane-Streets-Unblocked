@@ -1,0 +1,367 @@
+{
+ "format": 1,
+ "made": "2026-11-09T12:19:17.681Z",
+ "source": {
+  "file": "assets/human.glb",
+  "bytes": 4021752,
+  "sha1": "8d4a400467810a10c047d26fd6bdac536a314e82"
+ },
+ "bones": [
+  "hips",
+  "spine",
+  "chest",
+  "neck",
+  "head",
+  "upperarmL",
+  "forearmL",
+  "handL",
+  "upperarmR",
+  "forearmR",
+  "handR",
+  "thighL",
+  "shinL",
+  "footL",
+  "thighR",
+  "shinR",
+  "footR"
+ ],
+ "groups": [
+  "body_m",
+  "body_f",
+  "hair_short_m",
+  "hair_long_m",
+  "hair_bun_m",
+  "hair_messy_m",
+  "hair_short_f",
+  "hair_long_f",
+  "hair_bun_f",
+  "hair_messy_f",
+  "beard",
+  "hood",
+  "cap",
+  "backpack",
+  "hat_bucket",
+  "hat_wide",
+  "hat_broad",
+  "skirt_knee",
+  "skirt_mini"
+ ],
+ "parts": [
+  "skin",
+  "shirt",
+  "sleeves",
+  "pants",
+  "lower",
+  "shoes",
+  "eyes",
+  "iris",
+  "hair",
+  "lips",
+  "hat",
+  "hood",
+  "pack"
+ ],
+ "bin": "crowd.bin",
+ "anim": {
+  "width": 51,
+  "height": 119,
+  "offset": 0,
+  "clips": {
+   "Walk": {
+    "row": 0,
+    "n": 30,
+    "dur": 1
+   },
+   "Run": {
+    "row": 31,
+    "n": 20,
+    "dur": 0.6666666865348816
+   },
+   "Idle": {
+    "row": 52,
+    "n": 40,
+    "dur": 2
+   },
+   "Sit": {
+    "row": 93,
+    "n": 16,
+    "dur": 2
+   },
+   "Ride": {
+    "row": 110,
+    "n": 8,
+    "dur": 2
+   }
+  }
+ },
+ "lods": {
+  "mid": {
+   "cell": 0.045,
+   "verts": 3317,
+   "tris": 6493,
+   "perGroup": {
+    "body_m": {
+     "verts": 750,
+     "tris": 1409,
+     "from": 4436
+    },
+    "body_f": {
+     "verts": 772,
+     "tris": 1403,
+     "from": 4550
+    },
+    "hair_short_m": {
+     "verts": 72,
+     "tris": 122,
+     "from": 3344
+    },
+    "hair_long_m": {
+     "verts": 234,
+     "tris": 474,
+     "from": 4108
+    },
+    "hair_bun_m": {
+     "verts": 108,
+     "tris": 228,
+     "from": 5352
+    },
+    "hair_messy_m": {
+     "verts": 68,
+     "tris": 118,
+     "from": 1050
+    },
+    "hair_short_f": {
+     "verts": 112,
+     "tris": 260,
+     "from": 2248
+    },
+    "hair_long_f": {
+     "verts": 240,
+     "tris": 532,
+     "from": 4108
+    },
+    "hair_bun_f": {
+     "verts": 108,
+     "tris": 224,
+     "from": 5352
+    },
+    "hair_messy_f": {
+     "verts": 82,
+     "tris": 130,
+     "from": 1922
+    },
+    "beard": {
+     "verts": 28,
+     "tris": 52,
+     "from": 524
+    },
+    "hood": {
+     "verts": 86,
+     "tris": 267,
+     "from": 1792
+    },
+    "cap": {
+     "verts": 69,
+     "tris": 193,
+     "from": 988
+    },
+    "backpack": {
+     "verts": 100,
+     "tris": 188,
+     "from": 248
+    },
+    "hat_bucket": {
+     "verts": 80,
+     "tris": 165,
+     "from": 320
+    },
+    "hat_wide": {
+     "verts": 104,
+     "tris": 209,
+     "from": 320
+    },
+    "hat_broad": {
+     "verts": 81,
+     "tris": 169,
+     "from": 320
+    },
+    "skirt_knee": {
+     "verts": 123,
+     "tris": 197,
+     "from": 220
+    },
+    "skirt_mini": {
+     "verts": 100,
+     "tris": 153,
+     "from": 176
+    }
+   },
+   "attrs": {
+    "position": {
+     "offset": 97104,
+     "type": "f32",
+     "size": 3
+    },
+    "normal": {
+     "offset": 136908,
+     "type": "f32",
+     "size": 3
+    },
+    "cSkinI": {
+     "offset": 176712,
+     "type": "u8",
+     "size": 4
+    },
+    "cSkinW": {
+     "offset": 189980,
+     "type": "f32",
+     "size": 4
+    },
+    "cPart": {
+     "offset": 243052,
+     "type": "f32",
+     "size": 3
+    }
+   },
+   "index": {
+    "offset": 282856,
+    "type": "u16",
+    "count": 19479
+   }
+  },
+  "far": {
+   "cell": 0.1,
+   "verts": 1207,
+   "tris": 2017,
+   "perGroup": {
+    "body_m": {
+     "verts": 324,
+     "tris": 550,
+     "from": 4436
+    },
+    "body_f": {
+     "verts": 311,
+     "tris": 522,
+     "from": 4550
+    },
+    "hair_short_m": {
+     "verts": 18,
+     "tris": 18,
+     "from": 3344
+    },
+    "hair_long_m": {
+     "verts": 48,
+     "tris": 76,
+     "from": 4108
+    },
+    "hair_bun_m": {
+     "verts": 36,
+     "tris": 88,
+     "from": 5352
+    },
+    "hair_messy_m": {
+     "verts": 20,
+     "tris": 28,
+     "from": 1050
+    },
+    "hair_short_f": {
+     "verts": 24,
+     "tris": 30,
+     "from": 2248
+    },
+    "hair_long_f": {
+     "verts": 48,
+     "tris": 70,
+     "from": 4108
+    },
+    "hair_bun_f": {
+     "verts": 28,
+     "tris": 50,
+     "from": 5352
+    },
+    "hair_messy_f": {
+     "verts": 24,
+     "tris": 20,
+     "from": 1922
+    },
+    "beard": {
+     "verts": 16,
+     "tris": 16,
+     "from": 524
+    },
+    "hood": {
+     "verts": 20,
+     "tris": 56,
+     "from": 1792
+    },
+    "cap": {
+     "verts": 18,
+     "tris": 44,
+     "from": 988
+    },
+    "backpack": {
+     "verts": 44,
+     "tris": 76,
+     "from": 248
+    },
+    "hat_bucket": {
+     "verts": 26,
+     "tris": 41,
+     "from": 320
+    },
+    "hat_wide": {
+     "verts": 38,
+     "tris": 73,
+     "from": 320
+    },
+    "hat_broad": {
+     "verts": 32,
+     "tris": 57,
+     "from": 320
+    },
+    "skirt_knee": {
+     "verts": 72,
+     "tris": 114,
+     "from": 220
+    },
+    "skirt_mini": {
+     "verts": 60,
+     "tris": 88,
+     "from": 176
+    }
+   },
+   "attrs": {
+    "position": {
+     "offset": 321816,
+     "type": "f32",
+     "size": 3
+    },
+    "normal": {
+     "offset": 336300,
+     "type": "f32",
+     "size": 3
+    },
+    "cSkinI": {
+     "offset": 350784,
+     "type": "u8",
+     "size": 4
+    },
+    "cSkinW": {
+     "offset": 355612,
+     "type": "f32",
+     "size": 4
+    },
+    "cPart": {
+     "offset": 374924,
+     "type": "f32",
+     "size": 3
+    }
+   },
+   "index": {
+    "offset": 389408,
+    "type": "u16",
+    "count": 6051
+   }
+  }
+ }
+}

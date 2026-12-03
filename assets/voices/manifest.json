@@ -1,0 +1,434 @@
+{
+ "credit": "Voices generated with ElevenLabs (elevenlabs.io)",
+ "lines": {
+  "ch_beg_3": {
+   "file": "ch_beg_3.mp3",
+   "role": "crackhead",
+   "text": "Lend us ya phone real quick, eh? Gotta ring me mum, swear on me nan, bruz.",
+   "orig": "Lend us your phone, I gotta call me mum.",
+   "gender": "",
+   "alts": [
+    "ch_beg_3_t2.mp3"
+   ]
+  },
+  "ch_beg_4": {
+   "file": "ch_beg_4.mp3",
+   "role": "crackhead",
+   "text": "Two bucks for the bus, brother. Two bucks! That's it, then I'm outta ya hair, no worries.",
+   "orig": "Just need two bucks for the bus, bro.",
+   "gender": "",
+   "alts": [
+    "ch_beg_4_t2.mp3"
+   ]
+  },
+  "ch_beg_5": {
+   "file": "ch_beg_5.mp3",
+   "role": "crackhead",
+   "text": "Oi, oi... ya got a lighter? Yeah nah, ya do, I can see it, don't be a tight-arse.",
+   "orig": "Hey, hey... you got a lighter?",
+   "gender": "",
+   "alts": [
+    "ch_beg_5_t2.mp3"
+   ]
+  },
+  "ch_beg_6": {
+   "file": "ch_beg_6.mp3",
+   "role": "crackhead",
+   "text": "Bruz. Bruz. BRUZ. Listen to me for one sec, yeah? Just one sec, deadset.",
+   "orig": "Bro. Bro. Bro. Listen to me for one sec.",
+   "gender": "",
+   "alts": [
+    "ch_beg_6_t2.mp3"
+   ]
+  },
+  "ch_aggro_4": {
+   "file": "ch_aggro_4.mp3",
+   "role": "crackhead",
+   "text": "Come 'ere! COME 'ERE, ya little mongrel! Come 'ere!",
+   "orig": "Come 'ere! COME 'ERE!",
+   "gender": ""
+  },
+  "ch_aggro_5": {
+   "file": "ch_aggro_5.mp3",
+   "role": "crackhead",
+   "text": "Reckon ya better than me, do ya?! Ya reckon, do ya, ya stuck-up sook?!",
+   "orig": "You think you're better than me, eh?!",
+   "gender": "",
+   "alts": [
+    "ch_aggro_5_t2.mp3"
+   ]
+  },
+  "ch_aggro_6": {
+   "file": "ch_aggro_6.mp3",
+   "role": "crackhead",
+   "text": "OI! I'm talkin' to YOU, deadset! Don't ignore me, ya dropkick!",
+   "orig": "Oi! I'm talkin' to you!",
+   "gender": ""
+  },
+  "ch_scooter_2": {
+   "file": "ch_scooter_2.mp3",
+   "role": "crackhead",
+   "text": "Give us a go on that, c'mon! Just one lap, I'm a bloody legend on them things!",
+   "orig": "Give us a ride on that!",
+   "gender": ""
+  },
+  "ch_hit_1": {
+   "file": "ch_hit_1.mp3",
+   "role": "crackhead",
+   "text": "Argh! Ya bastard!",
+   "orig": "Argh!",
+   "gender": "",
+   "alts": [
+    "ch_hit_1_t2.mp3"
+   ]
+  },
+  "ch_hit_2": {
+   "file": "ch_hit_2.mp3",
+   "role": "crackhead",
+   "text": "Ya mongrel! Ya bloody mongrel!",
+   "orig": "Ya mongrel!",
+   "gender": ""
+  },
+  "ch_hit_4": {
+   "file": "ch_hit_4.mp3",
+   "role": "crackhead",
+   "text": "Aaagh, me face! Me good looks, ya grub!",
+   "orig": "Aaagh!",
+   "gender": "",
+   "alts": [
+    "ch_hit_4_t2.mp3"
+   ]
+  },
+  "ch_down_1": {
+   "file": "ch_down_1.mp3",
+   "role": "crackhead",
+   "text": "Orright, orright! I'm done, I'm done, keep ya hair on!",
+   "orig": "Alright, alright! I'm done!",
+   "gender": "",
+   "alts": [
+    "ch_down_1_t2.mp3"
+   ]
+  },
+  "ch_down_3": {
+   "file": "ch_down_3.mp3",
+   "role": "crackhead",
+   "text": "Okay, okay, okay... yeah nah, yeah nah, you win, champ...",
+   "orig": "Okay okay okay...",
+   "gender": "",
+   "alts": [
+    "ch_down_3_t2.mp3"
+   ]
+  },
+  "ch_paid_3": {
+   "file": "ch_paid_3.mp3",
+   "role": "crackhead",
+   "text": "You're a good bloke, you are. Top bloke. Salt of the earth, mate.",
+   "orig": "You're a good man. Good man.",
+   "gender": ""
+  },
+  "ch_greedy_2": {
+   "file": "ch_greedy_2.mp3",
+   "role": "crackhead",
+   "text": "Nah, nah, nah, mate. I want the lot. The whole bloody lot.",
+   "orig": "Nah, nah. I want the lot.",
+   "gender": ""
+  },
+  "ch_lost_1": {
+   "file": "ch_lost_1.mp3",
+   "role": "crackhead",
+   "text": "Yeah, RUN, ya dog! Go on, piss off!",
+   "orig": "Yeah run, ya dog!",
+   "gender": ""
+  },
+  "ch_lost_3": {
+   "file": "ch_lost_3.mp3",
+   "role": "crackhead",
+   "text": "Yeah, ya better run, ya sook! Run home to ya mum!",
+   "orig": "Yeah, you better run!",
+   "gender": ""
+  },
+  "ch_mutter_2": {
+   "file": "ch_mutter_2.mp3",
+   "role": "crackhead",
+   "text": "Where's me other thong? Who nicked me thong?! That was a good thong!",
+   "orig": "Where's me thong?",
+   "gender": "",
+   "alts": [
+    "ch_mutter_2_t2.mp3"
+   ]
+  },
+  "ch_mutter_3": {
+   "file": "ch_mutter_3.mp3",
+   "role": "crackhead",
+   "text": "Nah, nah, nah, nah, nah... yeah nah... nah...",
+   "orig": "Nah nah nah nah nah...",
+   "gender": "",
+   "alts": [
+    "ch_mutter_3_t2.mp3"
+   ]
+  },
+  "ch_mutter_4": {
+   "file": "ch_mutter_4.mp3",
+   "role": "crackhead",
+   "text": "Gotta get to the Valley... gotta see a bloke about a thing...",
+   "orig": "Gotta get to the Valley...",
+   "gender": "",
+   "alts": [
+    "ch_mutter_4_t2.mp3"
+   ]
+  },
+  "ch_mutter_5": {
+   "file": "ch_mutter_5.mp3",
+   "role": "crackhead",
+   "text": "Who took me bag?! That was me bag! Some mongrel's pinched me bag!",
+   "orig": "Who took me bag?!",
+   "gender": "",
+   "alts": [
+    "ch_mutter_5_t2.mp3"
+   ]
+  },
+  "drv_4": {
+   "file": "drv_4.mp3",
+   "role": "bloke",
+   "text": "Get outta me car! Someone ring the coppers, he's nickin' me car!",
+   "orig": "Get out of my car! Someone call the cops!",
+   "gender": ""
+  },
+  "ped_m_1": {
+   "file": "ped_m_1.mp3",
+   "role": "bloke",
+   "text": "Oi! Watch it, mate! Bloody hell!",
+   "orig": "Oi! Watch it, mate!",
+   "gender": ""
+  },
+  "ped_f_1": {
+   "file": "ped_f_1.mp3",
+   "role": "sheila",
+   "text": "Seriously?! Are ya kiddin' me, mate?!",
+   "orig": "Seriously?!",
+   "gender": ""
+  },
+  "ped_f_2": {
+   "file": "ped_f_2.mp3",
+   "role": "sheila",
+   "text": "Oi! Are you serious right now?! Unreal!",
+   "orig": "Oi! Are you serious?!",
+   "gender": ""
+  },
+  "ped_f_4": {
+   "file": "ped_f_4.mp3",
+   "role": "sheila",
+   "text": "Mate, you right? Ya look a bit cooked, love.",
+   "orig": "Mate, you right?",
+   "gender": ""
+  },
+  "ped_f_5": {
+   "file": "ped_f_5.mp3",
+   "role": "sheila",
+   "text": "Someone call the cops! Quick, ring triple zero!",
+   "orig": "Someone call the cops!",
+   "gender": ""
+  },
+  "lime_1": {
+   "file": "lime_1.mp3",
+   "role": "lime",
+   "text": "Ride's started, mate! Go easy on the footpath, yeah? Twelve K's, no hoonin'.",
+   "orig": "Ride started. Please ride safely.",
+   "gender": ""
+  },
+  "lime_3": {
+   "file": "lime_3.mp3",
+   "role": "lime",
+   "text": "Nah, can't park it there, mate. No-parkin' zone. Have a crack somewhere else.",
+   "orig": "You can't end your ride in a no-parking zone.",
+   "gender": ""
+  },
+  "welcome_1": {
+   "file": "welcome_1.mp3",
+   "role": "narrator",
+   "text": "G'DAY, mate! Welcome to Brissie! Beautiful one day, perfect the next!",
+   "orig": "G'day mate. Welcome to Brisbane.",
+   "gender": "",
+   "alts": [
+    "welcome_1_t2.mp3"
+   ]
+  },
+  "sch_hello": {
+   "file": "sch_hello.mp3",
+   "role": "mission_giver_f",
+   "text": "Oi, darl! Davo reckons nobody in Brisbane can out-chug him. Reckon you can?",
+   "orig": "Oi, darl! Davo reckons nobody in Brisbane can out-chug him. Reckon you can?",
+   "gender": "female"
+  },
+  "sch_crowd_cheer": {
+   "file": "sch_crowd_cheer.mp3",
+   "role": "bloke",
+   "text": "SKOL, SKOL, SKOL!",
+   "orig": "SKOL, SKOL, SKOL!",
+   "gender": "male",
+   "alts": [
+    "sch_crowd_cheer_t2.mp3"
+   ]
+  },
+  "ori_hello": {
+   "file": "ori_hello.mp3",
+   "role": "mission_giver_m",
+   "text": "QUEENSLANDER! It's Origin week. You got a boot on ya?",
+   "orig": "QUEENSLANDER! It's Origin week. You got a boot on ya?",
+   "gender": "male",
+   "alts": [
+    "ori_hello_t2.mp3"
+   ]
+  },
+  "ori_blue_spot": {
+   "file": "ori_blue_spot.mp3",
+   "role": "bloke",
+   "text": "Oi! Nice jersey, cane toad! I'll be havin' that!",
+   "orig": "Oi! Nice jersey, cane toad! I'll be havin' that!",
+   "gender": "male",
+   "alts": [
+    "ori_blue_spot_t2.mp3"
+   ]
+  },
+  "ori_pass": {
+   "file": "ori_pass.mp3",
+   "role": "sheila",
+   "text": "The ninety-five squad?! You legend! QUEENSLANDERRR!",
+   "orig": "The ninety-five squad?! You legend! QUEENSLANDERRR!",
+   "gender": "female",
+   "alts": [
+    "ori_pass_t2.mp3"
+   ]
+  },
+  "afl_speccy": {
+   "file": "afl_speccy.mp3",
+   "role": "mission_giver_m",
+   "text": "OHHH, SPECCY! Mark of the year!",
+   "orig": "OHHH, SPECCY! Mark of the year!",
+   "gender": "male",
+   "alts": [
+    "afl_speccy_t2.mp3"
+   ]
+  },
+  "mag_hello": {
+   "file": "mag_hello.mp3",
+   "role": "mission_giver_m",
+   "text": "Ohh, me back! Run this parcel through the Gardens? Watch the maggies.",
+   "orig": "Ohh, me back! Run this parcel through the Gardens? Watch the maggies.",
+   "gender": "male",
+   "alts": [
+    "mag_hello_t2.mp3"
+   ]
+  },
+  "ibis_hello": {
+   "file": "ibis_hello.mp3",
+   "role": "mission_giver_f",
+   "text": "Six bin chickens are trashin' the Mall. Walk, don't run!",
+   "orig": "Six bin chickens are trashin' the Mall. Walk, don't run!",
+   "gender": "female",
+   "alts": [
+    "ibis_hello_t2.mp3"
+   ]
+  },
+  "pie_hello": {
+   "file": "pie_hello.mp3",
+   "role": "mission_giver_m",
+   "text": "Urgent pie floater for a homesick professor at QUT. Keep it hot, mate!",
+   "orig": "Urgent pie floater for a homesick professor at QUT. Keep it hot, mate!",
+   "gender": "male",
+   "alts": [
+    "pie_hello_t2.mp3"
+   ]
+  },
+  "pie_pass_hot": {
+   "file": "pie_pass_hot.mp3",
+   "role": "operator",
+   "text": "Oh, it's still steaming. Just like Adelaide.",
+   "orig": "Oh, it's still steaming. Just like Adelaide.",
+   "gender": "female",
+   "alts": [
+    "pie_pass_hot_t2.mp3"
+   ]
+  },
+  "rf_countdown": {
+   "file": "rf_countdown.mp3",
+   "role": "narrator",
+   "text": "Brisbane, are you ready? Riverfire in three... two... one!",
+   "orig": "Brisbane, are you ready? Riverfire in three... two... one!",
+   "gender": "male",
+   "alts": [
+    "rf_countdown_t2.mp3"
+   ]
+  },
+  "rf_pass": {
+   "file": "rf_pass.mp3",
+   "role": "mission_giver_f",
+   "text": "Best Riverfire ever. And ya didn't burn the snags!",
+   "orig": "Best Riverfire ever. And ya didn't burn the snags!",
+   "gender": "female",
+   "alts": [
+    "rf_pass_t2.mp3"
+   ]
+  },
+  "st_hello": {
+   "file": "st_hello.mp3",
+   "role": "mission_giver_f",
+   "text": "Oh, love, me washing's all over the park! Quick, before the hail!",
+   "orig": "Oh, love, me washing's all over the park! Quick, before the hail!",
+   "gender": "female",
+   "alts": [
+    "st_hello_t2.mp3"
+   ]
+  },
+  "bus_hello": {
+   "file": "bus_hello.mp3",
+   "role": "radio",
+   "text": "Can you drive a bus? Doesn't matter, you're hired!",
+   "orig": "Can you drive a bus? Doesn't matter, you're hired!",
+   "gender": "male",
+   "alts": [
+    "bus_hello_t2.mp3"
+   ]
+  },
+  "bus_pass": {
+   "file": "bus_pass.mp3",
+   "role": "radio",
+   "text": "Every stop on the dot. A credit to public transport.",
+   "orig": "Every stop on the dot. A credit to public transport.",
+   "gender": "male",
+   "alts": [
+    "bus_pass_t2.mp3"
+   ]
+  },
+  "jac_hello": {
+   "file": "jac_hello.mp3",
+   "role": "mission_giver_f",
+   "text": "Omigod, hi! I need five jacaranda pics for my feed!",
+   "orig": "Omigod, hi! I need five jacaranda pics for my feed!",
+   "gender": "female",
+   "alts": [
+    "jac_hello_t2.mp3"
+   ]
+  },
+  "jac_photobomb": {
+   "file": "jac_photobomb.mp3",
+   "role": "mission_giver_f",
+   "text": "Is that a BIN CHICKEN? That's peak Brisbane!",
+   "orig": "Is that a BIN CHICKEN? That's peak Brisbane!",
+   "gender": "female",
+   "alts": [
+    "jac_photobomb_t2.mp3"
+   ]
+  },
+  "busk_hello": {
+   "file": "busk_hello.mp3",
+   "role": "mission_giver_m",
+   "text": "Some mongrel nicks me bucket every Thursday. Stand guard for a set?",
+   "orig": "Some mongrel nicks me bucket every Thursday. Stand guard for a set?",
+   "gender": "male",
+   "alts": [
+    "busk_hello_t2.mp3"
+   ]
+  }
+ }
+}

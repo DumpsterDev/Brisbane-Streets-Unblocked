@@ -1,0 +1,268 @@
+{
+ "_about": "Each line's own voice direction for the lines the game speaks from a subtitle (src/voices.js speak / play: police, drivers, passers-by, Triple Zero, missions...): the game asks the voice service for exactly { emotion, intensity, delivery } (and voice, when set: a fixed voice for the line), and the recordings are made with the same (data/rerecord_2026.json, python -m ai.tools.pregen_lines --only rerecord). Made by node tools/build_rerecord_2026.mjs.",
+ "lines": {
+  "Get off the footpath, ya lunatic!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "furious, leaping out of the way, shaking a fist"
+  },
+  "Are you blind?! Get off the road!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "leaning on the horn, screaming out the window"
+  },
+  "Jesus, mate!": {
+   "emotion": "afraid",
+   "intensity": 1,
+   "delivery": "a shocked yelp, heart pounding"
+  },
+  "Learn to drive, ya dickhead!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "red-faced road rage, screaming out the window"
+  },
+  "Mate! Look at me bumper!": {
+   "emotion": "sad",
+   "intensity": 1,
+   "delivery": "a devastated wail, near tears over his car, comedic"
+  },
+  "AAARGH!": {
+   "emotion": "horror",
+   "intensity": 1,
+   "delivery": "a blood-curdling scream"
+  },
+  "He's running people over!": {
+   "emotion": "horror",
+   "intensity": 1,
+   "delivery": "hysterical screaming, pointing"
+  },
+  "What the hell, mate?!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "stunned and outraged, clutching their face"
+  },
+  "Righto, what's going on here?": {
+   "emotion": "protective",
+   "intensity": 0.9,
+   "delivery": "a no-nonsense copper striding in, firm and weary"
+  },
+  "Assaulting police! You're under arrest.": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "a furious bark, grabbing them, an outraged copper"
+  },
+  "All units, stolen vehicle in the CBD.": {
+   "emotion": "stressed",
+   "intensity": 0.9,
+   "delivery": "an urgent, clipped police radio dispatcher"
+  },
+  "Units respond, offender last seen in the city.": {
+   "emotion": "stressed",
+   "intensity": 0.9,
+   "delivery": "an urgent, clipped police radio dispatcher"
+  },
+  "Police! Stay where you are!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "a commanding roar, deadly serious"
+  },
+  "Get on the ground! Now!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "screaming commands, intense"
+  },
+  "Stop! Police!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "bellowing, sprinting after them"
+  },
+  "Police are already on the way.": {
+   "emotion": "warm",
+   "intensity": 0.85,
+   "delivery": "a calm, soothing operator, reassuring"
+  },
+  "Police. What's your emergency?": {
+   "emotion": "polite",
+   "intensity": 0.85,
+   "delivery": "a crisp, calm, professional operator"
+  },
+  "Oi! That's my car, ya mongrel!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "screaming, chasing the car, outraged"
+  },
+  "Are you serious?! That's a lease!": {
+   "emotion": "stressed",
+   "intensity": 1,
+   "delivery": "hysterical disbelief, panicking about the money, comedic"
+  },
+  "That's a work ute, ya bloody idiot!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "a furious roar, broad Brisbane tradie",
+   "voice": "tradie_m"
+  },
+  "Oi! Oi, brother! Got a spare dollar?": {
+   "emotion": "pleading",
+   "intensity": 1,
+   "delivery": "wheedling, shouting across the street, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Scuse me mate, you got a durry?": {
+   "emotion": "pleading",
+   "intensity": 0.95,
+   "delivery": "wheedling, sidling up, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "What are you lookin' at, ya dog?!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "explosive, paranoid aggression, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Don't walk away from me!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "screaming, unhinged, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "I'll smash ya, I swear!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "wild threats, spitting mad, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Oi, that's my scooter, ya dog!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "outraged and possessive, yelling, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Get off the scooter, c'mon!": {
+   "emotion": "pleading",
+   "intensity": 1,
+   "delivery": "whiny and demanding, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Ow! Oi!": {
+   "emotion": "pain",
+   "intensity": 1,
+   "delivery": "a sharp yelp of pain, then outrage, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Me ribs, bro...": {
+   "emotion": "pain",
+   "intensity": 1,
+   "delivery": "groaning and wheezing, pathetic, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Legend! Legend, brother. God bless.": {
+   "emotion": "happy",
+   "intensity": 1,
+   "delivery": "overjoyed and gushing, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Too easy, bro. Too easy.": {
+   "emotion": "happy",
+   "intensity": 1,
+   "delivery": "giddy, giggling, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "That's it?! Two bucks?! Give us the wallet!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "outraged greed, escalating, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "I'll find ya!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "screaming after them, deranged, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "They're all watchin' me...": {
+   "emotion": "mutter",
+   "intensity": 1,
+   "delivery": "a paranoid whisper, eyes darting, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Cops! I'm out!": {
+   "emotion": "afraid",
+   "intensity": 1,
+   "delivery": "a panicked yelp, bolting, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Nah, not the jacks!": {
+   "emotion": "afraid",
+   "intensity": 1,
+   "delivery": "a panicked whine, raspy, jittery, broad ocker Aussie",
+   "voice": "ch_au_m1"
+  },
+  "Good on ya, mate!": {
+   "emotion": "excited",
+   "intensity": 1,
+   "delivery": "cheering, clapping, delighted"
+  },
+  "Oi! That's council property, ya clown!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "an outraged bus driver, bellowing"
+  },
+  "All units, stolen council bus in the CBD.": {
+   "emotion": "stressed",
+   "intensity": 0.95,
+   "delivery": "an urgent dispatcher, barely believing it, comedic"
+  },
+  "Payment declined.": {
+   "emotion": "sarcastic",
+   "intensity": 0.9,
+   "delivery": "a chirpy app voice, smugly cheerful",
+   "voice": "aus_f_young"
+  },
+  "Bloody hell! That was close! My hair's standin' on end!": {
+   "emotion": "afraid",
+   "intensity": 1,
+   "delivery": "terrified, breathless and shaking"
+  },
+  "Righto! Out on the lawn. I'll put up a few bombs. Get under it, hands up, and hold the bloody thing!": {
+   "emotion": "excited",
+   "intensity": 1,
+   "delivery": "a booming footy coach, hyped and theatrical"
+  },
+  "OW! Me bloody ear!": {
+   "emotion": "pain",
+   "intensity": 1,
+   "delivery": "yelling in pain, outraged"
+  },
+  "All units, theft from a kebab shop on Albert Street. Offender on foot.": {
+   "emotion": "stressed",
+   "intensity": 0.9,
+   "delivery": "an urgent, clipped police radio dispatcher",
+   "voice": "police_m"
+  },
+  "Units respond, a shop owner is chasing a kebab thief through the city.": {
+   "emotion": "stressed",
+   "intensity": 0.9,
+   "delivery": "an urgent, clipped police radio dispatcher, the faintest disbelief",
+   "voice": "police_m"
+  },
+  "Stop! Drop the kebab!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "a commanding roar, sprinting after them",
+   "voice": "police_m"
+  },
+  "Police! Put the kebab down!": {
+   "emotion": "angry",
+   "intensity": 1,
+   "delivery": "bellowing, deadly serious about something silly",
+   "voice": "police_m"
+  },
+  "You stole a kebab? Seriously? Stop!": {
+   "emotion": "angry",
+   "intensity": 0.95,
+   "delivery": "exasperated disbelief, still chasing, a weary Queensland copper",
+   "voice": "police_m"
+  }
+ }
+}

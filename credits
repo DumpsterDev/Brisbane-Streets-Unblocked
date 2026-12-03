@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brisbane Streets · Credits</title>
+<style>body{margin:0;background:#0d120f;color:#d7e2d8;font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 18px}h1{color:#cefa57;font-size:22px;letter-spacing:.5px}a{color:#cefa57}summary{cursor:pointer;padding:14px 0;font-weight:700}details{border-top:1px solid #405847;margin-top:24px}details p{font-size:14px}a:focus-visible,summary:focus-visible{outline:2px solid #cefa57;outline-offset:4px}</style></head>
+<body><main>
+<a href="./">← Back to the game</a>
+<h1>Credits</h1>
+<p>Brisbane Streets, created by <a href="https://x.com/SohybQS" target="_blank" rel="noopener">@SohybQS</a>.</p>
+<p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.</p>
+<p>The hills on the horizon come from NASA Shuttle Radar Topography Mission (SRTM) elevation data, public domain, read through <a href="https://www.opentopodata.org/" target="_blank" rel="noopener">OpenTopoData</a>.</p>
+<details><summary>Data, assets and licences</summary>
+<p>Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>. The game's map data files (data/brisbane*.json, data/shops.json, and the city trains' rail network data/rail/*.json: the tracks, stations, platforms and train routes) are derived from OpenStreetMap and are available under the <a href="https://opendatacommons.org/licenses/odbl/" target="_blank" rel="noopener">Open Database License (ODbL)</a>.</p>
+<p>Queensland Government data © State of Queensland (CC BY 4.0): building heights from the Department of Resources LiDAR building outlines; street layout checked against Queensland Roads and Tracks and the Department of Transport and Main Roads speed-sign survey. Bike lanes, bus lanes and bus stops © Brisbane City Council (CC BY 4.0).</p>
+<p>Modified vehicle models by BHP3D, Asadawut.Kaewma, tonielpro520, ItsDiyor, Alvin.Woodly, uchiha.321abc, NazhDesign and Stas_SayHallo (CC BY 4.0). Vehicle makes and models in the game are made-up parody names. Title music: "This Heavy Metal" by MrClaps_ (<a href="https://pixabay.com/music/hard-rock-this-heavy-metal-492569/" target="_blank" rel="noopener">Pixabay</a>, Pixabay Content License). City train sounds (horn, arriving, stop beep, door ping, leaving): cut from "Comparison of Brisbane Train Sounds", supplied by the owner, licence not confirmed. Some voices created with ElevenLabs (elevenlabs.io); most voices generated with Google Gemini text-to-speech. Some characters’ replies are written live by AI (the open model gpt-oss-120b, through OpenRouter and Groq) and voiced with Google Gemini text-to-speech; on screen those lines show “(AI)”. The voices are synthetic, not real people. <a href="assets/cars/CREDITS.md" target="_blank" rel="noopener">Vehicle credits</a> · <a href="assets/people/CREDITS.md" target="_blank" rel="noopener">Character credits</a> · <a href="assets/voices/CREDITS.md" target="_blank" rel="noopener">Voice credits</a></p>
+</details>
+</main></body></html>

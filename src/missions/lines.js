@@ -1,0 +1,291 @@
+// Every spoken mission line. Broad, exaggerated, good-natured Aussie Strine. `tags` are ElevenLabs v3 delivery tags
+// (never shown in subtitles). Roles reuse the game's voices (tools/voices/lines.json) plus mission_giver_m / _f.
+// tools/voices/lines_missions.json (same format as lines.json: id, role, tags, orig, text, plus gender and priority)
+// is GENERATED from this file by `node tools/test_missions.mjs --write-lines`; the test fails if they drift apart.
+// Lines made with P(...) are priority 1 (voiced first; kept under ~2,000 characters of ElevenLabs credit).
+// Playback (src/missions/index.js): Voices.play(ctx, dest, text) from src/voices.js when a recording exists (looked up
+// by text), else speechSynthesis via sfx.say (pitch from ROLES / WHO_PITCH). The subtitle always shows `Who: "text"`,
+// so every mission plays exactly the same with or without audio.
+
+export const ROLES = {
+  // the game's existing voices (tools/voices/lines.json)
+  bloke: { desc: 'broad Queensland bloke, tradie / driver / passer-by', gender: 'male', pitch: 0.95 },
+  sheila: { desc: 'broad Aussie woman, passer-by', gender: 'female', pitch: 1.05 },
+  crackhead: { desc: 'broad ocker bloke, gravelly, strung-out, twitchy, loud', gender: 'male', pitch: 0.7 },
+  cop: { desc: 'Queensland copper, broad accent, firm but very Aussie', gender: 'male', pitch: 0.8 },
+  radio: { desc: 'radio dispatcher on a crackly two-way, broad Aussie, clipped', gender: 'male', pitch: 0.9 },
+  operator: { desc: 'calm, softly spoken Aussie woman (Triple Zero operator; also Prof Wendy)', gender: 'female', pitch: 1.15 },
+  lime: { desc: 'Scooter app voice, cheeky broad Aussie', gender: 'female', pitch: 1.25 },
+  narrator: { desc: 'big warm ocker announcer', gender: 'male', pitch: 0.95 },
+  // new: the people who hand out missions (all big, loud, theatrical characters)
+  mission_giver_m: { desc: 'MALE mission givers: big-hearted, loud, broad bogan Queensland blokes (old footy tragic, coach, postie, pie man, busker). Exaggerated, theatrical', gender: 'male', pitch: 0.85 },
+  kid: { desc: 'Brisbane e-bike kid, 13-16, cheeky, loud, broad, voice barely broken (Jaxon and his crew)', gender: 'male', pitch: 1.3 },
+  mission_giver_f: { desc: 'FEMALE mission givers: loud, warm, broad bogan Queensland women (pub landlady, council ranger, nan, aunty, influencer). Exaggerated, theatrical', gender: 'female', pitch: 1.05 },
+};
+/** Per-speaker pitch tweaks for the speechSynthesis fallback, so characters sharing a role still sound different. */
+export const WHO_PITCH = { Davo: 0.8, 'Uncle Wally': 0.75, 'Blues fan': 1.1, 'Coach Macca': 0.85, 'Postie Pete': 1.0, 'Pie Cart Pat': 0.8, Dazza: 0.7, Trev: 0.95, Shazza: 0.95, 'Ranger Bev': 1.0, 'Nan Merle': 1.3, 'Aunty Deb': 1.0, Kayleigh: 1.25, 'Prof Wendy': 1.15, Kylie: 1.2, Gazza: 0.85, 'Riverfire MC': 0.8, Jas: 1.2, Jaxon: 1.3, 'Crew kid': 1.35, Tyrese: 1.4, Kayden: 1.45, Mitchy: 1.35 };
+
+const L = (role, who, tags, text, priority = 0) => ({ role, who, tags, text, priority });
+const P = (role, who, tags, text) => L(role, who, tags, text, 1);   // priority 1: voiced first (keep the total under ~2,000 chars)
+
+export const LINES = {
+  // ---------------------------------------------------------------- Schooner Sprint
+  sch_hello: P('mission_giver_f', 'Shazza', '[warm] [loud]', 'Oi, darl! Davo reckons nobody in Brisbane can out-chug him. Reckon you can?'),
+  sch_intro: L('mission_giver_f', 'Shazza', '[cheerful] [shouting over pub noise]', "Righto, step up to the table! Three schooners, first to empty two wins. No spillin' on me floor!"),
+  sch_davo_brag: L('bloke', 'Davo', '[boastful] [loud]', "I've been skollin' schooners since before you were born, mate. Throat like a storm drain, me!"),
+  sch_splutter_1: L('bloke', 'Davo', '[laughing hard]', "HAHA! It's comin' out ya nose, ya galah!"),
+  sch_splutter_2: L('mission_giver_f', 'Shazza', '[disgusted] [laughing]', "Ohh, that's all over me good table! Sip it, darl, don't snort it!"),
+  sch_win_round: L('mission_giver_f', 'Shazza', '[impressed]', 'Well, stone the crows! That round is yours!'),
+  sch_crowd_cheer: P('bloke', 'Punter', '[cheering] [drunk]', 'SKOL, SKOL, SKOL!'),
+  sch_davo_win: L('bloke', 'Davo', '[smug] [burps]', "Too easy. Like drinkin' water, that. Next!"),
+  sch_crawl: L('mission_giver_f', 'Shazza', '[ringing a bell] [shouting]', 'Last drinks at The Consulate on Elizabeth Street! Off ya go, the pair of ya! Walk it off!'),
+  sch_davo_race: L('bloke', 'Davo', '[slurring] [competitive]', "Last one to The Consulate's shoutin'! And I know every shortcut through the arcades!"),
+  sch_trip: L('bloke', 'Passer-by', '[laughing]', "Ooh! Went down like a sack of spuds, that one!"),
+  sch_last_drinks: L('bloke', 'Gazza', '[shouting] [bell ringing]', 'Last drinks! Last drinks! Skol it and get out, ya legends!'),
+  sch_pass: P('bloke', 'Gazza', '[amazed]', "Strewth! Fastest skol since Expo 88! Davo, you've been done!"),
+  sch_nurse: L('bloke', 'Gazza', '[unimpressed]', "Nursin' it like a newborn, eh? Close enough. Go home."),
+  sch_fail_chug: L('bloke', 'Davo', '[triumphant] [slurring]', 'Too slow, champ! Come back when ya grow a proper throat!'),
+  sch_fail_late: L('bloke', 'Davo', '[drunk] [cackling]', "Beat ya! Yours is a lemon squash, mate!"),
+
+  // ---------------------------------------------------------------- Maroon Pride
+  ori_hello: P('mission_giver_m', 'Uncle Wally', '[passionate] [shouting]', "QUEENSLANDER! It's Origin week. You got a boot on ya?"),
+  ori_intro: L('mission_giver_m', 'Uncle Wally', '[serious] [gruff]', "Three from five. Between the sticks, over the bar. Watch the wind off the river, it's a mongrel."),
+  ori_goal: L('mission_giver_m', 'Uncle Wally', '[cheering]', 'BEAUTY! Right between the sticks!'),
+  ori_goal_3: L('mission_giver_m', 'Uncle Wally', '[ecstatic] [shouting]', "THAT'S THREE! You're a Maroon now, whether ya like it or not!"),
+  ori_post: L('mission_giver_m', 'Uncle Wally', '[agonised]', 'OHHH, the post! The flamin\' post!'),
+  ori_miss: L('mission_giver_m', 'Uncle Wally', '[groaning]', 'Nah, nah, nah. You kicked that like a New South Welshman.'),
+  ori_jersey: L('mission_giver_m', 'Uncle Wally', '[reverent] [quiet]', "This jersey's signed by the whole ninety-five squad. Kylie's at the Riverside. Guard it with ya life."),
+  ori_blue_spot: P('bloke', 'Blues fan', '[taunting]', "Oi! Nice jersey, cane toad! I'll be havin' that!"),
+  ori_sidestep: L('bloke', 'Blues fan', '[stumbling] [frustrated]', 'Whoa! Come back here, ya slippery cane toad!'),
+  ori_snatch: L('bloke', 'Blues fan', '[gloating] [running]', "Blues! Blues! BLUES! This is goin' on me dunny wall!"),
+  ori_recover: L('bloke', 'Blues fan', '[winded] [whining]', "Oof! Fair go, mate! I'm a tourist!"),
+  ori_blue_giveup: L('bloke', 'Blues fan', '[sulking]', "Keep ya ugly jersey. Youse can't even get a decent coffee up here."),
+  ori_pass: P('sheila', 'Kylie', '[squealing] [happy]', 'The ninety-five squad?! You legend! QUEENSLANDERRR!'),
+
+  // ---------------------------------------------------------------- Speccy Season
+  race_hello: P('mission_giver_m', 'Shane', '[hyped]', "Twenty buses, one expressway, no timetable. On the grid, mate!"),
+  race_go: L('mission_giver_m', 'Shane', '[shouting]', "GO GO GO! Foot down, don't stop for anyone!"),
+  race_out: L('mission_giver_m', 'Shane', '[baffled] [shouting]', "Mate, what are ya doing? Get back in the bus!"),
+  race_win: L('mission_giver_m', 'Shane', '[ecstatic] [shouting]', "YOU WON! The whole pack behind ya! Twenty buses! You absolute legend!"),
+  race_podium: L('mission_giver_m', 'Shane', '[pleased]', "Podium! Not bad for a bloke who drives a bus like a shopping trolley."),
+  race_lose: L('mission_giver_m', 'Shane', '[dry]', "Well. You finished. The 199 to West End got there before you, but you finished."),
+  // the race caller (the owner: "audio like Formula One but for buses, strong Australian accent, Australian expressions"):
+  // Macca on the mic, the narrator's voice - the moments the race hands m_race.js (GO, a place gained or lost, a hit, the
+  // lead, the last lap, a reset, the flag) and a few quiet fillers
+  race_c_grid: L('narrator', 'Macca', '[excited]', "Welcome to the Brisbane Bus Grand Prix! Twenty-one buses, three laps of the city, and not one of 'em's got a timetable. Strap in, this is gonna be a ripper!"),
+  race_c_go: L('narrator', 'Macca', '[shouting] [excited]', "And they're away! Flat chat down Adelaide Street, it's chockers out there!"),
+  race_c_gain: L('narrator', 'Macca', '[excited]', "Oh yes! Up the inside like a rat up a drainpipe! That's a place gained!"),
+  race_c_gain2: L('narrator', 'Macca', '[hyped]', "Have a look at that! Past him on the outside! Fair dinkum, that's a bus, not a race car!"),
+  race_c_drop: L('narrator', 'Macca', '[gasps]', "Strewth! Swallowed up like a pie at half time. Down a spot."),
+  race_c_drop2: L('narrator', 'Macca', '[dismayed]', "Oh, that's a place lost. He's done like a dinner into that corner."),
+  race_c_crash: L('narrator', 'Macca', '[shouting]', "CRUNCH! That's bus on bus! Someone's getting a very stern email from the depot!"),
+  race_c_crash2: L('narrator', 'Macca', '[laughing]', "Ohh, he's rooted that panel! Bit of bogan bodywork for the insurance there!"),
+  race_c_lead: L('narrator', 'Macca', '[ecstatic] [shouting]', "WE'VE GOT THE LEAD! Out the front like a magpie in September! Hold it, mate!"),
+  race_c_lostlead: L('narrator', 'Macca', '[dismayed]', "And we've lost the lead! Gone like a sausage sanga outside Bunnings!"),
+  race_c_lap2: L('narrator', 'Macca', '[excited]', "Lap two, and the pack's spread out like a Sunday barbecue. Keep it pinned!"),
+  race_c_last: L('narrator', 'Macca', '[hyped] [shouting]', "LAST LAP! Last lap of the Grand Prix! Give it everything, mate, this is Bathurst on a bus!"),
+  race_c_reset: L('narrator', 'Macca', '[dry]', "Back on the course, mate. Not the footpath. The ROAD."),
+  race_c_speed: L('narrator', 'Macca', '[excited]', "Look at that thing GO! A hundred and fifty k's in a council bus! The depot's gonna have kittens!"),
+  race_c_mid: L('narrator', 'Macca', '[chatty]', "Still midfield, chipping away. Patience, mate, it's a long old arvo."),
+  race_c_back: L('narrator', 'Macca', '[sympathetic]', "Down the back there, yeah. Nah, she'll be right. Plenty of racing left."),
+  race_c_quiet1: L('narrator', 'Macca', '[chatty]', "Beaut day for it in Brisbane. Thirty degrees, not a cloud, and twenty-one buses doing something very illegal."),
+  race_c_quiet2: L('narrator', 'Macca', '[chatty]', "The bloke on the 199's been driving that route twenty years. Never this fast, but."),
+  race_c_quiet3: L('narrator', 'Macca', '[chatty]', "I'm told the depot has no idea this is on. Let's keep it that way, eh?"),
+  race_c_win: L('narrator', 'Macca', '[ecstatic] [shouting]', "HE'S WON IT! HE'S WON THE BUS GRAND PRIX! Get this bloke a beer and a bus of his own!"),
+  race_c_podium: L('narrator', 'Macca', '[pleased]', "On the podium! A podium in a bus! Your mum's gonna be stoked."),
+  race_c_lose: L('narrator', 'Macca', '[dry]', "Home in one piece, and not quite last. Still, you finished, which is more than the 130 to Algester can say."),
+  afl_hello: L('mission_giver_m', 'Coach Macca', '[gruff] [hopeful]', "You look like you could take a grab. Fancy a run with the Roma Street Ramblers? Undefeated since Tuesday."),
+  afl_intro: L('mission_giver_m', 'Coach Macca', '[coach voice]', "Righto! Out on the lawn. I'll put up a few bombs. Get under it, hands up, and hold the bloody thing!"),
+  afl_bombs: L('mission_giver_m', 'Coach Macca', '[shouting across the park]', 'Here it comes! Eyes on the ball, not the pigeons!'),
+  afl_mark: L('mission_giver_m', 'Coach Macca', '[approving]', 'MARK! Good hands, mate!'),
+  afl_mark_2: L('mission_giver_m', 'Coach Macca', '[clapping]', 'Clunk! Sticky fingers! Love it!'),
+  afl_speccy: P('mission_giver_m', 'Coach Macca', '[screaming] [ecstatic]', 'OHHH, SPECCY! Mark of the year!'),
+  afl_drop: L('mission_giver_m', 'Coach Macca', '[despairing]', "Ya dropped it! Hands like feet, mate!"),
+  afl_goals: L('mission_giver_m', 'Coach Macca', '[coach voice]', "Now kick me a goal. Six between the big sticks, one for a behind. Take ya time, it's not the Gabba."),
+  afl_goal: L('mission_giver_m', 'Coach Macca', '[cheering]', 'GOAL! Wave the flags, umpie! Six points!'),
+  afl_behind: L('mission_giver_m', 'Coach Macca', '[half-hearted]', "Behind. One point. It's somethin', I s'pose."),
+  afl_miss: L('mission_giver_m', 'Coach Macca', '[frustrated]', 'Me nan kicks straighter than that, and she just had a hip done!'),
+  afl_pass: P('mission_giver_m', 'Coach Macca', '[proud]', "You're in the side, champ! Training's Tuesday. Bring oranges."),
+
+  // ---------------------------------------------------------------- Swooping Season
+  mag_hello: P('mission_giver_m', 'Postie Pete', '[pained] [groaning]', 'Ohh, me back! Run this parcel through the Gardens? Watch the maggies.'),
+  mag_intro: L('mission_giver_m', 'Postie Pete', '[warning] [serious]', "Stick to the paths, don't stop. When ya hear the clack, DUCK! They come from behind, the cowards."),
+  mag_intro_helmet: L('mission_giver_m', 'Postie Pete', '[pleased]', "Good, you're wearin' the ice cream container. Cable ties out! That'll keep 'em honest."),
+  mag_dodge: L('mission_giver_m', 'Postie Pete', '[cheering from afar]', 'Ha! Missed ya, ya feathered menace!'),
+  mag_peck: P('bloke', 'You', '[yelling in pain]', "OW! Me bloody ear!"),
+  mag_peck_2: L('bloke', 'You', '[shrieking]', 'ARGH! Get it off! Get it OFF!'),
+  mag_helmet: L('mission_giver_m', 'Postie Pete', '[laughing]', 'Bonk! Bounced right off the ice cream container! Best four bucks I ever spent!'),
+  mag_halfway: L('mission_giver_m', 'Postie Pete', '[distant shouting]', "Keep goin'! Past the bamboo! Don't make eye contact!"),
+  mag_pass: P('mission_giver_m', 'Postie Pete', '[impressed]', 'Both ears still on! Keep the helmet, mate.'),
+  mag_fail: L('mission_giver_m', 'Postie Pete', '[sighing]', "Ah well. Parcel's late again. They always blame the postie."),
+
+  // ---------------------------------------------------------------- Bin Chicken Wrangler
+  ibis_hello: P('mission_giver_f', 'Ranger Bev', '[exasperated]', "Six bin chickens are trashin' the Mall. Walk, don't run!"),
+  ibis_intro: L('mission_giver_f', 'Ranger Bev', '[instructional]', "Don't run at 'em, love, they'll bolt. Nice and slow, then grab. Two at a time. And watch Big Kev. He bites."),
+  ibis_flush: L('mission_giver_f', 'Ranger Bev', '[frustrated]', "Ya spooked it! I said WALK! They're not stupid, they're just disgustin'!"),
+  ibis_grab: L('mission_giver_f', 'Ranger Bev', '[surprised laugh]', 'Got one! Hold it away from ya face, they stink like a tip!'),
+  ibis_cage: L('mission_giver_f', 'Ranger Bev', '[satisfied]', "Pop 'em in the back! That's the way!"),
+  ibis_last: L('mission_giver_f', 'Ranger Bev', '[delighted]', "That's the lot! The Mall's bin chicken free for a whole twenty minutes!"),
+  ibis_kev_bite: P('mission_giver_f', 'Ranger Bev', '[alarmed]', "Not from the front! He's a biter!"),
+  ibis_kev_got: P('mission_giver_f', 'Ranger Bev', '[awed]', "You got Big Kev! Twelve years I've been after that bird!"),
+  ibis_fail: L('mission_giver_f', 'Ranger Bev', '[defeated]', "That's knock-off. The chooks win again. They always win."),
+
+  // ---------------------------------------------------------------- Pie Floater Express
+  pie_hello: P('mission_giver_m', 'Pie Cart Pat', '[booming] [friendly]', 'Urgent pie floater for a homesick professor at QUT. Keep it hot, mate!'),
+  pie_intro: L('mission_giver_m', 'Pie Cart Pat', '[urgent]', "Pie in the peas, lid on tight. Walk it out of the Mall, then grab a scooter. Keep it hot or she'll send it back!"),
+  pie_mall_lime: L('lime', 'Scooter app', '[cheeky]', 'No riding in the Queen Street Mall, legend. Walk it, or cop a fine.'),
+  pie_spill: L('bloke', 'Passer-by', '[laughing]', "Ohh, you've got peas all down ya front, mate!"),
+  pie_spill_2: L('sheila', 'Passer-by', '[shocked]', 'Is that GRAVY? On the footpath? In THIS economy?'),
+  pie_ibis: L('sheila', 'Passer-by', '[shouting a warning]', "Watch out! There's a bin chicken after ya pie!"),
+  pie_pass_hot: P('operator', 'Prof Wendy', '[emotional]', "Oh, it's still steaming. Just like Adelaide."),
+  pie_pass: L('operator', 'Prof Wendy', '[polite]', "Lukewarm, but the peas survived. That'll do nicely. Here's a little something, dear."),
+  pie_fail: L('mission_giver_m', 'Pie Cart Pat', '[heartbroken]', 'Ah, mate. A cold pie floater is just a sad pie in a puddle.'),
+
+  // ---------------------------------------------------------------- Riverfire
+  rf_hello: L('mission_giver_f', 'Aunty Deb', '[excited]', "It's Riverfire tonight, bub! The whole city's coming down to the river. You're on supplies!"),
+  rf_intro: L('mission_giver_f', 'Aunty Deb', '[bossy but warm]', 'Snags from the barbie, a bag of ice, glowsticks for the littlies, then grab us a spot on the bank. Go, go, go!'),
+  rf_snags: L('bloke', 'Sausage sizzle', '[cheerful]', 'Snag in bread, onions on top. Sauce is extra. Nah, joking, sauce is free. Enjoy the show!'),
+  rf_ice: L('sheila', 'Kiosk', '[rushed]', 'Last bag of ice in South Bank, love. Guard it with your life.'),
+  rf_glow: L('bloke', 'Glowstick seller', '[carnival barker]', 'Glowsticks! Glowsticks! Five bucks! Light up the kids, light up your life!'),
+  rf_claim: L('mission_giver_f', 'Aunty Deb', '[urgent]', "They're filling up the good spots! Get on that riverbank before the jets come over!"),
+  rf_countdown: P('narrator', 'Riverfire MC', '[booming PA announcer]', 'Brisbane, are you ready? Riverfire in three... two... one!'),
+  rf_waterfall: L('narrator', 'Riverfire MC', '[excited announcer]', 'And here comes the waterfall off the bridge! Give it up, Brisbane!'),
+  rf_pass: P('mission_giver_f', 'Aunty Deb', '[teary] [happy]', "Best Riverfire ever. And ya didn't burn the snags!"),
+  rf_fail: L('mission_giver_f', 'Aunty Deb', '[disappointed]', "You missed it! All of it! The kids are askin' if you're even real."),
+
+  // ---------------------------------------------------------------- Brisbane Storm Chaser
+  st_hello: P('mission_giver_f', 'Nan Merle', '[panicking] [old lady]', "Oh, love, me washing's all over the park! Quick, before the hail!"),
+  st_intro: L('mission_giver_f', 'Nan Merle', '[frantic]', "It's all blown over the park! Me sheet, Pop's undies, the gnome, and the neighbour's trampoline! Quick, before the hail!"),
+  st_sheet: L('mission_giver_f', 'Nan Merle', '[shouting from the verandah]', "That's me good sheet! Don't let it touch the mud!"),
+  st_undies: P('mission_giver_f', 'Nan Merle', '[mortified]', "Oh, don't look at them! Pop's had those since Expo!"),
+  st_gnome: L('mission_giver_f', 'Nan Merle', '[relieved]', "Nigel! You found Nigel! He's been through three cyclones, that gnome."),
+  st_lid: L('mission_giver_f', 'Nan Merle', '[shouting]', "That's the wheelie bin lid! Council wants forty bucks for a new one!"),
+  st_trampoline: L('mission_giver_f', 'Nan Merle', '[astonished]', 'You caught the TRAMPOLINE? Crikey, love, you should be playing for Queensland!'),
+  st_hail: L('bloke', 'Passer-by', '[yelling]', 'HAIL! Hail the size of golf balls! Get under somethin\'!'),
+  st_close_call: L('bloke', 'Passer-by', '[terrified]', "Bloody hell! That was close! My hair's standin' on end!"),
+  st_all: L('mission_giver_f', 'Nan Merle', '[relieved]', "That's the lot? Bring it here, love. The kettle's on and there's lamingtons."),
+  st_pass: L('mission_giver_f', 'Nan Merle', '[warm]', "You're a treasure. A proper Brisbane storm, that. Here, take this for your trouble."),
+  st_fail: L('mission_giver_f', 'Nan Merle', '[resigned]', "Oh well. The sheet's in Toowong now. I'll get another from the op shop."),
+
+  // ---------------------------------------------------------------- Route 199
+  bus_hello: P('radio', 'Trev', '[stressed] [talking fast]', "Can you drive a bus? Doesn't matter, you're hired!"),
+  bus_intro: L('radio', 'Trev', '[instructing]', "Up Adelaide Street. Stop at every stop, let 'em on, and do NOT leave a timing point early. Ever."),
+  bus_not_a_bus: L('radio', 'Trev', '[radio crackle] [exasperated]', "That's not a bus, that's a... look, whatever. Pick up the punters."),
+  bus_depart: L('radio', 'Trev', '[radio crackle]', '199 departing City Hall. Nice and smooth, driver. Nice and smooth.'),
+  bus_brake: L('sheila', 'Passenger', '[annoyed]', 'Oi! Some of us have coffees back here!'),
+  bus_crash: L('bloke', 'Passenger', '[shouting]', 'Mate! Did you get your licence out of a cereal box?!'),
+  bus_doors: L('bloke', 'Passenger', '[running] [furious]', "OI! HOLD THE BUS! I'm right here, ya mongrel!"),
+  bus_early: P('radio', 'Trev', '[radio crackle] [horrified]', 'Did you just leave a timing point EARLY?'),
+  bus_ontime: L('sheila', 'Passenger', '[pleasantly surprised]', "On time? In Brisbane? I'm tellin' me mum."),
+  bus_pass: P('radio', 'Trev', '[radio crackle] [emotional]', 'Every stop on the dot. A credit to public transport.'),
+  bus_fail: L('radio', 'Trev', '[radio crackle] [defeated]', "That's it. I'm puttin' on a replacement bus. And a replacement you."),
+
+  // ---------------------------------------------------------------- Jacaranda Snaps
+  jac_hello: P('mission_giver_f', 'Kayleigh', '[vocal fry] [excited]', 'Omigod, hi! I need five jacaranda pics for my feed!'),
+  jac_intro: L('mission_giver_f', 'Kayleigh', '[bubbly]', 'I need five jacaranda shots. Purple, centred, fill the frame. The algorithm is hungry, babe.'),
+  jac_good: L('mission_giver_f', 'Kayleigh', '[approving]', "Ooh, that's giving. That's so giving."),
+  jac_great: L('mission_giver_f', 'Kayleigh', '[squealing]', "STOP. That's the one. That's my new profile picture."),
+  jac_photobomb: P('mission_giver_f', 'Kayleigh', '[gasping]', "Is that a BIN CHICKEN? That's peak Brisbane!"),
+  jac_bad: L('mission_giver_f', 'Kayleigh', '[unimpressed]', "Babe, that's, like, a photo of grass."),
+  jac_same: L('mission_giver_f', 'Kayleigh', '[patient]', "We've already got that tree, hun. Different tree."),
+  jac_pass: L('mission_giver_f', 'Kayleigh', '[gasps]', "These are incredible. Posting now. Tagging you. Actually no, I'm not tagging you. But thanks!"),
+
+  // ---------------------------------------------------------------- Busker's Bucket
+  busk_hello: P('mission_giver_m', 'Dazza', '[gravelly] [friendly]', 'Some mongrel nicks me bucket every Thursday. Stand guard for a set?'),
+  busk_intro: L('mission_giver_m', 'Dazza', '[counting in]', "Righto. Clap on the beat, get 'em goin', and if anyone goes near me bucket, flatten 'em. One, two, one two three four!"),
+  busk_bandit_1: L('mission_giver_m', 'Dazza', '[warning shout mid-song]', "Oi! Oi! That bloke in the hoodie's eyein' off me bucket!"),
+  busk_bandit_2: P('mission_giver_m', 'Dazza', '[shouting]', 'Watch the bucket! WATCH THE BUCKET!'),
+  busk_robbed: L('crackhead', 'Bucket bandit', '[cackling] [running]', 'Free money! Ta, grandpa!'),
+  busk_decked: L('mission_giver_m', 'Dazza', '[delighted]', "Ha! Flat as a tack! Don't come back!"),
+  busk_fiver: L('sheila', 'Punter', '[cheerful]', 'Love the lagerphone! Here, have a fiver!'),
+  busk_pass: P('mission_giver_m', 'Dazza', '[warm]', "Best set since '94. Here's your half, ya good egg."),
+  busk_fail: L('mission_giver_m', 'Dazza', '[sighing]', 'Tough crowd today. Not enough for a pie. Maybe next Thursday.'),
+
+  // ---------------------------------------------------------------- First Ride (the first minute: m_first.js)
+  first_hello: L('lime', 'Jas', '[cheerful]', "G'day! Never been on a scooter? First ride's on me. Hop on!"),
+  first_intro: P('lime', 'Jas', '[upbeat] [cheeky]', "Welcome to Brisbane! Grab a scooter, they're right here, and scoot up Adelaide Street to Anzac Square. Go on!"),
+  first_go: L('lime', 'Jas', '[cheering]', "That's it! Road's quicker, footpath's safer. Follow the beam!"),
+  first_walk: L('lime', 'Jas', '[laughing]', 'Walking it? Fair enough. Anzac Square, follow the beam!'),
+  first_half: L('lime', 'Jas', '[encouraging]', 'Halfway there! Keep left and mind the buses.'),
+  first_pass: L('lime', 'Jas', '[delighted]', "You beauty! Welcome to Brisbane. The whole city's yours now."),
+  first_fail: L('lime', 'Jas', '[easygoing]', "No rush, mate. The scooter'll keep. I'm at King George Square."),
+
+  // ---------------------------------------------------------------- E-Bike Crew (m_crew.js: Jaxon's kids ride WITH you)
+  crew_hello: P('kid', 'Jaxon', '[hyped]', 'Oi! Ride with the crew, bro?'),   // (short: the legacy priority budget is full)
+  crew_intro: L('kid', 'Jaxon', '[hyped] [fast]', "Spare bike's yours. Stick with us, hold Space for a wheelie and we all send it. Queen Street Mall first! Go go go!"),
+  crew_wheelie: L('kid', 'Tyrese', '[screaming with joy]', 'YEAHHH! Everyone up! Wheelie gang!'),
+  crew_wheelie_2: L('kid', 'Kayden', '[laughing] [shouting]', 'Bro, film it! Film it! That was sick!'),
+  crew_banter_1: L('kid', 'Mitchy', '[cheeky] [shouting over the wind]', 'Last one to the Mall buys the slushies!'),
+  crew_banter_2: L('kid', 'Jaxon', '[yelling over the wind]', "Keep up, bro! Don't be slow like Tyrese!"),
+  crew_mall: L('kid', 'Jaxon', '[hyped] [laughing]', 'Rip it up! Straight through the Mall, boys! Mind the nannas!'),
+  crew_angry: L('sheila', 'Passer-by', '[furious]', "Get off the footpath, you little feral ratbags! I'm calling the police!"),
+  crew_square: L('kid', 'Jaxon', '[excited] [shouting]', "King George Square! Skids on the tiles! Someone's rung the cops, I can feel it!"),
+  crew_cops: L('kid', 'Tyrese', '[panicking] [shouting]', 'COPS! COPS! Everyone stick together! Follow the leader!'),
+  crew_radio: L('radio', 'Police radio', '[clipped] [radio crackle]', "All units, group of youths on e-bikes causing a nuisance in the CBD. Wheelies, near misses. Move 'em on."),
+  crew_down: L('kid', 'Kayden', '[hurt] [shouting]', 'Man down! Bro, the cops cleaned up Tyrese!'),
+  crew_lost: L('kid', 'Jaxon', '[breathless] [laughing]', "We lost 'em! Ha! Best ride ever, bro!"),
+  crew_pass: L('kid', 'Jaxon', '[warm] [hyped]', "You're in the crew now. Here, the slushie money. Same time tomorrow?"),
+  crew_fail: L('kid', 'Jaxon', '[deflated]', "Nah, that was cooked, bro. Crew's goin' home."),
+  crew_bust: L('kid', 'Jaxon', '[yelling from far off]', 'Bro got BUSTED! Run, boys, run!'),
+
+  // the crew's bank (2026-10-25: four kids with their own voices - Jaxon, Tyrese, Kayden, Mitchy)
+  crew_drift_1: L('kid', 'Tyrese', '[teenage boy, voice still breaking, broad Brisbane accent] [screaming with joy]', "SKRRRT! Did you see that?! Full sideways, bro!"),
+  crew_drift_2: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [cackling]', "Ohhh, Tyrese nearly stacked it! Do it again, do it again!"),
+  crew_drift_3: L('kid', 'Mitchy', '[teenage boy, voice still breaking, broad Brisbane accent] [hyped]', "Drift king of the CBD, right here! Bow down!"),
+  crew_drift_4: L('kid', 'Jaxon', '[teenage boy, voice still breaking, broad Brisbane accent] [laughing]', "That's not a drift, Kayden, that's a wobble, ya muppet!"),
+  crew_wheelie_3: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [squealing]', "Front wheel's in the clouds, boys! Higher! HIGHER!"),
+  crew_wheelie_4: L('kid', 'Mitchy', '[teenage boy, voice still breaking, broad Brisbane accent] [proud]', "Look at us, bro. We're basically a music video."),
+  crew_wheelie_5: L('kid', 'Tyrese', '[teenage boy, voice still breaking, broad Brisbane accent] [shouting]', "Hold it, hold it, hold it... legend!"),
+  crew_speed_1: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [wind noise] [yelling]', "We're doin' like a hundred! Nah, forty. Still sick!"),
+  crew_speed_2: L('kid', 'Tyrese', '[teenage boy, voice still breaking, broad Brisbane accent] [yelling]', "My helmet's whistling, bro! Is that normal?!"),
+  crew_speed_3: L('kid', 'Mitchy', '[teenage boy, voice still breaking, broad Brisbane accent] [panicky laughing]', "Brakes are a suggestion! Brakes are a suggestion!"),
+  crew_pass_1: L('kid', 'Jaxon', '[teenage boy, voice still breaking, broad Brisbane accent] [cheeky]', "Comin' up the inside! Move, slowpoke!"),
+  crew_pass_2: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [teasing]', "On ya left! Nah, ya other left!"),
+  crew_pass_3: L('kid', 'Tyrese', '[teenage boy, voice still breaking, broad Brisbane accent] [smug]', "See ya at the lights, nan!"),
+  crew_banter_3: L('kid', 'Mitchy', '[teenage boy, voice still breaking, broad Brisbane accent] [dead serious]', "Bro. Bro. What if Maccas did a Bunnings snag. Think about it."),
+  crew_banter_4: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [whining]', "Me battery's on twelve percent. If I die out here, tell Mum I was at the library."),
+  crew_banter_5: L('kid', 'Tyrese', '[teenage boy, voice still breaking, broad Brisbane accent] [excited]', "Ibis! Ibis on the bin! Bin chicken, bin chicken!"),
+  crew_banter_6: L('kid', 'Jaxon', '[teenage boy, voice still breaking, broad Brisbane accent] [wise, mock serious]', "Rule one of the crew: never pedal. Rule two: never pedal."),
+  crew_banter_7: L('kid', 'Mitchy', '[teenage boy, voice still breaking, broad Brisbane accent] [laughing]', "That bloke just spilled his flat white! Sorry, uncle!"),
+  crew_youcrash_1: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [howling with laughter]', "HAHAHA! You ate the footpath, bro! Ten out of ten!"),
+  crew_youcrash_2: L('kid', 'Jaxon', '[teenage boy, voice still breaking, broad Brisbane accent] [wincing]', "Ooh, that's gonna leave a mark. Up ya get, champ."),
+  crew_youcrash_3: L('kid', 'Tyrese', '[teenage boy, voice still breaking, broad Brisbane accent] [laughing]', "Someone clip that! Someone clip that right now!"),
+  crew_cops_2: L('kid', 'Mitchy', '[teenage boy, voice still breaking, broad Brisbane accent] [squeaky panic]', "Sirens! Mum's gonna kill me! Mum's gonna KILL me!"),
+  crew_cops_3: L('kid', 'Jaxon', '[teenage boy, voice still breaking, broad Brisbane accent] [urgent]', "Split up! Nah, don't split up! Stick together!"),
+  crew_cops_4: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [breathless]', "They've got a car, bro! We've got pedals we don't use!"),
+  crew_red_1: L('kid', 'Tyrese', '[teenage boy, voice still breaking, broad Brisbane accent] [confused]', "Was that light red? Felt kinda orange."),
+  crew_ped_1: L('kid', 'Mitchy', '[teenage boy, voice still breaking, broad Brisbane accent] [polite, shouting]', "Sorry, sorry! Love your dog, by the way!"),
+  crew_roma: L('kid', 'Jaxon', '[teenage boy, voice still breaking, broad Brisbane accent] [relieved] [laughing]', "Roma Street! Hide in the bushes, boys. Act natural."),
+
+  // the crew's mums and their socials (2026-10-25; no app names: the game has no real brands)
+  crew_mum_1: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [suddenly terrified]', "Wait. If this ends up online and Mum sees it, I'm actually dead. Like, gone."),
+  crew_mum_2: L('kid', 'Mitchy', '[teenage boy, voice still breaking, broad Brisbane accent] [whispering, panicked]', "My mum thinks I'm at Bible study. Nobody say nothin'."),
+  crew_mum_3: L('kid', 'Tyrese', '[teenage boy, voice still breaking, broad Brisbane accent] [groaning]', "Mum's ringing me. Mum's ringing me! Act normal, act NORMAL!"),
+  crew_mum_4: L('kid', 'Jaxon', '[teenage boy, voice still breaking, broad Brisbane accent] [laughing]', "Your mum's gonna confiscate that bike faster than the cops, bro."),
+  crew_mum_5: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [sheepish]', "If anyone asks, I was home doin' homework the whole arvo. Deal?"),
+  crew_film_1: L('kid', 'Tyrese', '[teenage boy, voice still breaking, broad Brisbane accent] [hyped]', "Film this! Film this! This is goin' straight on the socials!"),
+  crew_film_2: L('kid', 'Mitchy', '[teenage boy, voice still breaking, broad Brisbane accent] [excited]', "Bro, this is For You page material. We're goin' viral tonight!"),
+  crew_film_3: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [bossy]', "Get it in slow-mo! And put a sick song on it, not the cringe one!"),
+  crew_film_4: L('kid', 'Jaxon', '[teenage boy, voice still breaking, broad Brisbane accent] [smug]', "A hundred K views, easy. Comments goin' off. Watch."),
+  crew_film_5: L('kid', 'Tyrese', '[teenage boy, voice still breaking, broad Brisbane accent] [annoyed]', "Bro, you weren't even recordin'?! Do it again! From the top!"),
+  crew_film_6: L('kid', 'Mitchy', '[teenage boy, voice still breaking, broad Brisbane accent] [narrating like a vlogger]', "What's up, guys, welcome back to the channel. Today we're gettin' chased."),
+  // the street round the crew: people on the footpath, drivers, the police
+  crew_ped_2: L('sheila', 'Passer-by', '[shrieking]', "Oh my God, there's a whole PACK of them! Get off the footpath!"),
+  crew_ped_3: L('bloke', 'Passer-by', '[shaking fist]', "Oi! Where are your parents, ya little ratbags?!"),
+  crew_ped_4: L('sheila', 'Passer-by', '[clutching handbag, outraged]', "Not on the footpath! There are prams here! PRAMS!"),
+  crew_ped_5: L('bloke', 'Passer-by', '[grumbling]', "In my day we had push bikes and we were grateful."),
+  crew_ped_6: L('sheila', 'Passer-by', '[filming, laughing]', "This is going in the Brisbane community group, I swear."),
+  crew_ped_7: L('bloke', 'Tradie', '[amused]', "Ha! Look at 'em go. Fair dinkum, little legends."),
+  crew_driver_1: L('bloke', 'Driver', '[leaning on the horn, furious]', "Get off the road, ya bloody idiots! I nearly cleaned you up!"),
+  crew_driver_2: L('sheila', 'Driver', '[terrified]', "Jesus! They came out of nowhere! Five of them!"),
+  crew_driver_3: L('bloke', 'Ute driver', '[yelling out the window]', "Pick a lane, ya galahs! Any lane!"),
+  crew_driver_4: L('bloke', 'Bus driver', '[weary]', "Every bloody arvo. Every. Bloody. Arvo."),
+  crew_cop_1: L('cop', 'Police officer', '[through a megaphone]', "Pull over! All of you on the e-bikes! Pull over NOW!"),
+  crew_cop_2: L('cop', 'Police officer', '[megaphone, exasperated]', "Get off the bikes, boys! I know where your school is!"),
+  crew_cop_3: L('radio', 'Police radio', '[clipped] [radio crackle]', "Group of juveniles on e-bikes heading west on Adelaide Street, doing wheelies. Requesting another unit."),
+  crew_cop_4: L('cop', 'Police officer', '[megaphone, tired]', "Helmets on is good. Everything else you're doing is not."),
+  crew_square_2: L('kid', 'Kayden', '[teenage boy, voice still breaking, broad Brisbane accent] [wild]', "Doughnuts round the fountain! Who's got the camera?!"),
+};
+
+/** Subtitle text for a line: `Who: "text"` (tags never shown). */
+export function subtitleFor(id) { const l = LINES[id]; return l ? `${l.who}: "${l.text}"` : ''; }
