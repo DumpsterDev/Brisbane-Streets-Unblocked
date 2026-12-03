@@ -1,5 +1,6 @@
 import pathlib
 import re
+import sys
 import urllib.parse
 from playwright.sync_api import sync_playwright
 
@@ -12,6 +13,7 @@ AUDIO_RE = re.compile(
     r"""["'`]([^"'`\s]{1,300}?\.(?:mp3|ogg|wav|m4a|aac|opus|flac))(?:\?[^"'`\s]*)?["'`]""",
     re.I,
 )
+MIN_FILES = 20
 saved = set()
 partial = set()
 
@@ -41,18 +43,18 @@ def store(url, body):
 
 
 def on_response(response):
-    req = response.request
-    if req.method != "GET" or rel_path(req.url) is None:
-        return
-    if response.status == 206:
-        partial.add(req.url)
-        return
-    if response.status != 200:
-        return
     try:
+        req = response.request
+        if req.method != "GET" or rel_path(req.url) is None:
+            return
+        if response.status == 206:
+            partial.add(req.url)
+            return
+        if response.status != 200:
+            return
         store(req.url, response.body())
     except Exception as exc:
-        print("skip", req.url, exc)
+        print("skip", exc)
 
 
 def fetch_full(ctx, url):
@@ -71,20 +73,28 @@ def fetch_full(ctx, url):
         return False
 
 
+def safe_goto(page, url):
+    try:
+        page.goto(url, wait_until="load", timeout=120000)
+    except Exception as exc:
+        print("goto warning:", url, exc)
+
+
+missing = []
 with sync_playwright() as p:
     browser = p.chromium.launch()
     ctx = browser.new_context(service_workers="block", viewport={"width": 1280, "height": 720})
     page = ctx.new_page()
     page.on("response", on_response)
-    page.goto(START, wait_until="networkidle", timeout=120000)
-    page.wait_for_timeout(15000)
+    safe_goto(page, START)
+    page.wait_for_timeout(20000)
     try:
         page.get_by_text("New game", exact=False).first.click(timeout=10000)
     except Exception as exc:
         print("could not click New game:", exc)
     page.wait_for_timeout(90000)
     for name in EXTRA_PAGES:
-        page.goto(START + name, wait_until="load", timeout=60000)
+        safe_goto(page, START + name)
 
     for url in sorted(partial):
         fetch_full(ctx, url)
@@ -103,7 +113,6 @@ with sync_playwright() as p:
                 continue
             refs.add((ref, START + rel))
 
-    missing = []
     for ref, base in sorted(refs):
         candidates = [urllib.parse.urljoin(START, ref), urllib.parse.urljoin(base, ref)]
         if not any(fetch_full(ctx, c) for c in dict.fromkeys(candidates)):
@@ -115,3 +124,7 @@ print("files saved:", len(saved))
 print("audio references that could not be fetched:", len(missing))
 for ref in missing:
     print("missing", ref)
+
+if len(saved) < MIN_FILES:
+    print("ERROR: too few files saved, not publishing")
+    sys.exit(1)
