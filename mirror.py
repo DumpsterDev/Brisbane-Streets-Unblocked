@@ -13,6 +13,7 @@ AUDIO_RE = re.compile(
     r"""["'`]([^"'`\s]{1,300}?\.(?:mp3|ogg|wav|m4a|aac|opus|flac))(?:\?[^"'`\s]*)?["'`]""",
     re.I,
 )
+HASH_RE = re.compile(r"(?<![0-9a-fA-F])[0-9a-f]{24}(?![0-9a-fA-F])")
 MIN_FILES = 20
 saved = set()
 partial = set()
@@ -73,6 +74,20 @@ def fetch_full(ctx, url):
         return False
 
 
+def fetch_voice(ctx, h):
+    url = f"{START}assets/voices/cache/{h}.mp3"
+    if rel_path(url) in saved:
+        return True
+    try:
+        resp = ctx.request.get(url, timeout=60000)
+        ctype = resp.headers.get("content-type", "")
+        if resp.status == 200 and ctype.startswith("audio"):
+            return store(url, resp.body())
+    except Exception as exc:
+        print("skip", url, exc)
+    return False
+
+
 def safe_goto(page, url):
     try:
         page.goto(url, wait_until="load", timeout=120000)
@@ -100,11 +115,13 @@ with sync_playwright() as p:
         fetch_full(ctx, url)
 
     refs = set()
+    hashes = set()
     for rel in list(saved):
         f = OUT / rel
         if f.suffix.lower() not in TEXT_EXT:
             continue
         text = f.read_text(encoding="utf-8", errors="ignore")
+        hashes.update(HASH_RE.findall(text))
         for m in AUDIO_RE.finditer(text):
             ref = m.group(1)
             if ref.startswith(("data:", "blob:")):
@@ -117,6 +134,9 @@ with sync_playwright() as p:
         candidates = [urllib.parse.urljoin(START, ref), urllib.parse.urljoin(base, ref)]
         if not any(fetch_full(ctx, c) for c in dict.fromkeys(candidates)):
             missing.append(ref)
+
+    voice_ok = sum(1 for h in sorted(hashes) if fetch_voice(ctx, h))
+    print("voice hashes found:", len(hashes), "fetched:", voice_ok)
 
     browser.close()
 
