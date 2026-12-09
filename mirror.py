@@ -1,22 +1,31 @@
+import concurrent.futures
 import pathlib
 import re
 import sys
 import urllib.parse
+import urllib.request
 from playwright.sync_api import sync_playwright
 
 ORIGIN = "brisbane-streets.pages.dev"
 START = f"https://{ORIGIN}/"
 EXTRA_PAGES = ["safety.html", "terms.html", "privacy.html", "credits.html"]
 OUT = pathlib.Path("site").resolve()
-TEXT_EXT = {".js", ".mjs", ".json", ".css", ".html"}
-AUDIO_RE = re.compile(
-    r"""["'`]([^"'`\s]{1,300}?\.(?:mp3|ogg|wav|m4a|aac|opus|flac))(?:\?[^"'`\s]*)?["'`]""",
+TEXT_EXT = {".js", ".mjs", ".json", ".css", ".html", ".gltf", ".txt", ".webmanifest"}
+EXTS = (
+    "glb|gltf|bin|ktx2|basis|hdr|exr|dds|obj|fbx|mtl|png|jpe?g|webp|avif|gif|svg|ico|"
+    "mp3|ogg|wav|m4a|aac|opus|flac|mp4|webm|woff2?|ttf|otf|wasm|json|atlas"
+)
+ASSET_RE = re.compile(
+    r"""["'`(]([A-Za-z0-9_\-./~%@]{1,300}\.(?:""" + EXTS + r"""))(?:\?[^"'`)\s]*)?["'`)]""",
     re.I,
 )
 HASH_RE = re.compile(r"(?<![0-9a-fA-F])[0-9a-f]{24}(?![0-9a-fA-F])")
+DIAG_TERMS = ["abian"]
 MIN_FILES = 20
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 saved = set()
 partial = set()
+failed = set()
 
 
 def rel_path(url):
@@ -58,36 +67,6 @@ def on_response(response):
         print("skip", exc)
 
 
-def fetch_full(ctx, url):
-    rel = rel_path(url)
-    if rel is None:
-        return False
-    if rel in saved:
-        return True
-    try:
-        resp = ctx.request.get(url, timeout=60000)
-        if resp.status != 200:
-            return False
-        return store(url, resp.body())
-    except Exception as exc:
-        print("skip", url, exc)
-        return False
-
-
-def fetch_voice(ctx, h):
-    url = f"{START}assets/voices/cache/{h}.mp3"
-    if rel_path(url) in saved:
-        return True
-    try:
-        resp = ctx.request.get(url, timeout=60000)
-        ctype = resp.headers.get("content-type", "")
-        if resp.status == 200 and ctype.startswith("audio"):
-            return store(url, resp.body())
-    except Exception as exc:
-        print("skip", url, exc)
-    return False
-
-
 def safe_goto(page, url):
     try:
         page.goto(url, wait_until="load", timeout=120000)
@@ -95,7 +74,69 @@ def safe_goto(page, url):
         print("goto warning:", url, exc)
 
 
-missing = []
+def http_get(url):
+    safe_url = urllib.parse.quote(url, safe=":/?&=%~@")
+    req = urllib.request.Request(safe_url, headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            if resp.status != 200:
+                return url, None, ""
+            return url, resp.read(), resp.headers.get("Content-Type", "")
+    except Exception:
+        return url, None, ""
+
+
+def fetch_batch(urls, need_audio=False):
+    todo = []
+    for u in sorted(set(urls)):
+        rel = rel_path(u)
+        if rel is None or rel in saved or u in failed:
+            continue
+        todo.append(u)
+    got = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
+        for u, body, ctype in pool.map(http_get, todo):
+            ok = body is not None and "text/html" not in ctype
+            if ok and need_audio and not ctype.startswith("audio"):
+                ok = False
+            if ok and store(u, body):
+                got += 1
+            elif not ok:
+                failed.add(u)
+    return got
+
+
+def candidates(ref, base_rel):
+    if ref.startswith(("data:", "blob:", "//")):
+        return []
+    if ref.startswith(("http://", "https://")):
+        return [ref] if urllib.parse.urlsplit(ref).netloc == ORIGIN else []
+    clean = ref.lstrip("./")
+    out = [START + clean, urllib.parse.urljoin(START + base_rel, ref)]
+    if not clean.startswith("assets/"):
+        out.append(START + "assets/" + clean)
+    return out
+
+
+def diagnose(term):
+    shown = 0
+    for rel in sorted(saved):
+        f = OUT / rel
+        if f.suffix.lower() not in TEXT_EXT:
+            continue
+        text = f.read_text(encoding="utf-8", errors="ignore")
+        idx = text.find(term)
+        while idx != -1 and shown < 5:
+            snippet = text[max(0, idx - 80): idx + 80].replace("\n", " ")
+            print("DIAG", term, "in", rel, ":", snippet)
+            shown += 1
+            idx = text.find(term, idx + 1)
+        if shown >= 5:
+            break
+    if shown == 0:
+        print("DIAG", term, "not found in any saved text file")
+
+
 with sync_playwright() as p:
     browser = p.chromium.launch()
     ctx = browser.new_context(service_workers="block", viewport={"width": 1280, "height": 720})
@@ -110,40 +151,36 @@ with sync_playwright() as p:
     page.wait_for_timeout(90000)
     for name in EXTRA_PAGES:
         safe_goto(page, START + name)
+    browser.close()
 
-    for url in sorted(partial):
-        fetch_full(ctx, url)
+fetch_batch(sorted(partial))
 
-    refs = set()
-    hashes = set()
+scanned = set()
+hashes = set()
+for _ in range(4):
+    urls = set()
     for rel in list(saved):
+        if rel in scanned:
+            continue
+        scanned.add(rel)
         f = OUT / rel
         if f.suffix.lower() not in TEXT_EXT:
             continue
         text = f.read_text(encoding="utf-8", errors="ignore")
         hashes.update(HASH_RE.findall(text))
-        for m in AUDIO_RE.finditer(text):
-            ref = m.group(1)
-            if ref.startswith(("data:", "blob:")):
-                continue
-            if ref.startswith(("http://", "https://")) and ORIGIN not in ref:
-                continue
-            refs.add((ref, START + rel))
+        for m in ASSET_RE.finditer(text):
+            urls.update(candidates(m.group(1), rel))
+    if fetch_batch(urls) == 0:
+        break
 
-    for ref, base in sorted(refs):
-        candidates = [urllib.parse.urljoin(START, ref), urllib.parse.urljoin(base, ref)]
-        if not any(fetch_full(ctx, c) for c in dict.fromkeys(candidates)):
-            missing.append(ref)
+voice_urls = [f"{START}assets/voices/cache/{h}.mp3" for h in sorted(hashes)]
+voices = fetch_batch(voice_urls, need_audio=True)
+print("voice hashes found:", len(hashes), "fetched:", voices)
 
-    voice_ok = sum(1 for h in sorted(hashes) if fetch_voice(ctx, h))
-    print("voice hashes found:", len(hashes), "fetched:", voice_ok)
-
-    browser.close()
-
+for term in DIAG_TERMS:
+    diagnose(term)
+print("assets/abian.glb present:", (OUT / "assets" / "abian.glb").exists())
 print("files saved:", len(saved))
-print("audio references that could not be fetched:", len(missing))
-for ref in missing:
-    print("missing", ref)
 
 if len(saved) < MIN_FILES:
     print("ERROR: too few files saved, not publishing")
