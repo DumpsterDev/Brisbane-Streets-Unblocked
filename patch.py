@@ -1,220 +1,162 @@
-import concurrent.futures
 import pathlib
-import re
 import sys
-import urllib.parse
-import urllib.request
-from playwright.sync_api import sync_playwright
 
-ORIGIN = "brisbane-streets.pages.dev"
-START = f"https://{ORIGIN}/"
-EXTRA_PAGES = ["safety.html", "terms.html", "privacy.html", "credits.html"]
-EXTRA_FILES = ["version.json", "manifest.json", "favicon.ico"]
-OUT = pathlib.Path("site").resolve()
+SITE = pathlib.Path("site")
 
-# Folders to leave out if the site gets too big for GitHub Pages (1 GB). Example:
-# SKIP_PREFIXES = ("assets/world/d40/", "assets/world/d70/")
-SKIP_PREFIXES = ()
-GZ_BUDGET_MB = 650     # the .gz copies are optional (the game falls back to the plain files): skipped past this size
-SITE_LIMIT_MB = 1000   # GitHub Pages refuses sites over 1 GB: stop here instead of failing at deploy
-MIN_FILES = 20
-CHUNK = 64
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+# Defaults used until you move a slider (your choice is then saved in the browser).
+DEFAULT_VIEW_FAR = 1400       # metres of render distance; None = the game's own desktop distance
+DEFAULT_RENDER_SCALE = 0.75   # 1.0 = the resolution the game would pick by itself
 
-TEXT_EXT = {".js", ".mjs", ".json", ".css", ".html", ".gltf", ".txt", ".webmanifest"}
-EXTS = (
-    "glb|gltf|bin|ktx2|basis|hdr|exr|dds|obj|fbx|mtl|png|jpe?g|webp|avif|gif|svg|ico|"
-    "mp3|ogg|wav|m4a|aac|opus|flac|mp4|webm|woff2?|ttf|otf|wasm|m?js|css|json|atlas"
+VIEW_FAR_JS = "null" if DEFAULT_VIEW_FAR is None else str(int(DEFAULT_VIEW_FAR))
+SCALE_JS = repr(float(DEFAULT_RENDER_SCALE))
+
+PANEL_JS = r'''// Performance panel (added by patch.py): render scale and render distance, saved in this browser.
+const DISTANCES = [500, 800, 1100, 1400, 2000, 2800, 0];   // 0 = the game's own distance (fog out to 3.4 km)
+const DEFAULT_SCALE = __DEFAULT_SCALE__;
+const DEFAULT_DISTANCE = __DEFAULT_DISTANCE__;
+const distLabel = m => (m ? m + ' m' : 'Max');
+function nearest(m) {
+  const t = m || 0;
+  let best = 0, bd = Infinity;
+  DISTANCES.forEach((d, i) => {
+    const diff = d === 0 ? (t === 0 ? 0 : Infinity) : Math.abs(d - t);
+    if (diff < bd) { bd = diff; best = i; }
+  });
+  return best;
+}
+function whenReady(fn, tries = 600) {
+  const g = window.__game;
+  if (g && g.gfx && g.setViewFar && g.gfx.setRenderScale) return fn(g);
+  if (tries > 0) setTimeout(() => whenReady(fn, tries - 1), 500);
+}
+whenReady(g => {
+  const style = document.createElement('style');
+  style.textContent = `
+    #perfpanel { position: fixed; left: 8px; bottom: 8px; z-index: 2147483000; font: 12px/1.3 system-ui, sans-serif; color: #fff; }
+    #perfpanel button { font: inherit; color: #fff; background: rgba(20,20,28,.85); border: 1px solid rgba(255,255,255,.35); border-radius: 6px; padding: 4px 8px; cursor: pointer; }
+    #pp-body { margin-top: 6px; width: 230px; padding: 8px; background: rgba(20,20,28,.9); border: 1px solid rgba(255,255,255,.25); border-radius: 8px; display: flex; flex-direction: column; gap: 8px; }
+    #pp-body[hidden] { display: none; }
+    #pp-body label { display: flex; flex-direction: column; gap: 3px; }
+    #pp-body b { font-weight: 600; float: right; }
+    #pp-body input { width: 100%; }
+  `;
+  document.head.appendChild(style);
+  const box = document.createElement('div');
+  box.id = 'perfpanel';
+  box.innerHTML = `
+    <button type="button" id="pp-toggle" title="Performance settings">Perf</button>
+    <div id="pp-body" hidden>
+      <label><span>Render scale <b id="pp-scale-v"></b></span><input id="pp-scale" type="range" min="50" max="100" step="5"></label>
+      <label><span>Render distance <b id="pp-dist-v"></b></span><input id="pp-dist" type="range" min="0" max="6" step="1"></label>
+      <button type="button" id="pp-reset">Defaults</button>
+    </div>`;
+  document.body.appendChild(box);
+  const $ = id => box.querySelector('#' + id);
+  const scaleEl = $('pp-scale'), distEl = $('pp-dist');
+  const refresh = () => {
+    scaleEl.value = Math.round(g.gfx.renderScale * 100);
+    $('pp-scale-v').textContent = scaleEl.value + '% (x' + g.gfx.dpr.toFixed(2) + ')';
+    distEl.value = nearest(g.getViewFar());
+    $('pp-dist-v').textContent = distLabel(DISTANCES[distEl.value]);
+  };
+  scaleEl.addEventListener('input', () => { g.gfx.setRenderScale(scaleEl.value / 100); refresh(); });
+  distEl.addEventListener('input', () => { g.setViewFar(DISTANCES[distEl.value] || null); refresh(); });
+  $('pp-reset').addEventListener('click', () => { g.gfx.setRenderScale(DEFAULT_SCALE); g.setViewFar(DEFAULT_DISTANCE); refresh(); });
+  $('pp-toggle').addEventListener('click', () => { const b = $('pp-body'); b.hidden = !b.hidden; if (!b.hidden) refresh(); });
+  // typing in the panel (arrow keys on a slider) must not also move the player
+  for (const t of ['keydown', 'keyup', 'keypress']) box.addEventListener(t, e => e.stopPropagation());
+});
+'''.replace("__DEFAULT_SCALE__", SCALE_JS).replace("__DEFAULT_DISTANCE__", VIEW_FAR_JS)
+
+
+def edit(rel, old, new):
+    path = SITE / rel
+    if not path.exists():
+        print(f"PATCH FAILED: {rel} is missing")
+        sys.exit(1)
+    with open(path, "r", encoding="utf-8", newline="") as fh:
+        text = fh.read()
+    n = text.count(old)
+    if n != 1:
+        print(f"PATCH FAILED: {rel}: expected exactly 1 match, found {n}, for: {old[:80]!r}")
+        sys.exit(1)
+    with open(path, "w", encoding="utf-8", newline="") as fh:
+        fh.write(text.replace(old, new))
+    print("patched", rel)
+
+
+# ---- render distance: src/main.js (VIEW_FAR is the fog distance; the static city past it is not drawn)
+edit(
+    "src/main.js",
+    "const VIEW_FAR = (() => { const q = /[?&]viewfar=(\\d+)/.exec(location.search); return q ? +q[1] || null : (TOUCH || LITE) ? 1400 : null; })();",
+    "let VIEW_FAR = (() => { const q = /[?&]viewfar=(\\d+)/.exec(location.search); if (q) return +q[1] || null;"
+    " try { const s = localStorage.getItem('bs.viewFar'); if (s !== null && /^\\d+$/.test(s)) return +s || null; } catch { /* no storage */ }"
+    " return (TOUCH || LITE) ? 1400 : " + VIEW_FAR_JS + "; })();",
 )
-ASSET_RE = re.compile(
-    r"""["'`(]([A-Za-z0-9_\-./~%@]{1,300}\.(?:""" + EXTS + r"""))(?:\?[^"'`)\s]*)?["'`)]""",
-    re.I,
+edit(
+    "src/main.js",
+    "function cullPeople() {",
+    """// (patch.py) render distance, changed live: the fog and the far-cull follow it; 0 / null = the desktop's own 3.4 km
+function setViewFar(m) {
+  m = m > 0 ? Math.round(m) : null;
+  VIEW_FAR = m;
+  scene.fog.near = m ? Math.round(m * 0.31) : 600;
+  scene.fog.far = m || 3400;
+  if (!m) {
+    for (const o of farCulled.list) { const b = _fcBounds.get(o); if (b && b.cut) { b.cut = false; o.layers.mask = b.mask || 1; } }
+    farCulled.hidden = 0;
+  }
+  farCulled.t = 0;
+  try { localStorage.setItem('bs.viewFar', String(m || 0)); } catch { /* no storage */ }
+  return m;
+}
+function cullPeople() {""",
 )
-HASH_RE = re.compile(r"(?<![0-9a-fA-F])[0-9a-f]{24}(?![0-9a-fA-F])")
-# src/assethash.js lists every file under assets/ and data/ with its content hash: the game's own full file list
-MAP_RE = re.compile(r'"((?:assets|data)/[^"]+)"\s*:\s*"[0-9a-f]{12}"')
+edit(
+    "src/main.js",
+    "farCulled, VIEW_FAR,",
+    "farCulled, VIEW_FAR, setViewFar, getViewFar: () => VIEW_FAR,",
+)
 
-saved = set()
-partial = set()
-failed = set()
+# ---- render scale: src/graphics.js (a multiplier on the pixel ratio the game would have used)
+edit(
+    "src/graphics.js",
+    "export function createGraphics(ctx) {",
+    """function savedRenderScale() {
+  try { const s = parseFloat(globalThis.localStorage?.getItem('bs.renderScale')); if (s >= 0.35 && s <= 1) return s; } catch { /* no storage */ }
+  return """ + SCALE_JS + """;
+}
+export function createGraphics(ctx) {""",
+)
+edit(
+    "src/graphics.js",
+    "let cur = null, dpr = 1, w = 0, h = 0;",
+    "let cur = null, dpr = 1, w = 0, h = 0, renderScale = savedRenderScale();",
+)
+edit(
+    "src/graphics.js",
+    "return Math.min(ctx.devicePixelRatio(), top, ctx.dprCap ?? Infinity, pixels);",
+    "return Math.min(ctx.devicePixelRatio(), top, ctx.dprCap ?? Infinity, pixels) * renderScale;",
+)
+edit(
+    "src/graphics.js",
+    "get dpr() { return dpr; },",
+    """get dpr() { return dpr; },
+    get renderScale() { return renderScale; },
+    /** (patch.py) 0.35 - 1: how much of the resolution the game would have used; saved in this browser */
+    setRenderScale(s) {
+      renderScale = Math.min(1, Math.max(0.35, Math.round(s * 100) / 100));
+      try { globalThis.localStorage?.setItem('bs.renderScale', String(renderScale)); } catch { /* no storage */ }
+      return cur ? G.setDpr(G.maxDpr()) : dpr;
+    },""",
+)
 
-
-def rel_path(url):
-    parts = urllib.parse.urlsplit(url)
-    if parts.netloc != ORIGIN:
-        return None
-    rel = urllib.parse.unquote(parts.path).lstrip("/")
-    if rel == "" or rel.endswith("/"):
-        rel += "index.html"
-    return rel
-
-
-def store(url, body):
-    rel = rel_path(url)
-    if rel is None or rel in saved:
-        return False
-    dest = (OUT / rel).resolve()
-    if OUT not in dest.parents:
-        return False
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_bytes(body)
-    saved.add(rel)
-    return True
-
-
-def on_response(response):
-    try:
-        req = response.request
-        if req.method != "GET" or rel_path(req.url) is None:
-            return
-        if response.status == 206:
-            partial.add(req.url)
-            return
-        if response.status != 200:
-            return
-        if store(req.url, response.body()):
-            print("ok", rel_path(req.url))
-    except Exception as exc:
-        print("skip", exc)
-
-
-def safe_goto(page, url):
-    try:
-        page.goto(url, wait_until="load", timeout=120000)
-    except Exception as exc:
-        print("goto warning:", url, exc)
-
-
-def http_get(url):
-    safe_url = urllib.parse.quote(url, safe=":/?&=%~@")
-    req = urllib.request.Request(safe_url, headers={"User-Agent": UA})
-    try:
-        with urllib.request.urlopen(req, timeout=120) as resp:
-            if resp.status != 200:
-                return url, None, ""
-            return url, resp.read(), resp.headers.get("Content-Type", "")
-    except Exception:
-        return url, None, ""
-
-
-def fetch_batch(urls, need_audio=False):
-    todo = []
-    for u in sorted(set(urls)):
-        rel = rel_path(u)
-        if rel is None or rel in saved or u in failed:
-            continue
-        todo.append(u)
-    got = 0
-    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
-        for u, body, ctype in pool.map(http_get, todo):
-            ok = body is not None and "text/html" not in ctype
-            if ok and need_audio and not ctype.startswith("audio"):
-                ok = False
-            if ok and store(u, body):
-                got += 1
-            elif not ok:
-                failed.add(u)
-    return got
-
-
-def candidates(ref, base_rel):
-    if ref.startswith(("data:", "blob:", "//")):
-        return []
-    if ref.startswith(("http://", "https://")):
-        return [ref] if urllib.parse.urlsplit(ref).netloc == ORIGIN else []
-    clean = ref.lstrip("./")
-    out = [START + clean, urllib.parse.urljoin(START + base_rel, ref)]
-    if not clean.startswith("assets/"):
-        out.append(START + "assets/" + clean)
-    return out
-
-
-def site_mb():
-    return sum(f.stat().st_size for f in OUT.rglob("*") if f.is_file()) / 1e6
-
-
-def fetch_keys(keys, label):
-    for i in range(0, len(keys), CHUNK):
-        fetch_batch([START + k for k in keys[i:i + CHUNK]])
-        if (i // CHUNK) % 10 == 0 or i + CHUNK >= len(keys):
-            print(f"{label}: {min(i + CHUNK, len(keys))}/{len(keys)}  site {site_mb():.0f} MB", flush=True)
-
-
-# 1. a real browser plays the title screen and starts a game, saving everything the page loads
-with sync_playwright() as p:
-    browser = p.chromium.launch()
-    ctx = browser.new_context(service_workers="block", viewport={"width": 1280, "height": 720})
-    page = ctx.new_page()
-    page.on("response", on_response)
-    safe_goto(page, START)
-    page.wait_for_timeout(20000)
-    try:
-        page.get_by_text("New game", exact=False).first.click(timeout=10000)
-    except Exception as exc:
-        print("could not click New game:", exc)
-    page.wait_for_timeout(90000)
-    for name in EXTRA_PAGES:
-        safe_goto(page, START + name)
-    browser.close()
-
-fetch_batch(sorted(partial))
-fetch_batch([START + f for f in EXTRA_FILES])
-
-# 2. every file the game's own list names (models, textures, sounds, world cells, data)
-map_file = OUT / "src" / "assethash.js"
-keys = MAP_RE.findall(map_file.read_text(encoding="utf-8", errors="ignore")) if map_file.exists() else []
-print("asset list entries:", len(keys))
-keys = [k for k in keys if not k.startswith(SKIP_PREFIXES)]
-plain = [k for k in keys if not k.endswith(".gz")]
-gz = [k for k in keys if k.endswith(".gz")]
-fetch_keys(plain, "files")
-for i in range(0, len(gz), CHUNK):
-    if site_mb() >= GZ_BUDGET_MB:
-        print("size budget reached: skipping the remaining .gz copies (the game loads the plain files instead)")
-        break
-    fetch_keys(gz[i:i + CHUNK], ".gz copies")
-
-# 3. anything else the saved scripts and data files point to (lazy modules, manifests, voice clips)
-scanned = set()
-hashes = set()
-for _ in range(4):
-    urls = set()
-    for rel in list(saved):
-        if rel in scanned:
-            continue
-        scanned.add(rel)
-        f = OUT / rel
-        if f.suffix.lower() not in TEXT_EXT:
-            continue
-        text = f.read_text(encoding="utf-8", errors="ignore")
-        hashes.update(HASH_RE.findall(text))
-        for m in ASSET_RE.finditer(text):
-            urls.update(candidates(m.group(1), rel))
-    if fetch_batch(urls) == 0:
-        break
-
-voices = fetch_batch([f"{START}assets/voices/cache/{h}.mp3" for h in sorted(hashes)], need_audio=True)
-print("voice hashes found:", len(hashes), "fetched:", voices)
-
-# 4. report
-not_saved = [k for k in plain if k not in saved]
-print("listed files not saved:", len(not_saved))
-for k in not_saved[:25]:
-    print("NOT SAVED", k)
-print("assets/abian.glb present:", (OUT / "assets" / "abian.glb").exists())
-by_folder = {}
-for f in OUT.rglob("*"):
-    if f.is_file():
-        top = "/".join(f.relative_to(OUT).parts[:2])
-        by_folder[top] = by_folder.get(top, 0) + f.stat().st_size
-for top, size in sorted(by_folder.items(), key=lambda kv: -kv[1])[:12]:
-    print(f"{size / 1e6:9.1f} MB  {top}")
-total = site_mb()
-print(f"files saved: {len(saved)}  total size: {total:.0f} MB")
-
-if len(saved) < MIN_FILES:
-    print("ERROR: too few files saved, not publishing")
-    sys.exit(1)
-if total > SITE_LIMIT_MB:
-    print("ERROR: over the GitHub Pages size limit. Fill in SKIP_PREFIXES at the top of mirror.py with the biggest folders above.")
-    sys.exit(1)
+# ---- the panel: a new module, loaded after the game
+(SITE / "src" / "perfpanel.js").write_text(PANEL_JS, encoding="utf-8")
+print("wrote src/perfpanel.js")
+edit(
+    "index.html",
+    '<script type="module" src="src/main.js"></script>',
+    '<script type="module" src="src/main.js"></script>\n<script type="module" src="src/perfpanel.js"></script>',
+)
+print("all patches applied")
